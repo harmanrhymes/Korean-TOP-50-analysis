@@ -1,0 +1,526 @@
+recording_id,song,artist,first_observed_date,last_observed_date,total_spells,confirmed_reentries,observed_days,longest_spell_days,confirmed_absence_days,mean_gap_calendar_days,median_gap_calendar_days,peak_rank,average_rank,average_popularity,max_popularity,left_censored,right_censored,any_uncertainty,long_gap_reentries,max_momentum,slow_build,long_gap_reentries_k,segment
+"our blues, our life || lim young woong","Our Blues, Our Life",Lim Young Woong,2024-05-18,2025-08-14,29,28,361,189,88,3.1785714285714284,2.0,16,36.99445983379501,59.0415512465374,63.0,True,False,True,3,69.83250941949065,0.0,3,Sustained chart performer
+ditto || newjeans,Ditto,NewJeans,2024-05-18,2025-11-05,27,26,374,170,158,6.230769230769231,3.5,12,33.43850267379679,84.05882352941177,90.0,True,False,True,6,71.92297851852265,0.0,6,Sustained chart performer
+a bientot || lim young woong,A bientot,Lim Young Woong,2024-05-18,2025-07-20,23,22,280,170,145,6.636363636363637,3.0,18,36.785714285714285,58.767857142857146,62.0,True,False,True,5,73.22975439342959,0.0,5,Sustained chart performer
+new jeans || newjeans,New Jeans,NewJeans,2024-07-09,2025-10-21,21,20,279,113,186,9.35,1.5,3,31.164874551971327,81.96402877697842,89.0,False,False,True,4,72.81023015468679,0.0,4,Sustained chart performer
+interlude : dive || jimin,Interlude : Dive,Jimin,2024-05-18,2025-06-29,20,19,363,98,42,2.210526315789474,2.0,7,28.12121212121212,77.1129476584022,86.0,True,False,True,0,69.83250941949065,0.0,0,Sustained chart performer
+hype boy || newjeans,Hype Boy,NewJeans,2024-05-18,2025-10-13,20,19,321,156,188,10.052631578947368,4.0,15,33.626168224299064,82.57009345794393,88.0,True,False,True,6,77.09982140757702,0.0,6,Sustained chart performer
+rainbow || lim young woong,Rainbow,Lim Young Woong,2024-05-18,2025-08-12,17,16,403,252,45,2.8125,2.0,14,35.287841191066995,58.91563275434243,63.0,True,False,True,1,72.22348686309968,0.0,1,Sustained chart performer
+eta || newjeans,ETA,NewJeans,2024-07-23,2025-11-05,17,16,339,115,127,8.0625,2.0,3,31.772861356932157,83.40117994100295,89.0,False,False,True,4,70.5406507706347,0.0,4,Sustained chart performer
+somebody || jung kook,Somebody,Jung Kook,2024-11-04,2025-03-10,16,15,61,31,65,4.333333333333333,1.0,11,34.9344262295082,83.9,87.0,False,False,True,2,73.03011157827554,0.0,2,Recurring chart returner
+omg || newjeans,OMG,NewJeans,2024-05-18,2025-10-14,15,14,317,164,193,14.071428571428571,4.0,10,31.99369085173501,86.28391167192429,93.0,True,False,True,6,72.10431421069427,0.0,6,Sustained chart performer
+love always run away || lim young woong,Love Always Run Away,Lim Young Woong,2024-05-18,2025-02-20,15,14,134,112,145,10.357142857142858,3.0,28,39.91044776119403,59.54477611940298,61.0,True,False,False,3,81.83548782604313,0.0,3,Sustained chart performer
+christmas love || jimin,Christmas Love,Jimin,2024-06-18,2024-12-28,15,14,29,9,165,11.785714285714286,2.5,24,39.310344827586206,69.72413793103448,71.0,False,False,False,1,69.99150706251854,0.0,1,Recurring chart returner
+cruel summer || taylor swift,Cruel Summer,Taylor Swift,2024-07-02,2025-09-18,14,13,249,115,190,14.692307692307692,3.0,22,39.855421686746986,97.39759036144578,100.0,False,False,True,5,82.18067226890756,0.0,5,Sustained chart performer
+you were beautiful || day6,You Were Beautiful,DAY6,2025-03-26,2025-11-26,14,13,60,19,184,14.307692307692308,2.0,26,42.88333333333333,64.66666666666667,67.0,False,False,True,2,69.40699477659152,0.0,2,Recurring chart returner
+i love you || lim young woong,I Love You,Lim Young Woong,2024-05-19,2025-03-09,13,12,150,117,144,12.083333333333334,2.5,24,37.5,58.64,61.0,False,False,True,2,80.01307531673562,0.0,2,Sustained chart performer
+who (beautiful mind remix) || jimin,Who (Beautiful Mind Remix),Jimin,2025-07-25,2025-11-27,13,12,78,18,47,4.0,1.5,20,40.53846153846154,63.14102564102564,66.0,False,True,True,1,89.34891584881787,0.0,1,Recurring chart returner
+closer to you (feat. major lazer) || jung kook,Closer to You (feat. Major Lazer),Jung Kook,2024-11-04,2025-06-08,13,12,60,30,154,13.0,3.5,10,33.25,84.38983050847457,87.0,False,False,True,3,68.80386744971139,0.0,3,Recurring chart returner
+who (funky remix) || jimin,Who (Funky Remix),Jimin,2025-07-25,2025-11-27,12,11,82,20,43,3.909090909090909,2.0,23,40.09756097560975,63.19512195121951,66.0,False,True,True,1,94.620695446733,0.0,1,Recurring chart returner
+perfect night || le sserafim,Perfect Night,LE SSERAFIM,2024-10-29,2025-10-21,11,10,276,191,77,7.8,2.5,9,24.14130434782609,85.89090909090909,91.0,False,False,True,1,85.78353926513978,0.0,1,Sustained chart performer
+attention || newjeans,Attention,NewJeans,2024-05-18,2025-06-29,11,10,151,55,254,25.7,4.5,26,37.29801324503311,82.33112582781457,85.0,True,False,True,4,65.87386000369501,0.0,4,Sustained chart performer
+please don't change (feat. dj snake) || jung kook,Please Don't Change (feat. DJ Snake),Jung Kook,2024-11-04,2025-03-15,11,10,101,48,29,3.0,2.5,9,36.12871287128713,84.71,87.0,False,False,True,0,87.15938953862691,0.0,0,Sustained chart performer
+time of our life -japanese ver.- - japanese ver. || day6,Time of Our Life -Japanese ver.- - Japanese ver.,DAY6,2025-03-26,2025-11-27,10,9,102,51,143,16.11111111111111,2.0,25,37.25490196078432,55.38235294117647,57.0,False,True,True,4,81.45574099060009,0.0,4,Sustained chart performer
+my love mine all mine || mitski,My Love Mine All Mine,Mitski,2024-12-17,2025-03-30,10,9,81,35,20,2.4444444444444446,2.0,31,43.80246913580247,98.0,99.0,False,False,True,0,66.17465387220844,0.0,0,Recurring chart returner
+love letter || lim young woong,Love Letter,Lim Young Woong,2024-11-01,2025-02-07,10,9,75,42,24,2.6666666666666665,2.0,32,42.64,58.36,60.0,False,False,False,0,79.51419221919281,0.0,0,Recurring chart returner
+if i have you only (my love x nerd connection) || nerd connection,If I have you only (My love X Nerd Connection),Nerd Connection,2025-04-02,2025-10-22,10,9,56,22,146,16.444444444444443,2.0,31,42.875,53.642857142857146,55.0,False,False,True,1,84.58865238300517,0.0,1,Recurring chart returner
+promise || jimin,Promise,Jimin,2024-05-18,2024-07-12,10,9,35,17,21,2.333333333333333,1.0,31,42.57142857142857,77.08571428571429,78.0,True,False,False,0,67.47847653385138,0.0,0,Recurring chart returner
+like crazy (deep house remix) || jimin,Like Crazy (Deep House Remix),Jimin,2024-05-19,2024-07-09,10,9,28,8,24,2.6666666666666665,2.0,33,42.57142857142857,71.46428571428571,74.0,False,False,False,0,66.72270587115592,0.0,0,Recurring chart returner
+face-off || jimin,Face-off,Jimin,2024-05-18,2025-07-20,9,8,404,374,21,2.75,1.5,5,24.01237623762376,78.76732673267327,83.0,True,False,True,1,85.65343272552192,0.0,1,Sustained chart performer
+left and right (feat. jung kook of bts) || charlie puth,Left and Right (Feat. Jung Kook of BTS),Charlie Puth,2024-05-18,2025-09-15,9,8,226,159,255,32.5,7.0,6,24.42920353982301,83.83185840707965,88.0,True,False,True,4,77.90957568903643,0.0,4,Sustained chart performer
+who (instrumental) || jimin,Who (Instrumental),Jimin,2025-07-25,2025-11-27,9,8,90,34,35,4.375,1.0,17,38.51111111111111,62.68888888888889,66.0,False,True,True,1,90.45331683639478,0.0,1,Recurring chart returner
+too sad to dance || jung kook,Too Sad to Dance,Jung Kook,2024-11-04,2025-03-23,9,8,42,29,96,12.25,1.0,10,29.69047619047619,84.0,86.0,False,False,True,1,73.03011157827554,0.0,1,Recurring chart returner
+like crazy (uk garage remix) || jimin,Like Crazy (UK Garage Remix),Jimin,2024-05-19,2024-07-03,9,8,25,8,21,2.625,2.0,35,43.92,71.28,73.0,False,False,False,0,68.2677542702624,0.0,0,Recurring chart returner
+easy || le sserafim,EASY,LE SSERAFIM,2025-02-21,2025-08-31,8,7,140,120,47,6.857142857142857,2.0,3,23.614285714285717,84.29285714285714,89.0,False,False,True,1,90.7799926099687,0.0,1,Sustained chart performer
+who (shibuyakei remix) || jimin,Who (Shibuyakei Remix),Jimin,2025-07-25,2025-11-27,8,7,89,29,36,5.142857142857143,1.0,20,39.19101123595506,63.51685393258427,67.0,False,True,True,1,89.34891584881787,0.0,1,Recurring chart returner
+vibe (feat. jimin of bts) || taeyang,VIBE (feat. Jimin of BTS),TAEYANG,2024-05-18,2024-11-11,8,7,69,40,109,15.571428571428571,2.0,28,38.65217391304348,70.31884057971014,72.0,True,False,False,1,80.91218179476988,0.0,1,Recurring chart returner
+london boy || lim young woong,London Boy,Lim Young Woong,2024-05-18,2025-11-19,7,6,520,509,26,4.333333333333333,2.0,5,20.54230769230769,64.2,71.0,True,False,True,1,30.6430334958767,0.0,1,Sustained chart performer
+drama || aespa,Drama,aespa,2024-11-11,2025-10-12,7,6,222,143,109,18.5,5.0,14,29.72972972972973,84.58823529411765,88.0,False,False,True,3,85.12941512381101,0.0,3,Sustained chart performer
+get a guitar || riize,Get A Guitar,RIIZE,2024-09-06,2025-04-24,7,6,188,89,40,6.666666666666667,5.0,13,33.590425531914896,69.91978609625669,79.0,False,False,True,2,81.40479456272848,0.0,2,Sustained chart performer
+t.b.h || qwer,T.B.H,QWER,2025-04-06,2025-10-18,7,6,155,136,39,6.5,3.0,10,27.83870967741936,61.30967741935484,65.0,False,False,True,2,91.85005514530928,0.0,2,Sustained chart performer
+a psalm of life || lim young woong,A Psalm of Life,Lim Young Woong,2024-06-06,2025-02-27,7,6,121,112,146,24.33333333333333,3.5,25,36.8099173553719,59.1900826446281,61.0,False,False,False,1,75.33139251703346,0.0,1,Sustained chart performer
+lilith (feat. suga of bts) (diablo iv anthem) || halsey & suga,Lilith (feat. SUGA of BTS) (Diablo IV Anthem),Halsey & SUGA,2024-06-07,2024-09-13,7,6,80,43,19,3.1666666666666665,2.0,17,37.2875,83.3375,87.0,False,False,False,1,90.07058319663642,0.0,1,Recurring chart returner
+you & me || jennie,You & Me,JENNIE,2024-10-08,2025-01-13,7,6,63,43,35,5.833333333333333,2.0,4,30.61904761904762,80.92063492063492,83.0,False,False,False,2,52.82348462369624,0.0,2,Recurring chart returner
+nest || lim young woong,Nest,Lim Young Woong,2024-11-12,2025-01-11,7,6,36,28,25,4.166666666666667,3.0,37,43.44444444444444,57.833333333333336,59.0,False,False,False,1,74.75432624748767,0.0,1,Recurring chart returner
+double take || dhruv,double take,Dhruv,2025-09-22,2025-11-08,7,6,31,9,17,2.833333333333333,1.5,30,45.064516129032256,82.09677419354838,83.0,False,False,False,1,67.45427698061236,0.0,1,Recurring chart returner
+my you || jung kook,My You,Jung Kook,2024-07-05,2024-10-01,7,6,30,18,59,9.833333333333334,2.0,16,33.166666666666664,84.6,88.0,False,False,False,1,78.71387422390674,0.0,1,Recurring chart returner
+talk saxy || riize,Talk Saxy,RIIZE,2024-10-29,2025-01-27,7,6,22,7,69,11.5,4.0,26,43.90909090909091,66.80952380952381,70.0,False,False,False,2,93.6178737984201,0.0,2,Recurring chart returner
+haegeum || agust d,Haegeum,Agust D,2024-05-18,2024-10-25,6,5,149,114,12,2.4,3.0,25,39.19463087248322,86.87919463087249,91.0,True,False,False,0,65.00081458299509,0.0,0,Sustained chart performer
+bubble gum || newjeans,Bubble Gum,NewJeans,2025-05-26,2025-10-14,6,5,128,117,12,2.4,1.0,3,22.8671875,77.8984375,81.0,False,False,True,0,73.34184213325571,0.0,0,Sustained chart performer
+lovely touch || lim young woong,Lovely Touch,Lim Young Woong,2024-05-23,2025-02-20,6,5,119,111,155,31.0,7.0,25,37.89915966386555,58.57142857142857,61.0,False,False,False,2,76.1020552124914,0.0,2,Sustained chart performer
+father || lim young woong,Father,Lim Young Woong,2024-10-26,2025-02-27,6,5,106,81,19,3.8,3.0,28,39.54716981132076,58.71698113207548,60.0,False,False,False,1,76.1020552124914,0.0,1,Sustained chart performer
+welcome to the show || day6,Welcome to the Show,DAY6,2025-03-20,2025-11-26,6,5,97,74,152,30.8,1.0,22,35.07216494845361,60.302083333333336,67.0,False,False,True,2,89.25661883674188,0.0,2,Sustained chart performer
+nemonemo || yena,NEMONEMO,YENA,2025-10-09,2025-11-12,6,5,24,12,11,2.2,1.0,31,44.208333333333336,66.66666666666667,69.0,False,False,False,0,85.57524955351894,0.0,0,Recurring chart returner
+sunflower - spider-man: into the spider-verse || post malone,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone,2024-06-23,2024-09-24,6,5,23,12,71,14.2,2.0,31,41.73913043478261,88.08695652173913,89.0,False,False,False,1,82.5912584887386,0.0,1,Recurring chart returner
+if we ever meet again || lim young woong,If We Ever Meet Again,Lim Young Woong,2024-05-18,2025-10-11,5,4,502,298,5,1.25,1.0,12,28.758964143426294,60.13346613545816,65.0,True,False,True,0,63.58048695827432,0.0,0,Sustained chart performer
+alone || jimin,Alone,Jimin,2024-05-18,2025-07-20,5,4,406,374,19,5.0,1.0,5,22.677339901477836,77.98522167487685,82.0,True,False,True,1,61.58681607219836,0.0,1,Sustained chart performer
+slow dancing || v,Slow Dancing,V,2024-09-10,2025-05-08,5,4,233,223,5,1.25,1.0,4,27.28755364806867,90.4334763948498,96.0,False,False,True,0,71.2430676467789,0.0,0,Sustained chart performer
+dreamers [music from the fifa world cup qatar 2022 official soundtrack] || jung kook & bts,Dreamers [Music from the FIFA World Cup Qatar 2022 Official Soundtrack],Jung Kook & BTS,2024-05-18,2024-11-20,5,4,161,149,26,6.5,2.5,10,22.142857142857142,84.7888198757764,88.0,True,False,False,1,70.46246759863173,0.0,1,Sustained chart performer
+hate you || jung kook,Hate You,Jung Kook,2024-11-04,2025-03-30,5,4,137,51,7,1.75,2.0,8,35.737226277372265,84.04411764705883,88.0,False,False,True,0,69.03283245343441,0.0,0,Sustained chart performer
+fri(end)s || v,FRI(END)S,V,2025-03-17,2025-07-22,5,4,120,100,6,1.5,1.5,9,29.566666666666663,89.825,93.0,False,False,True,0,82.40405276034464,0.0,0,Sustained chart performer
+hero || lim young woong,HERO,Lim Young Woong,2024-10-23,2025-02-20,5,4,111,97,10,2.5,2.0,26,37.972972972972975,58.52252252252252,60.0,False,False,False,0,78.61694724525387,0.0,0,Sustained chart performer
+who (rock remix) || jimin,Who (Rock Remix),Jimin,2025-07-25,2025-11-27,5,4,101,45,24,6.0,5.0,16,35.118811881188115,64.32673267326733,68.0,False,True,True,1,95.83874055951496,0.0,1,Sustained chart performer
+who (acoustic remix) || jimin,Who (Acoustic Remix),Jimin,2025-07-25,2025-11-27,5,4,97,36,28,7.0,2.0,18,35.41237113402062,63.876288659793815,67.0,False,True,True,1,89.80737491532255,0.0,1,Recurring chart returner
+"angel pt. 1 (feat. jimin of bts, jvke & muni long) - trailer version || fast & furious: the fast saga & jimin & bts","Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long) - Trailer Version",Fast & Furious: The Fast Saga & Jimin & BTS,2024-05-18,2025-01-03,5,4,87,57,144,36.0,21.0,10,27.080459770114945,71.55172413793103,81.0,True,False,False,2,71.59798509677022,0.0,2,Sustained chart performer
+blue || v,Blue,V,2024-09-10,2025-01-11,5,4,67,59,57,14.25,1.5,10,26.92537313432836,84.14925373134328,86.0,False,False,False,1,71.14068492153689,0.0,1,Sustained chart performer
+melt down || day6,Melt Down,DAY6,2025-09-04,2025-11-13,5,4,66,31,5,1.25,1.0,11,31.37878787878788,63.07575757575758,65.0,False,False,False,0,83.68498032124243,0.0,0,Recurring chart returner
+lucky girl syndrome || illit,Lucky Girl Syndrome,ILLIT,2025-03-28,2025-06-13,5,4,57,33,21,5.25,2.0,21,33.280701754385966,75.71929824561404,78.0,False,False,False,1,70.82546089721698,0.0,1,Recurring chart returner
+please please please || sabrina carpenter,Please Please Please,Sabrina Carpenter,2025-06-10,2025-09-01,5,4,56,41,26,6.75,7.0,16,35.285714285714285,94.75,99.0,False,False,True,1,93.00591202503652,0.0,1,Recurring chart returner
+not like us || kendrick lamar,Not Like Us,Kendrick Lamar,2025-05-09,2025-08-03,5,4,53,21,33,8.25,5.5,24,39.77358490566038,95.9245283018868,98.0,False,False,True,1,84.85043864314547,0.0,1,Recurring chart returner
+memories || riize,Memories,RIIZE,2024-08-31,2024-10-19,5,4,43,18,7,1.75,1.5,24,42.04651162790697,73.30232558139535,76.0,False,False,False,0,73.22975439342959,0.0,0,Recurring chart returner
+shot glass of tears || jung kook,Shot Glass of Tears,Jung Kook,2024-11-04,2024-12-29,5,4,43,37,13,3.25,1.5,13,32.46511627906977,85.07142857142857,86.0,False,False,False,1,64.9002933618484,0.0,1,Recurring chart returner
+dangerously || charlie puth,Dangerously,Charlie Puth,2024-05-18,2024-07-01,5,4,28,16,17,4.25,3.0,37,43.642857142857146,52.82142857142857,65.0,True,False,False,1,83.99667168666268,0.0,1,Recurring chart returner
+with you || jimin & ha sung woon,With you,Jimin & HA SUNG WOON,2024-05-20,2025-01-23,5,4,22,17,227,56.75,12.0,20,35.40909090909091,76.04545454545455,77.0,False,False,False,2,69.35301115782755,0.0,2,Recurring chart returner
+maniac || viviz,MANIAC,VIVIZ,2025-01-31,2025-02-28,5,4,13,4,16,4.0,2.5,40,47.0,81.61538461538461,83.0,False,False,True,1,79.78969482529853,0.0,1,Recurring chart returner
+teddy bear || stayc,Teddy Bear,STAYC,2024-05-18,2024-06-05,5,4,13,7,6,1.5,1.5,42,46.69230769230769,73.92307692307692,74.0,True,False,False,0,63.204463131021896,0.0,0,Recurring chart returner
+i don’t think that i like her || charlie puth,I Don’t Think That I Like Her,Charlie Puth,2024-05-29,2024-07-01,5,4,8,3,26,6.5,4.0,46,48.25,73.0,74.0,False,False,False,1,58.116972438542376,0.0,1,Recurring chart returner
+grain of sand || lim young woong,Grain of Sand,Lim Young Woong,2024-06-08,2025-11-22,4,3,515,495,13,4.333333333333333,1.0,7,19.405825242718446,65.14757281553398,72.0,False,False,True,1,88.42312967825372,0.0,1,Sustained chart performer
+do or die || lim young woong,Do or Die,Lim Young Woong,2024-10-10,2025-11-19,4,3,388,371,13,4.333333333333333,2.0,6,16.88659793814433,66.02331606217616,73.0,False,False,True,1,96.6969331370123,0.0,1,Sustained chart performer
+rainy days || v,Rainy Days,V,2024-08-13,2025-03-24,4,3,206,192,16,5.666666666666667,7.0,4,24.762135922330096,85.48058252427184,93.0,False,False,True,1,56.9870394526898,0.0,1,Sustained chart performer
+アイドル || yoasobi,アイドル,YOASOBI,2024-05-18,2024-10-06,4,3,118,106,24,8.0,4.0,7,23.906779661016948,89.27118644067797,92.0,True,False,False,1,58.06857333206433,0.0,1,Sustained chart performer
+small girl (feat. d.o.) || lee young ji,Small girl (feat. D.O.),Lee Young Ji,2025-06-22,2025-10-01,4,3,93,69,7,2.333333333333333,1.0,4,25.83870967741936,74.07608695652173,77.0,False,False,True,0,94.24059030674228,0.0,0,Sustained chart performer
+sudden shower || eclipse,Sudden Shower,ECLIPSE,2025-05-09,2025-08-02,4,3,77,66,8,2.6666666666666665,2.0,26,36.57142857142857,77.01298701298701,79.0,False,False,True,0,83.37761940219126,0.0,0,Sustained chart performer
+"angel pt. 2 (feat. jimin of bts, charlie puth and muni long) || fast & furious: the fast saga & jimin & bts","Angel Pt. 2 (feat. Jimin of BTS, Charlie Puth and Muni Long)",Fast & Furious: The Fast Saga & Jimin & BTS,2024-06-17,2024-11-04,4,3,65,42,76,25.33333333333333,4.0,5,30.815384615384616,73.12307692307692,75.0,False,False,False,1,56.83852221768121,0.0,1,Other moderate performer
+cupid - twin ver. || fifty fifty,Cupid - Twin Ver.,FIFTY FIFTY,2024-05-18,2024-08-06,4,3,65,48,16,5.333333333333333,4.0,10,25.26153846153846,98.21538461538462,99.0,True,False,False,1,61.73573639982308,0.0,1,Sustained chart performer
+baddie || ive,Baddie,IVE,2024-10-14,2025-01-22,4,3,62,49,39,13.0,15.0,10,31.93548387096774,81.01666666666667,83.0,False,False,False,2,88.78863110867266,0.0,2,Sustained chart performer
+sos || kangdaniel,SOS,KANGDANIEL,2024-07-07,2024-09-02,4,3,49,35,9,3.0,1.0,24,32.48979591836735,73.40816326530613,76.0,False,False,False,0,81.08424635677056,0.0,0,Other moderate performer
+flower || jisoo,FLOWER,JISOO,2024-05-18,2024-07-24,4,3,44,35,24,8.0,1.0,17,30.15909090909091,85.27272727272727,86.0,True,False,False,1,67.45427698061236,0.0,1,Other moderate performer
+kill bill || sza,Kill Bill,SZA,2024-05-18,2024-07-04,4,3,43,20,5,1.6666666666666667,1.0,40,45.093023255813954,94.0,94.0,True,False,False,0,54.67877437450663,0.0,0,Other moderate performer
+the planet || bts,The Planet,BTS,2024-05-18,2024-07-16,4,3,41,34,19,6.333333333333333,7.0,18,33.34146341463415,87.51219512195122,89.0,True,False,False,1,50.849660450456,0.0,1,Other moderate performer
+my starry love || lim young woong,My Starry Love,Lim Young Woong,2024-11-12,2025-01-11,4,3,30,27,31,10.333333333333334,7.0,38,45.0,57.06666666666667,58.0,False,False,False,1,72.09982140757702,0.0,1,Other moderate performer
+taste || sabrina carpenter,Taste,Sabrina Carpenter,2025-08-28,2025-09-29,4,3,25,20,8,2.6666666666666665,3.0,29,38.68,93.0,96.0,False,False,False,0,91.69816200964064,0.0,0,Other moderate performer
+spring snow || 10cm,Spring Snow,10CM,2025-05-17,2025-06-13,4,3,22,16,6,2.0,2.0,30,39.22727272727273,74.31818181818181,77.0,False,False,False,0,86.9796298266142,0.0,0,Other moderate performer
+dance the night (from barbie the album) || dua lipa,Dance The Night (From Barbie The Album),Dua Lipa,2024-06-03,2024-08-11,4,3,18,13,52,17.333333333333332,5.0,41,43.888888888888886,95.33333333333331,97.0,False,False,False,1,76.1020552124914,0.0,1,Other moderate performer
+carnival || ¥$ & kanye west & ty dolla $ign,CARNIVAL,¥$ & Kanye West & Ty Dolla $ign,2025-02-13,2025-03-20,4,3,17,9,17,6.333333333333333,6.0,22,39.294117647058826,86.8125,97.0,False,False,True,1,51.18438687933534,0.0,1,Other moderate performer
+sugarcoat (natty solo) || kiss of life,Sugarcoat (NATTY Solo),KISS OF LIFE,2024-08-22,2024-09-13,4,3,17,14,6,2.0,2.0,26,38.70588235294117,73.6470588235294,74.0,False,False,False,0,83.4382428521042,0.0,0,Other moderate performer
+seven (feat. latto) (band ver.) || jung kook & latto,Seven (feat. Latto) (Band Ver.),Jung Kook & Latto,2024-07-19,2024-08-05,4,3,10,4,8,2.6666666666666665,2.0,16,33.6,74.5,77.0,False,False,False,0,89.076867522492,0.0,0,"High-momentum, low-retention"
+loving you || lim young woong,Loving You,Lim Young Woong,2024-11-17,2024-12-07,4,3,8,4,13,4.333333333333333,1.0,46,48.125,56.375,57.0,False,False,False,1,30.6430334958767,0.0,1,Other moderate performer
+candy (feat. zion.t) || jay park,Candy (Feat. Zion.T),Jay Park,2024-05-26,2024-06-09,4,3,7,3,8,2.6666666666666665,3.0,31,44.42857142857143,61.0,66.0,False,False,False,0,69.83250941949065,0.0,0,"High-momentum, low-retention"
+filter || bts,Filter,BTS,2024-06-12,2025-04-07,4,3,7,2,290,97.66666666666669,5.0,31,42.42857142857143,74.42857142857143,76.0,False,False,True,1,30.6430334958767,0.0,1,Brief appearance
+elevator || lim young woong,Elevator,Lim Young Woong,2024-11-16,2024-12-08,4,3,6,3,17,5.666666666666667,1.0,48,49.333333333333336,55.333333333333336,56.0,False,False,False,1,50.849660450456,0.0,1,Brief appearance
+love dive || ive,LOVE DIVE,IVE,2024-05-18,2024-06-19,4,3,6,2,27,9.0,6.0,48,48.833333333333336,83.0,83.0,True,False,False,1,30.6430334958767,0.0,1,Brief appearance
+love station || lim young woong,Love Station,Lim Young Woong,2024-11-17,2024-12-05,4,3,5,2,14,4.666666666666667,2.0,49,49.8,56.0,57.0,False,False,False,1,30.6430334958767,0.0,1,Brief appearance
+super shy || newjeans,Super Shy,NewJeans,2024-07-09,2025-09-19,3,2,408,405,25,12.5,12.5,1,25.32598039215686,87.63144963144963,95.0,False,False,True,1,75.14105722235595,0.0,1,Sustained chart performer
+warmth || lim young woong,Warmth,Lim Young Woong,2025-05-08,2025-11-24,3,2,195,170,4,2.0,2.0,11,22.584615384615383,62.72307692307693,66.0,False,False,True,0,98.48025406031832,0.0,0,Sustained chart performer
+people pt.2 (feat. iu) || agust d,People Pt.2 (feat. IU),Agust D,2024-05-18,2024-11-04,3,2,144,126,27,13.5,13.5,14,25.24305555555556,76.61111111111111,82.0,True,False,False,1,63.50416529036664,0.0,1,Sustained chart performer
+plot twist || tws,plot twist,TWS,2025-01-28,2025-06-17,3,2,130,115,8,4.0,4.0,8,24.0,75.31538461538462,78.0,False,False,True,0,89.92676031105313,0.0,0,Sustained chart performer
+queencard || (g)i-dle,Queencard,(G)I-DLE,2024-05-18,2024-09-29,3,2,119,117,16,8.0,8.0,4,19.51260504201681,87.70588235294117,90.0,True,False,False,1,30.6430334958767,0.0,1,Sustained chart performer
+gods || league of legends & newjeans,GODS,League of Legends & NewJeans,2024-10-06,2025-01-31,3,2,111,109,7,3.5,3.5,4,31.405405405405407,85.72972972972973,88.0,False,False,False,0,54.6430334958767,0.0,0,Sustained chart performer
+fate || (g)i-dle,Fate,(G)I-DLE,2025-02-21,2025-06-04,3,2,96,91,5,2.5,2.5,9,23.885416666666668,72.53125,76.0,False,False,True,0,76.84851835471031,0.0,0,Sustained chart performer
+boom boom bass || riize,Boom Boom Bass,RIIZE,2025-06-18,2025-09-24,3,2,95,91,2,1.0,1.0,12,32.43157894736842,66.74193548387096,69.0,False,False,True,0,74.56935152475381,0.0,0,Sustained chart performer
+kitsch || ive,Kitsch,IVE,2024-05-18,2024-08-19,3,2,92,90,2,1.0,1.0,9,28.065217391304348,79.3804347826087,80.0,True,False,False,0,30.6430334958767,0.0,0,Sustained chart performer
+beautiful things || benson boone,Beautiful Things,Benson Boone,2025-02-01,2025-04-30,3,2,84,82,2,1.0,1.0,20,29.011904761904763,93.61904761904762,100.0,False,False,True,0,86.58726675213724,0.0,0,Sustained chart performer
+super || seventeen,Super,SEVENTEEN,2024-05-18,2024-08-08,3,2,79,48,4,2.0,2.0,13,30.16455696202532,87.54430379746836,88.0,True,False,False,0,65.00081458299509,0.0,0,Sustained chart performer
+let's say goodbye || parc jae jung,Let's Say Goodbye,Parc Jae Jung,2024-07-14,2024-10-01,3,2,78,45,2,1.0,1.0,30,39.57692307692308,53.93589743589744,55.0,False,False,False,0,85.15907882140198,0.0,0,Sustained chart performer
+midas touch || kiss of life,Midas Touch,KISS OF LIFE,2025-04-05,2025-06-29,3,2,78,74,8,4.0,4.0,9,27.653846153846157,79.5,82.0,False,False,False,0,94.29369216040848,0.0,0,Sustained chart performer
+touch || katseye,Touch,KATSEYE,2025-08-26,2025-11-15,3,2,78,68,4,2.0,2.0,16,32.08974358974359,83.56410256410257,86.0,False,False,False,0,80.81724508590911,0.0,0,Sustained chart performer
+wherever u r (ft. v of bts) || umi & v,wherever u r (ft. V of BTS),UMI & V,2024-12-31,2025-03-16,3,2,69,66,5,3.0,3.0,14,27.956521739130437,87.36764705882354,90.0,False,False,True,0,58.116972438542376,0.0,0,Sustained chart performer
+fry’s dream || akmu,Fry’s Dream,AKMU,2024-08-23,2024-10-26,3,2,53,45,12,6.0,6.0,18,32.943396226415096,62.18867924528302,66.0,False,False,False,1,71.28075960564105,0.0,1,Sustained chart performer
+bling-bang-bang-born || creepy nuts,Bling-Bang-Bang-Born,Creepy Nuts,2025-01-24,2025-03-30,3,2,43,20,20,10.5,10.5,34,42.69767441860465,90.4186046511628,92.0,False,False,True,1,84.99154345282417,0.0,1,Other moderate performer
+fortnight (feat. post malone) || taylor swift,Fortnight (feat. Post Malone),Taylor Swift,2025-04-21,2025-06-06,3,2,43,36,4,2.0,2.0,9,24.76744186046512,93.97674418604652,96.0,False,False,False,0,51.18438687933534,0.0,0,Other moderate performer
+"yes, and? || ariana grande","yes, and?",Ariana Grande,2025-01-14,2025-03-19,3,2,43,30,20,10.5,10.5,13,30.65116279069768,92.46511627906976,97.0,False,False,True,1,82.46693520846047,0.0,1,Other moderate performer
+pump up the volume! || plave,Pump Up The Volume!,PLAVE,2025-08-22,2025-11-02,3,2,40,25,33,16.5,16.5,13,34.875,63.875,67.0,False,False,False,1,96.21476438676736,0.0,1,Other moderate performer
+vampire || olivia rodrigo,vampire,Olivia Rodrigo,2024-07-02,2024-08-12,3,2,38,21,4,2.0,2.0,21,39.39473684210526,96.5,99.0,False,False,False,0,77.09982140757702,0.0,0,Other moderate performer
+"how can i love the heartbreak, you're the one i love || akmu","How can I love the heartbreak, you're the one I love",AKMU,2025-10-15,2025-11-18,3,2,33,24,2,1.0,1.0,34,42.09090909090909,61.21212121212121,62.0,False,False,False,0,65.87386000369501,0.0,0,Other moderate performer
+better things || aespa,Better Things,aespa,2024-08-19,2024-10-06,3,2,32,19,17,8.5,8.5,30,43.3125,78.90322580645162,81.0,False,False,False,1,83.42161808094323,0.0,1,Other moderate performer
+stupid in love (feat. huh yunjin of le sserafim) || max,STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM),MAX,2025-02-18,2025-04-20,3,2,31,28,28,15.0,15.0,28,42.03225806451613,73.3225806451613,76.0,False,False,True,2,76.1020552124914,0.0,2,Other moderate performer
+sweet night || v,Sweet Night,V,2024-08-13,2024-09-08,3,2,23,19,4,2.0,2.0,31,42.391304347826086,79.91304347826087,81.0,False,False,False,0,75.6106181313298,0.0,0,Other moderate performer
+klaxon || (g)i-dle,Klaxon,(G)I-DLE,2025-07-22,2025-08-16,3,2,22,17,3,2.0,2.0,36,45.59090909090909,74.27272727272727,75.0,False,False,True,0,68.07338804942363,0.0,0,Other moderate performer
+love me like this || nmixx,Love Me Like This,NMIXX,2024-05-18,2024-06-07,3,2,18,16,3,1.5,1.5,37,43.66666666666666,77.16666666666667,80.0,True,False,False,0,30.6430334958767,0.0,0,Other moderate performer
+lovin on me || jack harlow,Lovin On Me,Jack Harlow,2025-01-14,2025-01-31,3,2,15,8,3,1.5,1.5,39,47.53333333333333,99.0,99.0,False,False,False,0,65.00081458299509,0.0,0,Other moderate performer
+vancouver || big naughty,Vancouver,BIG Naughty,2024-06-05,2024-09-22,3,2,9,6,101,50.5,50.5,33,42.0,58.55555555555556,59.0,False,False,False,1,76.69959802708557,0.0,1,"High-momentum, low-retention"
+seven (feat. latto) (alesso remix) || jung kook & latto,Seven (feat. Latto) (Alesso Remix),Jung Kook & Latto,2024-08-26,2024-09-08,3,2,8,5,6,3.0,3.0,17,26.625,68.0,72.0,False,False,False,0,82.128169455657,0.0,0,"High-momentum, low-retention"
+crooked || g-dragon,CROOKED,G-DRAGON,2025-11-02,2025-11-27,3,2,7,4,19,9.5,9.5,37,45.142857142857146,61.71428571428572,65.0,False,True,False,1,83.37495171286369,0.0,1,"High-momentum, low-retention"
+drowning || woodz,Drowning,WOODZ,2025-11-13,2025-11-22,3,2,7,5,3,1.5,1.5,49,49.285714285714285,60.285714285714285,61.0,False,False,False,0,49.3418421332557,0.0,0,Brief appearance
+in bloom || zerobaseone,In Bloom,ZEROBASEONE,2024-07-13,2024-07-22,3,2,6,3,4,2.0,2.0,39,46.333333333333336,75.66666666666667,79.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+intro: singularity || bts,Intro: Singularity,BTS,2024-08-18,2024-08-28,3,2,6,3,5,2.5,2.5,45,47.333333333333336,71.0,72.0,False,False,False,0,76.1020552124914,0.0,0,"High-momentum, low-retention"
+like crazy (instrumental) || jimin,Like Crazy (Instrumental),Jimin,2024-06-11,2024-06-22,3,2,6,2,6,3.0,3.0,41,46.0,68.0,68.0,False,False,False,0,50.849660450456,0.0,0,Brief appearance
+like crazy || jimin,Like Crazy,Jimin,2024-05-18,2025-11-27,2,1,553,469,1,1.0,1.0,1,6.690777576853527,89.21157323688969,96.0,True,True,True,0,48.885773629905,0.0,0,Sustained chart performer
+standing next to you || jung kook,Standing Next to You,Jung Kook,2024-11-04,2025-11-27,2,1,383,266,1,2.0,2.0,3,8.412532637075717,91.82460732984292,98.0,False,True,True,0,74.05266796925298,0.0,0,Sustained chart performer
+home || lim young woong,Home,Lim Young Woong,2025-05-08,2025-11-22,2,1,191,169,6,6.0,6.0,12,23.24607329842932,62.63350785340314,66.0,False,False,True,0,98.19358242964076,0.0,0,Sustained chart performer
+birds of a feather || billie eilish,BIRDS OF A FEATHER,Billie Eilish,2025-05-21,2025-11-24,2,1,185,179,1,1.0,1.0,15,29.52972972972973,97.48648648648648,100.0,False,False,True,0,88.17508495736736,0.0,0,Sustained chart performer
+armageddon || aespa,Armageddon,aespa,2025-05-29,2025-11-27,2,1,180,173,1,1.0,1.0,4,23.322222222222223,73.94972067039106,80.0,False,True,True,0,82.74855138591079,0.0,0,Sustained chart performer
+yes or no || jung kook,Yes or No,Jung Kook,2024-11-04,2025-05-08,2,1,179,176,4,4.0,4.0,7,23.01675977653631,86.12359550561797,90.0,False,False,True,0,52.82348462369624,0.0,0,Sustained chart performer
+take two || bts,Take Two,BTS,2024-06-11,2024-11-17,2,1,155,144,5,5.0,5.0,5,27.651612903225807,89.3225806451613,96.0,False,False,False,0,85.57524955351894,0.0,0,Sustained chart performer
+to. x || taeyeon,To. X,TAEYEON,2024-11-28,2025-05-07,2,1,154,151,4,4.0,4.0,12,24.12987012987013,75.2483660130719,77.0,False,False,True,0,97.63127662790632,0.0,0,Sustained chart performer
+spicy || aespa,Spicy,aespa,2024-05-18,2024-09-17,2,1,121,118,2,2.0,2.0,3,21.859504132231404,83.16666666666667,85.0,True,False,False,0,52.56969023452153,0.0,0,Sustained chart performer
+million dollar baby || tommy richman,MILLION DOLLAR BABY,Tommy Richman,2025-05-09,2025-09-07,2,1,118,117,2,2.0,2.0,12,26.55084745762712,90.77966101694916,99.0,False,False,True,0,89.63749097240495,0.0,0,Sustained chart performer
+smart || le sserafim,Smart,LE SSERAFIM,2025-02-21,2025-06-20,2,1,116,91,1,1.0,1.0,9,24.27586206896552,77.87826086956522,87.0,False,False,True,0,86.74052872314815,0.0,0,Sustained chart performer
+sticky || kiss of life,Sticky,KISS OF LIFE,2025-07-02,2025-10-21,2,1,109,108,1,1.0,1.0,6,17.788990825688074,79.59633027522936,82.0,False,False,True,0,78.88547970820574,0.0,0,Sustained chart performer
+still with you || jung kook,Still With You,Jung Kook,2024-07-05,2024-10-23,2,1,109,108,2,2.0,2.0,8,23.174311926605505,86.29357798165138,91.0,False,False,False,0,53.84604101467368,0.0,0,Sustained chart performer
+love 119 || riize,Love 119,RIIZE,2025-01-07,2025-04-27,2,1,106,101,2,2.0,2.0,8,26.32075471698113,70.35849056603773,73.0,False,False,True,0,68.2677542702624,0.0,0,Sustained chart performer
+"steal the show - from ""elemental"" || lauv","Steal The Show - From ""Elemental""",Lauv,2024-06-19,2024-10-03,2,1,105,80,2,2.0,2.0,8,27.6,76.61904761904762,79.0,False,False,False,0,88.39292572458696,0.0,0,Sustained chart performer
+happy || day6,HAPPY,DAY6,2025-03-21,2025-11-27,2,1,92,91,157,160.0,160.0,4,12.315217391304348,62.22826086956522,64.0,False,True,True,1,79.78969482529853,0.0,1,Sustained chart performer
+sheesh || babymonster,SHEESH,BABYMONSTER,2025-04-03,2025-07-05,2,1,91,89,3,3.0,3.0,9,22.494505494505493,85.26373626373626,88.0,False,False,False,0,78.34842877857339,0.0,0,Sustained chart performer
+spot! || zico & jennie,SPOT!,ZICO & JENNIE,2025-04-28,2025-10-22,2,1,90,88,86,87.0,87.0,2,18.766666666666666,83.47777777777777,87.0,False,False,True,1,79.93777257738539,0.0,1,Sustained chart performer
+cool with you || newjeans,Cool With You,NewJeans,2024-07-23,2024-10-19,2,1,86,85,3,3.0,3.0,4,20.76744186046512,86.96511627906976,89.0,False,False,False,0,54.6430334958767,0.0,0,Sustained chart performer
+踊り子 || vaundy,踊り子,Vaundy,2025-06-30,2025-09-26,2,1,85,83,2,2.0,2.0,14,33.61176470588235,70.50588235294117,71.0,False,False,True,0,82.60056600921513,0.0,0,Sustained chart performer
+crazy || le sserafim,CRAZY,LE SSERAFIM,2025-09-01,2025-11-23,2,1,83,81,1,1.0,1.0,4,13.566265060240964,77.20481927710843,80.0,False,False,False,0,81.53062664106281,0.0,0,Sustained chart performer
+love wins all || iu,Love wins all,IU,2025-01-26,2025-04-22,2,1,83,81,1,1.0,1.0,6,25.80722891566265,80.43373493975903,84.0,False,False,True,0,79.93777257738539,0.0,0,Sustained chart performer
+love lee || akmu,Love Lee,AKMU,2024-08-22,2024-11-12,2,1,82,81,1,1.0,1.0,8,20.414634146341463,76.01234567901234,81.0,False,False,False,0,98.8922511043058,0.0,0,Sustained chart performer
+bam yang gang || bibi,Bam Yang Gang,BIBI,2025-02-15,2025-05-07,2,1,75,72,4,4.0,4.0,4,19.37333333333333,74.33333333333333,77.0,False,False,True,0,98.02243882229774,0.0,0,Sustained chart performer
+christmas tree || v,Christmas Tree,V,2024-07-02,2024-09-19,2,1,72,70,8,8.0,8.0,16,33.625,83.20833333333333,84.0,False,False,False,1,81.5581237158421,0.0,1,Sustained chart performer
+standing next to you (usher remix) || jung kook & usher,Standing Next to You (USHER Remix),Jung Kook & USHER,2024-12-02,2025-02-25,2,1,72,57,14,14.0,14.0,15,26.5,81.07042253521126,83.0,False,False,False,1,82.76810137779295,0.0,1,Sustained chart performer
+for us || v,For Us,V,2024-09-10,2025-01-09,2,1,71,61,51,51.0,51.0,10,26.5774647887324,84.28169014084507,86.0,False,False,False,1,71.70226571641315,0.0,1,Sustained chart performer
+slow dancing (piano ver.) || v,Slow Dancing (Piano Ver.),V,2024-09-10,2024-12-31,2,1,60,59,53,53.0,53.0,13,25.216666666666665,85.53333333333333,87.0,False,False,False,1,72.16324131251433,0.0,1,Sustained chart performer
+we can't be friends (wait for your love) || ariana grande,we can't be friends (wait for your love),Ariana Grande,2025-03-11,2025-05-11,2,1,59,55,1,1.0,1.0,15,28.54237288135593,93.66101694915254,96.0,False,False,True,0,80.1900469714868,0.0,0,Sustained chart performer
+cupid || fifty fifty,Cupid,FIFTY FIFTY,2024-05-18,2024-07-12,2,1,52,48,4,4.0,4.0,15,26.134615384615383,87.76923076923077,88.0,True,False,False,0,66.89210274382904,0.0,0,Sustained chart performer
+antifragile || le sserafim,ANTIFRAGILE,LE SSERAFIM,2024-05-18,2024-07-18,2,1,50,48,12,12.0,12.0,26,35.12,77.4,79.0,True,False,False,1,30.6430334958767,0.0,1,Sustained chart performer
+meow || meovv,MEOW,MEOVV,2025-09-08,2025-10-26,2,1,48,46,1,1.0,1.0,8,24.4375,69.83333333333333,76.0,False,False,False,0,99.15429489583974,0.0,0,Sustained chart performer
+thirsty || aespa,Thirsty,aespa,2024-05-18,2024-07-04,2,1,47,46,1,1.0,1.0,17,34.40425531914894,76.85106382978724,77.0,True,False,False,0,30.6430334958767,0.0,0,Sustained chart performer
+girls never die || triples,Girls Never Die,tripleS,2025-05-11,2025-06-27,2,1,46,42,2,2.0,2.0,14,29.130434782608692,68.45652173913044,71.0,False,False,False,0,89.85824576332865,0.0,0,Slow-building performer
+impossible || riize,Impossible,RIIZE,2025-04-20,2025-06-21,2,1,40,36,23,23.0,23.0,11,26.65,65.87179487179488,70.0,False,False,False,1,88.85065418572492,0.0,1,Other moderate performer
+love you with all my heart || crush,Love You With All My Heart,Crush,2025-04-17,2025-05-25,2,1,34,33,5,5.0,5.0,19,35.05882352941177,77.55882352941177,80.0,False,False,False,0,86.41559408573556,0.0,0,Other moderate performer
+holssi || iu,Holssi,IU,2025-02-22,2025-03-26,2,1,29,28,1,2.0,2.0,11,30.86206896551724,67.79310344827586,71.0,False,False,True,0,92.89933321763084,0.0,0,Other moderate performer
+trust in me || lim young woong,Trust in me,Lim Young Woong,2024-11-13,2024-12-08,2,1,25,15,1,1.0,1.0,42,46.0,57.8,59.0,False,False,False,0,61.58681607219836,0.0,0,Other moderate performer
+baggy jeans || nct,Baggy Jeans,NCT,2024-08-30,2024-09-28,2,1,24,23,6,6.0,6.0,23,37.54166666666666,61.29166666666666,64.0,False,False,False,0,56.31220642820752,0.0,0,Other moderate performer
+bite me || enhypen,Bite Me,ENHYPEN,2024-05-24,2024-06-18,2,1,23,18,3,3.0,3.0,23,42.869565217391305,84.91304347826087,89.0,False,False,False,0,96.67083289011808,0.0,0,Other moderate performer
+nice guy || boynextdoor,Nice Guy,BOYNEXTDOOR,2025-09-11,2025-10-04,2,1,20,19,4,4.0,4.0,19,34.55,66.3,70.0,False,False,False,0,94.62503988937348,0.0,0,Other moderate performer
+but sometimes || boynextdoor,But Sometimes,BOYNEXTDOOR,2024-09-06,2024-09-27,2,1,19,18,3,3.0,3.0,31,41.1578947368421,66.63157894736842,70.0,False,False,False,0,56.31220642820752,0.0,0,Other moderate performer
+fighting (feat. lee young ji) || bss,Fighting (Feat. Lee Young Ji),BSS,2024-05-18,2024-06-07,2,1,18,16,3,3.0,3.0,43,45.77777777777778,78.0,78.0,True,False,False,0,30.6430334958767,0.0,0,Other moderate performer
+chk chk boom || stray kids,Chk Chk Boom,Stray Kids,2025-07-21,2025-08-09,2,1,17,14,3,3.0,3.0,28,40.35294117647059,64.23529411764706,73.0,False,False,False,0,30.6430334958767,0.0,0,Other moderate performer
+super lady || (g)i-dle,Super Lady,(G)I-DLE,2025-02-01,2025-02-16,2,1,14,12,2,2.0,2.0,32,39.42857142857143,78.07142857142857,82.0,False,False,False,0,51.87611620264361,0.0,0,Other moderate performer
+maestro || seventeen,MAESTRO,SEVENTEEN,2025-05-01,2025-05-16,2,1,13,11,3,3.0,3.0,14,33.23076923076923,76.6923076923077,82.0,False,False,False,0,90.11833847463036,0.0,0,Other moderate performer
+stay alive (prod. suga of bts) || jung kook,Stay Alive (Prod. SUGA of BTS),Jung Kook,2024-07-07,2024-08-12,2,1,13,12,24,24.0,24.0,34,39.30769230769231,82.3076923076923,83.0,False,False,False,1,79.51419221919281,0.0,1,Other moderate performer
+all i want for christmas is you || mariah carey,All I Want for Christmas Is You,Mariah Carey,2024-12-11,2024-12-27,2,1,12,11,5,5.0,5.0,9,26.166666666666668,99.75,100.0,False,False,False,0,45.75581545076391,0.0,0,Other moderate performer
+broken melodies || nct dream,Broken Melodies,NCT DREAM,2024-06-21,2024-07-21,2,1,12,10,19,19.0,19.0,12,33.416666666666664,66.58333333333333,72.0,False,False,False,1,78.71972746460344,0.0,1,Other moderate performer
+way 4 luv || plave,WAY 4 LUV,PLAVE,2025-08-23,2025-10-27,2,1,12,9,54,54.0,54.0,41,46.5,59.16666666666666,61.0,False,False,False,1,82.18067226890756,0.0,1,Other moderate performer
+3d (feat. jack harlow) (instrumental) || jung kook & jack harlow,3D (feat. Jack Harlow) (Instrumental),Jung Kook & Jack Harlow,2024-09-30,2024-10-13,2,1,11,6,3,3.0,3.0,9,28.09090909090909,62.11111111111112,74.0,False,False,False,0,86.91075417508776,0.0,0,"High-momentum, low-retention"
+jealousyvalhalla || yanghongwon,Jealousyvalhalla,YANGHONGWON,2025-05-19,2025-06-01,2,1,11,7,3,3.0,3.0,14,30.818181818181817,44.3,48.0,False,False,False,0,72.08274315722291,0.0,0,"High-momentum, low-retention"
+i will come to you || jin,I will come to you,Jin,2025-11-17,2025-11-27,2,1,10,5,1,1.0,1.0,25,35.7,61.0,74.0,False,True,False,0,88.88245651358478,0.0,0,"High-momentum, low-retention"
+night dancer - big naughty remix || imase & big naughty,NIGHT DANCER - BIG Naughty Remix,imase & BIG Naughty,2024-05-21,2024-06-09,2,1,10,7,10,10.0,10.0,37,43.8,57.5,61.0,False,False,False,1,86.49005424954792,0.0,1,"High-momentum, low-retention"
+snowman || sia,Snowman,Sia,2024-12-17,2024-12-27,2,1,10,7,1,1.0,1.0,14,30.0,94.0,94.0,False,False,False,0,69.99336856661387,0.0,0,"High-momentum, low-retention"
+fact check || nct 127,Fact Check,NCT 127,2024-10-07,2024-10-20,2,1,9,7,5,5.0,5.0,23,37.22222222222222,68.375,75.0,False,False,False,0,76.1020552124914,0.0,0,"High-momentum, low-retention"
+field trip || ¥$ & kanye west & ty dolla $ign,FIELD TRIP,¥$ & Kanye West & Ty Dolla $ign,2025-08-04,2025-08-25,2,1,9,7,12,13.0,13.0,19,28.88888888888889,77.5,81.0,False,False,True,1,86.40747064981889,0.0,1,"High-momentum, low-retention"
+greedy || tate mcrae,greedy,Tate McRae,2024-10-04,2024-10-13,2,1,9,5,1,1.0,1.0,45,47.333333333333336,94.88888888888889,96.0,False,False,False,0,71.70226571641315,0.0,0,"High-momentum, low-retention"
+i had some help (feat. morgan wallen) || post malone & morgan wallen,I Had Some Help (Feat. Morgan Wallen),Post Malone & Morgan Wallen,2025-05-12,2025-05-23,2,1,9,8,3,3.0,3.0,31,40.44444444444444,89.44444444444444,95.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+dare to love (feat. big naughty) || b.i,Dare to Love (feat. BIG Naughty),B.I,2024-06-25,2024-07-04,2,1,8,7,2,2.0,2.0,43,46.625,63.75,64.0,False,False,False,0,77.09982140757702,0.0,0,"High-momentum, low-retention"
+guess featuring billie eilish || charli xcx & billie eilish,Guess featuring Billie Eilish,Charli xcx & Billie Eilish,2025-08-07,2025-08-16,2,1,8,5,1,2.0,2.0,35,42.75,88.375,91.0,False,False,True,0,88.83145969913616,0.0,0,"High-momentum, low-retention"
+last christmas - single version || wham!,Last Christmas - Single Version,Wham!,2024-12-17,2024-12-27,2,1,8,5,3,3.0,3.0,13,28.375,89.0,89.0,False,False,False,0,72.86939239386626,0.0,0,"High-momentum, low-retention"
+little light || doyoung,Little Light,DOYOUNG,2025-04-25,2025-05-04,2,1,8,4,2,2.0,2.0,29,40.375,66.625,71.0,False,False,False,0,81.31997995733936,0.0,0,"High-momentum, low-retention"
+i’ll see you there tomorrow || tomorrow x together,I’ll See You There Tomorrow,TOMORROW X TOGETHER,2025-04-18,2025-04-26,2,1,7,4,2,2.0,2.0,40,43.85714285714285,77.71428571428571,78.0,False,False,False,0,54.71972746460344,0.0,0,Brief appearance
+the astronaut || jin,The Astronaut,Jin,2025-06-09,2025-11-01,2,1,7,6,137,139.0,139.0,27,36.71428571428572,82.0,83.0,False,False,True,1,75.22714828769615,0.0,1,"High-momentum, low-retention"
+3d (justin timberlake remix) || jung kook & justin timberlake,3D (Justin Timberlake Remix),Jung Kook & Justin Timberlake,2024-11-25,2024-12-05,2,1,6,3,5,5.0,5.0,21,32.5,73.0,76.0,False,False,False,0,69.83250941949065,0.0,0,"High-momentum, low-retention"
+big dawgs || hanumankind & kalmi,Big Dawgs,Hanumankind & Kalmi,2025-08-25,2025-08-31,2,1,6,3,1,1.0,1.0,48,48.16666666666666,92.0,92.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+come back to me || rm,Come back to me,RM,2025-05-12,2025-05-26,2,1,6,5,9,9.0,9.0,21,31.0,72.5,78.0,False,False,False,1,53.84604101467368,0.0,1,Brief appearance
+k-pop || travis scott & bad bunny & the weeknd,K-POP,Travis Scott & Bad Bunny & The Weeknd,2024-07-23,2024-07-30,2,1,6,4,2,2.0,2.0,39,44.66666666666666,73.83333333333333,92.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+seven (feat. latto) (summer mix) || jung kook & latto,Seven (feat. Latto) (Summer Mix),Jung Kook & Latto,2024-07-19,2024-07-28,2,1,6,4,4,4.0,4.0,12,25.666666666666668,72.66666666666667,78.0,False,False,False,0,92.91183468723932,0.0,0,"High-momentum, low-retention"
+discord || qwer,Discord,QWER,2024-12-10,2024-12-16,2,1,5,3,2,2.0,2.0,44,48.2,58.4,59.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+steady || nct wish,Steady,NCT WISH,2025-09-26,2025-10-02,2,1,5,4,2,2.0,2.0,25,36.0,53.6,59.0,False,False,False,0,93.66547511742873,0.0,0,"High-momentum, low-retention"
+that's what i like || bruno mars,That's What I Like,Bruno Mars,2024-06-19,2025-11-12,2,1,5,3,502,507.0,507.0,38,45.2,87.0,87.0,False,False,True,1,69.40699477659152,0.0,1,"High-momentum, low-retention"
+why? || plave,Why?,PLAVE,2025-08-26,2025-09-03,2,1,5,3,4,4.0,4.0,34,42.0,54.2,55.0,False,False,False,0,75.22714828769615,0.0,0,"High-momentum, low-retention"
+chihiro || billie eilish,CHIHIRO,Billie Eilish,2025-05-19,2025-05-25,2,1,4,3,3,3.0,3.0,46,46.75,83.5,92.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+click like (prod. crush) (feat. paul blanco) || various artists,Click Like (Prod. Crush) (Feat. Paul Blanco),Various Artists,2024-09-07,2024-09-13,2,1,4,3,3,3.0,3.0,41,43.75,56.75,66.0,False,False,False,0,78.23886316685235,0.0,0,"High-momentum, low-retention"
+cupido || engel montaz & kuv507 & latinnites music,Cupido,Engel Montaz & Kuv507 & Latinnites Music,2025-01-06,2025-01-10,2,1,4,3,1,1.0,1.0,25,37.75,69.0,70.0,False,False,False,0,45.75581545076391,0.0,0,Brief appearance
+like that || future & metro boomin,Like That,Future & Metro Boomin,2025-03-27,2025-03-31,2,1,4,3,1,1.0,1.0,45,46.0,90.0,92.0,False,False,False,0,68.35341984895224,0.0,0,"High-momentum, low-retention"
+pleasure shop || key,Pleasure Shop,KEY,2025-09-25,2025-09-29,2,1,4,3,1,1.0,1.0,40,45.25,52.25,57.0,False,False,False,0,79.35005514530928,0.0,0,"High-momentum, low-retention"
+euphoria || kendrick lamar,euphoria,Kendrick Lamar,2025-05-03,2025-05-06,2,1,3,2,1,1.0,1.0,42,46.66666666666666,81.0,89.0,False,False,False,0,90.9002933618484,0.0,0,"High-momentum, low-retention"
+lost and found || kinglee & lil' flip,Lost and Found,KingLee & Lil' Flip,2024-12-28,2025-01-17,2,1,3,2,18,18.0,18.0,8,14.333333333333334,59.333333333333336,66.0,False,False,False,1,48.14679289437294,0.0,1,Brief appearance
+no tomorrow - spotify singles || various artists,No Tomorrow - Spotify Singles,Various Artists,2025-04-08,2025-04-11,2,1,3,2,1,1.0,1.0,46,48.0,41.0,48.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+you & me (coachella ver.) || jennie,You & Me (Coachella ver.),JENNIE,2024-10-07,2024-10-11,2,1,3,2,2,2.0,2.0,4,12.0,75.0,76.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+all or nothing || j money & kinglee,All Or Nothing,J Money & KingLee,2024-12-22,2025-01-17,2,1,2,1,25,25.0,25.0,26,28.0,48.5,52.0,False,False,False,1,30.6430334958767,0.0,1,Brief appearance
+mars || d.o.,Mars,D.O.,2025-05-12,2025-05-18,2,1,2,1,5,5.0,5.0,47,47.5,67.5,70.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+tick-tack || illit,Tick-Tack,ILLIT,2025-11-24,2025-11-27,2,1,2,1,2,2.0,2.0,49,49.5,73.5,74.0,False,True,False,0,30.6430334958767,0.0,0,Brief appearance
+녹아내려요 melt down || day6,녹아내려요 Melt Down,DAY6,2025-10-05,2025-10-07,2,1,2,1,1,1.0,1.0,30,35.0,55.0,55.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+"무제(無題) (untitled, 2014) || g-dragon","무제(無題) (Untitled, 2014)",G-DRAGON,2025-11-05,2025-11-27,2,1,2,1,21,21.0,21.0,43,46.5,59.5,61.0,False,True,False,1,30.6430334958767,0.0,1,Brief appearance
+예뻤어 || day6,예뻤어,DAY6,2025-10-05,2025-10-07,2,1,2,1,1,1.0,1.0,43,43.5,49.0,49.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+한 페이지가 될 수 있게 || day6,한 페이지가 될 수 있게,DAY6,2025-10-05,2025-10-07,2,1,2,1,1,1.0,1.0,35,35.5,52.0,52.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+polaroid || lim young woong,Polaroid,Lim Young Woong,2024-05-18,2025-10-11,1,0,507,507,0,,,10,24.5207100591716,62.108481262327416,68.0,True,False,True,0,,,0,Sustained chart performer
+seven (feat. latto) (explicit ver.) || jung kook,Seven (feat. Latto) (Explicit Ver.),Jung Kook & Latto,2024-07-16,2025-11-27,1,0,495,495,0,,,1,2.5171717171717174,89.0910931174089,100.0,False,True,True,0,54.6430334958767,0.0,0,Sustained chart performer
+love me again || v,Love Me Again,V,2024-08-13,2025-11-27,1,0,467,467,0,,,3,20.43468950749465,88.51820128479658,95.0,False,True,True,0,74.849660450456,0.0,0,Sustained chart performer
+like crazy (english version) || jimin,Like Crazy (English Version),Jimin,2024-05-18,2025-07-23,1,0,428,428,0,,,2,4.294392523364486,82.19626168224299,90.0,True,False,True,0,,,0,Sustained chart performer
+set me free pt.2 || jimin,Set Me Free Pt.2,Jimin,2024-05-18,2025-07-23,1,0,428,428,0,,,4,6.25,81.10514018691589,87.0,True,False,True,0,,,0,Sustained chart performer
+3d (feat. jack harlow) || jung kook,3D (feat. Jack Harlow),Jung Kook & Jack Harlow,2024-09-30,2025-11-27,1,0,419,419,0,,,2,7.3031026252983295,81.47721822541966,89.0,False,True,True,0,48.14679289437294,0.0,0,Sustained chart performer
+closer than this || jimin,Closer Than This,Jimin,2024-12-24,2025-11-27,1,0,334,334,0,,,2,7.982035928143713,80.66167664670658,93.0,False,True,True,0,52.82348462369624,0.0,0,Sustained chart performer
+magnetic || illit,Magnetic,ILLIT,2025-03-27,2025-11-27,1,0,244,244,0,,,1,14.631147540983608,87.40983606557377,94.0,False,True,True,0,88.92983389225111,0.0,0,Sustained chart performer
+"angel pt. 1 (feat. jimin of bts, jvke & muni long) || fast & furious: the fast saga & jimin & bts","Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long)",Fast & Furious: The Fast Saga,2024-05-20,2024-12-23,1,0,218,218,0,,,1,13.573394495412844,81.8211009174312,90.0,False,False,False,0,91.54690990320178,0.0,0,Sustained chart performer
+supernova || aespa,Supernova,aespa,2025-05-15,2025-11-27,1,0,195,195,0,,,1,14.476923076923075,71.92227979274611,81.0,False,True,True,0,80.75996394560488,0.0,0,Sustained chart performer
+how sweet || newjeans,How Sweet,NewJeans,2025-05-26,2025-11-27,1,0,184,184,0,,,1,16.456521739130434,81.02173913043478,85.0,False,True,True,0,54.6430334958767,0.0,0,Sustained chart performer
+espresso || sabrina carpenter,Espresso,Sabrina Carpenter,2025-04-17,2025-10-11,1,0,176,176,0,,,11,27.988636363636363,96.44886363636364,100.0,False,False,True,0,85.71714935141279,0.0,0,Sustained chart performer
+i am || ive,I AM,IVE,2024-05-18,2024-10-23,1,0,159,159,0,,,2,22.132075471698112,86.41509433962264,89.0,True,False,False,0,,,0,Sustained chart performer
+supernatural || newjeans,Supernatural,NewJeans,2025-06-22,2025-11-27,1,0,157,157,0,,,1,13.617834394904458,80.22435897435898,83.0,False,True,True,0,55.27461244324511,0.0,0,Sustained chart performer
+smeraldo garden marching band (feat. loco) || jimin,Smeraldo Garden Marching Band (feat. Loco),Jimin & Loco,2025-06-30,2025-11-27,1,0,149,149,0,,,2,5.624161073825503,77.49664429530202,93.0,False,True,True,0,55.27461244324511,0.0,0,Sustained chart performer
+"eve, psyche & the bluebeard’s wife || le sserafim","Eve, Psyche & The Bluebeard’s wife",LE SSERAFIM,2024-05-26,2024-10-03,1,0,131,131,0,,,9,25.404580152671755,84.03053435114504,87.0,False,False,False,0,86.12892245505797,0.0,0,Sustained chart performer
+be mine || jimin,Be Mine,Jimin,2025-07-21,2025-11-27,1,0,129,129,0,,,2,3.116279069767442,80.11627906976744,83.0,False,True,True,0,52.82348462369624,0.0,0,Sustained chart performer
+interlude : showtime || jimin,Interlude : Showtime,Jimin,2025-07-21,2025-11-27,1,0,129,129,0,,,8,18.356589147286822,73.43410852713178,78.0,False,True,True,0,71.52229326107525,0.0,0,Sustained chart performer
+rebirth (intro) || jimin,Rebirth (Intro),Jimin,2025-07-21,2025-11-27,1,0,129,129,0,,,7,12.356589147286822,75.0,79.0,False,True,True,0,73.03011157827554,0.0,0,Sustained chart performer
+slow dance (feat. sofia carson) || jimin,Slow Dance (feat. Sofia Carson),Jimin,2025-07-21,2025-11-27,1,0,129,129,0,,,6,11.813953488372093,76.01550387596899,80.0,False,True,True,0,53.84604101467368,0.0,0,Sustained chart performer
+who || jimin,Who,Jimin,2025-07-21,2025-11-27,1,0,129,129,0,,,1,1.0,92.7984496124031,95.0,False,True,True,0,53.84604101467368,0.0,0,Sustained chart performer
+supersonic || fromis_9,Supersonic,fromis_9,2025-08-15,2025-11-27,1,0,105,105,0,,,10,17.847619047619048,71.05714285714286,73.0,False,True,False,0,85.73948740055648,0.0,0,Sustained chart performer
+die with a smile || lady gaga & bruno mars,Die With A Smile,Lady Gaga & Bruno Mars,2025-08-17,2025-11-27,1,0,103,103,0,,,10,17.25242718446602,97.75490196078432,100.0,False,True,False,0,93.84320816934368,0.0,0,Sustained chart performer
+unforgiven (feat. nile rodgers) || le sserafim,UNFORGIVEN (feat. Nile Rodgers),LE SSERAFIM,2024-05-18,2024-08-28,1,0,103,103,0,,,2,23.689320388349515,87.77669902912622,89.0,True,False,False,0,,,0,Sustained chart performer
+never let go || jung kook,Never Let Go,Jung Kook,2025-06-09,2025-09-06,1,0,88,88,0,,,9,23.204545454545453,86.69318181818181,90.0,False,False,True,0,72.73240808648576,0.0,0,Sustained chart performer
+fast forward || jeon somi,Fast Forward,JEON SOMI,2024-08-09,2024-10-23,1,0,76,76,0,,,10,21.63157894736842,73.1842105263158,75.0,False,False,False,0,99.46586309407174,0.0,0,Sustained chart performer
+paint the town red || doja cat,Paint The Town Red,Doja Cat,2024-08-31,2024-11-03,1,0,65,65,0,,,13,26.923076923076923,87.83076923076923,100.0,False,False,False,0,85.4736730135092,0.0,0,Sustained chart performer
+my name is malguem || qwer,My Name is Malguem,QWER,2025-09-25,2025-11-27,1,0,64,64,0,,,8,20.234375,58.625,61.0,False,True,False,0,97.90396878271628,0.0,0,Sustained chart performer
+heya || ive,HEYA,IVE,2025-05-01,2025-06-30,1,0,61,61,0,,,9,20.508196721311474,61.72131147540984,66.0,False,False,False,0,94.89409301362116,0.0,0,Sustained chart performer
+right now || newjeans,Right Now,NewJeans,2025-06-22,2025-08-19,1,0,57,57,0,,,4,23.57894736842105,75.39285714285714,78.0,False,False,True,0,55.27461244324511,0.0,0,Sustained chart performer
+dash || nmixx,DASH,NMIXX,2025-01-17,2025-03-12,1,0,54,54,0,,,20,31.85185185185185,77.74074074074075,80.0,False,False,True,0,98.00739283054996,0.0,0,Sustained chart performer
+"yes or no (feat. 허윤진 of le sserafim, crush) || groovyroom & huh yunjin","Yes or No (Feat. 허윤진 of LE SSERAFIM, Crush)",GroovyRoom & HUH YUNJIN,2025-02-01,2025-03-27,1,0,52,52,0,,,14,29.53846153846154,73.25,75.0,False,False,True,0,68.56563131581748,0.0,0,Sustained chart performer
+here with me || d4vd,Here With Me,d4vd,2025-10-08,2025-11-26,1,0,50,50,0,,,30,38.78,78.96,84.0,False,False,False,0,82.78451900413731,0.0,0,Sustained chart performer
+after like || ive,After LIKE,IVE,2024-05-18,2024-07-04,1,0,48,48,0,,,30,39.04166666666666,84.27083333333333,85.0,True,False,False,0,,,0,Sustained chart performer
+night dancer || imase,NIGHT DANCER,imase,2024-05-18,2024-07-04,1,0,48,48,0,,,12,28.729166666666668,76.875,79.0,True,False,False,0,,,0,Sustained chart performer
+up - karina solo || aespa,UP - KARINA Solo,aespa,2025-10-11,2025-11-27,1,0,48,48,0,,,4,8.645833333333334,79.75,82.0,False,True,False,0,83.99667168666268,0.0,0,Sustained chart performer
+mantra || jennie,Mantra,JENNIE,2025-10-13,2025-11-27,1,0,46,46,0,,,2,11.41304347826087,87.15217391304348,89.0,False,True,False,0,70.29569922572627,0.0,0,Sustained chart performer
+"smoke (prod. dynamicduo, padi) || various artists","Smoke (Prod. Dynamicduo, Padi)",Various Artists,2024-09-07,2024-10-22,1,0,46,46,0,,,18,31.89130434782609,71.08695652173913,78.0,False,False,False,0,95.74654711984728,0.0,0,Sustained chart performer
+asap || newjeans,ASAP,NewJeans,2024-07-23,2024-09-04,1,0,44,44,0,,,7,20.295454545454547,85.1590909090909,86.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+apt. || rosé & bruno mars,APT.,ROSÉ & Bruno Mars,2025-10-20,2025-11-27,1,0,39,39,0,,,2,2.435897435897436,94.71794871794872,98.0,False,True,False,0,56.6430334958767,0.0,0,Other moderate performer
+either way || ive,Either Way,IVE,2024-09-27,2024-11-03,1,0,38,38,0,,,10,21.23684210526316,76.86842105263158,79.0,False,False,False,0,55.86107860865865,0.0,0,Other moderate performer
+get up || newjeans,Get Up,NewJeans,2024-07-23,2024-08-29,1,0,38,38,0,,,8,20.68421052631579,85.63157894736842,87.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+cherish (my love) || illit,Cherish (My Love),ILLIT,2025-10-23,2025-11-27,1,0,36,36,0,,,8,14.61111111111111,66.97222222222223,74.0,False,True,False,0,96.5728170015508,0.0,0,Other moderate performer
+whiplash || aespa,Whiplash,aespa,2025-10-23,2025-11-27,1,0,36,36,0,,,3,4.055555555555555,76.30555555555556,80.0,False,True,False,0,84.98927325760417,0.0,0,Other moderate performer
+wife || (g)i-dle,Wife,(G)I-DLE,2025-01-24,2025-02-28,1,0,36,36,0,,,20,35.30555555555556,72.11111111111111,78.0,False,False,True,0,90.44534176095488,0.0,0,Slow-building performer
+愛を伝えたいだとか || aimyon,愛を伝えたいだとか,Aimyon,2024-05-18,2024-06-20,1,0,34,34,0,,,32,38.97058823529412,69.44117647058823,70.0,True,False,False,0,,,0,Other moderate performer
+igloo || kiss of life,Igloo,KISS OF LIFE,2025-10-26,2025-11-27,1,0,33,33,0,,,14,21.96969696969697,76.75757575757575,81.0,False,True,False,0,86.71865255096043,0.0,0,Slow-building performer
+siren || riize,Siren,RIIZE,2025-04-05,2025-05-06,1,0,32,32,0,,,8,26.75,65.4375,68.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+s-class || stray kids,S-Class,Stray Kids,2024-06-04,2024-07-04,1,0,31,31,0,,,16,33.41935483870968,84.87096774193549,89.0,False,False,False,0,55.27461244324511,0.0,0,Other moderate performer
+lunch || billie eilish,LUNCH,Billie Eilish,2025-05-19,2025-06-16,1,0,29,29,0,,,12,27.379310344827587,92.20689655172414,96.0,False,False,False,0,93.93405516770332,0.0,0,Slow-building performer
+new woman (feat. rosalía) || lisa & rosalía,New Woman (feat. ROSALÍA),LISA & ROSALÍA,2025-08-17,2025-09-14,1,0,29,29,0,,,16,29.448275862068964,89.53571428571429,92.0,False,False,False,0,83.42161808094323,0.0,0,Other moderate performer
+deja vu || tomorrow x together,Deja Vu,TOMORROW X TOGETHER,2025-04-03,2025-04-30,1,0,28,28,0,,,21,32.857142857142854,82.21428571428571,85.0,False,False,False,0,95.68051271141368,0.0,0,Other moderate performer
+die 4 you || dean,DIE 4 YOU,DEAN,2024-11-19,2024-12-16,1,0,28,28,0,,,7,31.785714285714285,74.22222222222223,76.0,False,False,False,0,53.84604101467368,0.0,0,Other moderate performer
+off the record || ive,Off The Record,IVE,2024-10-07,2024-11-03,1,0,28,28,0,,,19,32.214285714285715,75.77777777777777,79.0,False,False,False,0,84.49783617644259,0.0,0,Other moderate performer
+abcd || nayeon,ABCD,NAYEON,2025-06-17,2025-07-13,1,0,26,26,0,,,26,36.03846153846154,60.88461538461539,67.0,False,False,True,0,89.53187230921682,0.0,0,Other moderate performer
+power || g-dragon,POWER,G-DRAGON,2025-11-02,2025-11-27,1,0,26,26,0,,,3,8.692307692307692,71.8076923076923,74.0,False,True,False,0,54.6430334958767,0.0,0,Other moderate performer
+allergy || (g)i-dle,Allergy,(G)I-DLE,2024-05-18,2024-06-11,1,0,25,25,0,,,17,35.44,75.48,78.0,True,False,False,0,,,0,Other moderate performer
+cosmic || red velvet,Cosmic,Red Velvet,2025-06-26,2025-07-21,1,0,25,25,0,,,18,31.04,69.8,73.0,False,False,True,0,96.66589220631624,0.0,0,Other moderate performer
+"earth, wind & fire || boynextdoor","Earth, Wind & Fire",BOYNEXTDOOR,2025-04-17,2025-05-11,1,0,25,25,0,,,21,34.44,70.52,75.0,False,False,False,0,97.33248702545642,0.0,0,Other moderate performer
+i'll be there || jin,I'll Be There,Jin,2025-10-27,2025-11-20,1,0,25,25,0,,,6,12.36,86.4,89.0,False,False,False,0,53.84604101467368,0.0,0,Other moderate performer
+ak47 || men's tear & 뷰티풀너드,AK47,Men's Tear & 뷰티풀너드,2025-03-02,2025-03-27,1,0,24,24,0,,,20,33.916666666666664,50.208333333333336,52.0,False,False,True,0,54.6430334958767,0.0,0,Other moderate performer
+drip || babymonster,DRIP,BABYMONSTER,2025-11-04,2025-11-27,1,0,24,24,0,,,12,18.33333333333333,76.25,82.0,False,True,False,0,94.16004456412811,0.0,0,Slow-building performer
+see that? || nmixx,See that?,NMIXX,2025-08-20,2025-09-12,1,0,24,24,0,,,21,34.041666666666664,67.43478260869566,70.0,False,False,False,0,84.74594528017737,0.0,0,Other moderate performer
+summer (feat. be’o) || paul blanco,Summer (Feat. BE’O),Paul Blanco,2024-08-05,2024-08-27,1,0,23,23,0,,,44,47.34782608695652,66.91304347826087,68.0,False,False,False,0,56.16797765075384,0.0,0,Other moderate performer
+seven (feat. latto) (instrumental) || jung kook & latto,Seven (feat. Latto) (Instrumental),Jung Kook & Latto,2024-07-16,2024-08-06,1,0,22,22,0,,,9,26.63636363636364,80.0,81.0,False,False,False,0,69.50158717717599,0.0,0,Other moderate performer
+swan song || le sserafim,Swan Song,LE SSERAFIM,2025-02-21,2025-03-16,1,0,22,22,0,,,15,27.545454545454547,77.18181818181819,80.0,False,False,True,0,82.74855138591079,0.0,0,Other moderate performer
+too much || the kid laroi & jung kook & central cee,TOO MUCH,The Kid LAROI & Jung Kook & Central Cee,2024-10-21,2024-11-11,1,0,22,22,0,,,3,16.181818181818183,84.45454545454545,92.0,False,False,False,0,75.61900749640297,0.0,0,Other moderate performer
+"if i’m s, can you be my n? || tws","If I’m S, Can You Be My N?",TWS,2025-07-02,2025-07-23,1,0,21,21,0,,,32,38.42857142857143,67.19047619047619,70.0,False,False,True,0,73.01053639310487,0.0,0,Other moderate performer
+3d (alternate ver.) || jung kook & jack harlow,3D (Alternate Ver.),Jung Kook & Jack Harlow,2024-10-02,2024-10-21,1,0,20,20,0,,,5,24.0,68.05,80.0,False,False,False,0,48.14679289437294,0.0,0,Other moderate performer
+rockstar || lisa,Rockstar,LISA,2025-06-30,2025-07-19,1,0,19,19,0,,,31,38.36842105263158,88.0,92.0,False,False,True,0,84.3768384102475,0.0,0,Other moderate performer
+chill kill || red velvet,Chill Kill,Red Velvet,2024-11-15,2024-12-01,1,0,17,17,0,,,28,38.70588235294117,72.23529411764706,75.0,False,False,False,0,78.71972746460344,0.0,0,Other moderate performer
+midnight fiction || illit,Midnight Fiction,ILLIT,2025-03-28,2025-04-13,1,0,17,17,0,,,24,32.64705882352941,73.3529411764706,76.0,False,False,False,0,75.91185708127355,0.0,0,Other moderate performer
+vancouver 2 || big naughty,Vancouver 2,BIG Naughty,2024-09-20,2024-10-06,1,0,17,17,0,,,8,25.88235294117647,56.266666666666666,60.0,False,False,False,0,84.16749058050935,0.0,0,Other moderate performer
+shopper || iu,Shopper,IU,2025-02-22,2025-03-10,1,0,16,16,0,,,15,33.4375,68.5625,74.0,False,False,True,0,83.33501755132433,0.0,0,Other moderate performer
+"love, money, fame (feat. dj khaled) || seventeen","LOVE, MONEY, FAME (feat. DJ Khaled)",SEVENTEEN,2025-10-16,2025-10-30,1,0,15,15,0,,,13,27.066666666666663,74.73333333333333,79.0,False,False,False,0,86.20731837038613,0.0,0,Other moderate performer
+my world || illit,My World,ILLIT,2025-03-28,2025-04-11,1,0,15,15,0,,,29,34.8,72.06666666666666,75.0,False,False,False,0,73.92377070748353,0.0,0,Other moderate performer
+neva play (feat. rm of bts) || megan thee stallion & rm,Neva Play (feat. RM of BTS),Megan Thee Stallion & RM,2025-09-08,2025-09-22,1,0,15,15,0,,,19,28.0,83.13333333333334,87.0,False,False,False,0,53.84604101467368,0.0,0,Other moderate performer
+roller coaster || nmixx,Roller Coaster,NMIXX,2024-07-08,2024-07-22,1,0,15,15,0,,,35,42.266666666666666,74.6,77.0,False,False,False,0,84.52653693056169,0.0,0,Other moderate performer
+the first snow || exo,The First Snow,EXO,2024-12-17,2024-12-31,1,0,15,15,0,,,19,30.266666666666666,71.33333333333333,73.0,False,False,False,0,82.06567330463164,0.0,0,Other moderate performer
+i wonder... (with jung kook of bts) || j-hope,i wonder... (with Jung Kook of BTS),j-hope,2025-03-31,2025-04-13,1,0,14,14,0,,,21,38.0,77.42857142857143,81.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+"yes or no (feat. huh yunjin of le sserafim, crush) || groovyroom","Yes or No (Feat. HUH YUNJIN of LE SSERAFIM, Crush)",GroovyRoom,2025-01-19,2025-01-31,1,0,13,13,0,,,16,22.76923076923077,64.76923076923077,70.0,False,False,False,0,97.81565790873312,0.0,0,Other moderate performer
+dangerous || boynextdoor,Dangerous,BOYNEXTDOOR,2025-09-04,2025-09-15,1,0,12,12,0,,,25,36.75,59.16666666666666,66.0,False,False,False,0,83.68498032124243,0.0,0,Other moderate performer
+scenery || v,Scenery,V,2024-08-29,2024-09-09,1,0,12,12,0,,,23,30.0,73.54545454545455,77.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+snow flower (feat. peakboy) || v,Snow Flower (feat. Peakboy),V,2024-08-29,2024-09-09,1,0,12,12,0,,,25,32.583333333333336,73.9090909090909,77.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+timeless (with playboi carti) || the weeknd & playboi carti,Timeless (with Playboi Carti),The Weeknd & Playboi Carti,2025-09-29,2025-10-10,1,0,12,12,0,,,4,32.0,86.91666666666667,90.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+winter bear || v,Winter Bear,V,2024-08-29,2024-09-09,1,0,12,12,0,,,22,30.08333333333333,74.9090909090909,78.0,False,False,False,0,52.82348462369624,0.0,0,Other moderate performer
+another level || jin,Another Level,Jin,2025-11-17,2025-11-27,1,0,11,11,0,,,23,33.27272727272727,60.90909090909091,75.0,False,True,False,0,51.87611620264361,0.0,0,Other moderate performer
+falling || jin,Falling,Jin,2025-11-17,2025-11-27,1,0,11,11,0,,,24,34.09090909090909,60.18181818181818,74.0,False,True,False,0,51.18438687933534,0.0,0,Other moderate performer
+god of music || seventeen,God of Music,SEVENTEEN,2024-10-24,2024-11-03,1,0,11,11,0,,,18,33.18181818181818,78.33333333333333,81.0,False,False,False,0,49.95130417256842,0.0,0,Other moderate performer
+heart on the window (with wendy) || jin,Heart on the Window (with WENDY),Jin,2025-11-17,2025-11-27,1,0,11,11,0,,,21,25.181818181818183,61.45454545454545,75.0,False,True,False,0,51.87611620264361,0.0,0,Other moderate performer
+runaway || kanye west,Runaway,Kanye West,2025-08-25,2025-09-04,1,0,11,11,0,,,27,35.63636363636363,81.0,81.0,False,False,False,0,67.96991361501296,0.0,0,Slow-building performer
+running wild || jin,Running Wild,Jin,2025-11-17,2025-11-27,1,0,11,11,0,,,2,4.0,74.9090909090909,84.0,False,True,False,0,78.22012215945672,0.0,0,Other moderate performer
+santa tell me || ariana grande,Santa Tell Me,Ariana Grande,2024-12-17,2024-12-27,1,0,11,11,0,,,11,27.09090909090909,95.9090909090909,96.0,False,False,False,0,45.75581545076391,0.0,0,Other moderate performer
+sexy in the air || taemin,Sexy In The Air,TAEMIN,2025-08-20,2025-08-30,1,0,11,11,0,,,27,40.09090909090909,60.9,65.0,False,False,False,0,95.75869588341666,0.0,0,Other moderate performer
+smoothie || nct dream,Smoothie,NCT DREAM,2025-03-27,2025-04-06,1,0,11,11,0,,,22,32.72727272727273,67.27272727272727,71.0,False,False,False,0,91.52368169119748,0.0,0,Other moderate performer
+青い珊瑚礁 || seiko matsuda,青い珊瑚礁,Seiko Matsuda,2025-06-30,2025-07-10,1,0,11,11,0,,,30,37.09090909090909,52.81818181818182,54.0,False,False,True,0,49.45506357106466,0.0,0,Other moderate performer
+shoong! (feat. lisa of blackpink) || taeyang,Shoong! (feat. LISA of BLACKPINK),TAEYANG,2024-05-18,2024-05-27,1,0,10,10,0,,,40,45.6,78.9,79.0,True,False,False,0,,,0,Other moderate performer
+supernova - japanese version || kangdaniel,Supernova - Japanese Version,KANGDANIEL,2024-08-12,2024-08-21,1,0,10,10,0,,,38,41.5,58.6,61.0,False,False,False,0,84.74991742199877,0.0,0,Other moderate performer
+travel again (feat. cautious clay) || beenzino,Travel Again (Feat. Cautious Clay),Beenzino,2024-07-05,2024-07-14,1,0,10,10,0,,,12,28.4,51.7,56.0,False,False,False,0,55.27461244324511,0.0,0,Other moderate performer
+walk || nct 127,Walk,NCT 127,2025-07-17,2025-07-26,1,0,10,10,0,,,27,35.9,62.1,66.0,False,False,False,0,94.12987980002129,0.0,0,Other moderate performer
+moonlit floor (kiss me) || lisa,Moonlit Floor (Kiss Me),LISA,2025-10-26,2025-11-03,1,0,9,9,0,,,24,35.0,89.22222222222223,90.0,False,False,False,0,30.6430334958767,0.0,0,Other moderate performer
+young man || hyukoh & 落日飛車 sunset rollercoaster,Young Man,HYUKOH & 落日飛車 Sunset Rollercoaster,2025-07-05,2025-07-14,1,0,9,9,0,,,13,33.333333333333336,47.888888888888886,55.0,False,False,True,0,51.87611620264361,0.0,0,Other moderate performer
+1-800-hot-n-fun || le sserafim,1-800-hot-n-fun,LE SSERAFIM,2025-09-01,2025-09-08,1,0,8,8,0,,,26,37.75,71.125,75.0,False,False,False,0,53.84604101467368,0.0,0,Other moderate performer
+every moment with you || jaessbee,Every Moment With You,JAESSBEE,2025-11-14,2025-11-21,1,0,8,8,0,,,20,30.75,46.0,50.0,False,False,False,0,83.31737385160594,0.0,0,Other moderate performer
+fri(end)s (instrumental) || v,FRI(END)S (Instrumental),V,2025-03-17,2025-03-24,1,0,8,8,0,,,24,29.25,72.375,75.0,False,False,True,0,76.90017859242298,0.0,0,Other moderate performer
+fri(end)s (slowed down) || v,FRI(END)S (Slowed Down),V,2025-03-17,2025-03-24,1,0,8,8,0,,,28,30.375,71.625,75.0,False,False,True,0,74.05266796925298,0.0,0,Other moderate performer
+fri(end)s (sped up) || v,FRI(END)S (Sped Up),V,2025-03-17,2025-03-24,1,0,8,8,0,,,26,29.125,71.875,75.0,False,False,True,0,74.05266796925298,0.0,0,Other moderate performer
+monet || beenzino,Monet,Beenzino,2024-07-05,2024-07-12,1,0,8,8,0,,,17,36.0,49.25,53.0,False,False,False,0,54.6430334958767,0.0,0,Other moderate performer
+moonlit floor || lisa,Moonlit Floor,LISA,2025-10-18,2025-10-25,1,0,8,8,0,,,21,29.625,87.5,89.0,False,False,False,0,88.53398574619723,0.0,0,Slow-building performer
+saturn || sza,Saturn,SZA,2025-03-08,2025-03-16,1,0,8,8,0,,,43,46.875,90.75,91.0,False,False,True,0,77.09982140757702,0.0,0,Other moderate performer
+super tuna || jin,Super Tuna,Jin,2025-10-27,2025-11-03,1,0,8,8,0,,,24,30.75,83.625,84.0,False,False,False,0,67.68247218940874,0.0,0,Other moderate performer
+welcome to my world (feat. nævis) || aespa,Welcome To MY World (feat. nævis),aespa,2024-05-18,2024-05-25,1,0,8,8,0,,,35,42.375,77.0,77.0,True,False,False,0,,,0,Other moderate performer
+dancing in the flames || the weeknd,Dancing In The Flames,The Weeknd,2025-09-15,2025-09-21,1,0,7,7,0,,,15,36.285714285714285,82.0,85.0,False,False,False,0,51.87611620264361,0.0,0,Brief appearance
+don't look back in anger - remastered || oasis,Don't Look Back in Anger - Remastered,Oasis,2025-08-29,2025-09-04,1,0,7,7,0,,,31,40.142857142857146,74.71428571428571,78.0,False,False,False,0,69.19146619340609,0.0,0,"High-momentum, low-retention"
+forever || babymonster,FOREVER,BABYMONSTER,2025-07-12,2025-07-18,1,0,7,7,0,,,43,46.285714285714285,58.285714285714285,60.0,False,False,True,0,49.45506357106466,0.0,0,Brief appearance
+istj || nct dream,ISTJ,NCT DREAM,2024-07-19,2024-07-25,1,0,7,7,0,,,24,38.57142857142857,66.14285714285714,70.0,False,False,False,0,94.46246759863172,0.0,0,"High-momentum, low-retention"
+i’ll be there || jin,I’ll Be There,Jin,2025-11-21,2025-11-27,1,0,7,7,0,,,7,7.714285714285714,60.285714285714285,66.0,False,True,False,0,56.73325905978647,0.0,0,Brief appearance
+lost! || rm,LOST!,RM,2025-05-26,2025-06-01,1,0,7,7,0,,,35,40.71428571428572,80.0,83.0,False,False,False,0,82.2948174606285,0.0,0,"High-momentum, low-retention"
+neuron (with gaeko & yoon mirae) || j-hope,NEURON (with Gaeko & YOON MIRAE),j-hope,2025-03-31,2025-04-05,1,0,6,6,0,,,34,40.833333333333336,78.66666666666667,82.0,False,False,False,0,52.82348462369624,0.0,0,Brief appearance
+supernatural (instrumental) || newjeans,Supernatural (Instrumental),NewJeans,2025-06-22,2025-06-27,1,0,6,6,0,,,17,31.0,54.6,59.0,False,False,False,0,52.82348462369624,0.0,0,Brief appearance
+990 (feat. kim ximya) || beenzino,990 (Feat. Kim Ximya),Beenzino,2024-07-05,2024-07-09,1,0,5,5,0,,,18,29.8,46.4,50.0,False,False,False,0,53.84604101467368,0.0,0,Brief appearance
+"boys like girls (feat. gist, jayci yucca) || leellamarz","Boys Like Girls (Feat. Gist, Jayci yucca)",Leellamarz,2024-10-27,2024-10-31,1,0,5,5,0,,,33,37.8,43.66666666666666,47.0,False,False,False,0,79.13225916615814,0.0,0,"High-momentum, low-retention"
+bye || ariana grande,bye,Ariana Grande,2025-03-10,2025-03-15,1,0,5,5,0,,,34,40.4,83.0,87.0,False,False,True,0,83.91618752764263,0.0,0,"High-momentum, low-retention"
+chasing that feeling || tomorrow x together,Chasing That Feeling,TOMORROW X TOGETHER,2024-10-14,2024-10-18,1,0,5,5,0,,,37,40.0,75.0,77.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+coca cola red (feat. oygli) || beenzino,Coca Cola Red (Feat. oygli),Beenzino,2024-07-05,2024-07-09,1,0,5,5,0,,,23,34.2,46.0,49.0,False,False,False,0,52.82348462369624,0.0,0,Brief appearance
+down bad || taylor swift,Down Bad,Taylor Swift,2025-04-21,2025-04-25,1,0,5,5,0,,,33,39.4,83.6,85.0,False,False,False,0,49.45506357106466,0.0,0,Brief appearance
+how sweet (instrumental) || newjeans,How Sweet (Instrumental),NewJeans,2025-05-26,2025-05-30,1,0,5,5,0,,,13,25.4,60.8,63.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+lalalala || stray kids,LALALALA,Stray Kids,2024-11-11,2024-11-15,1,0,5,5,0,,,38,42.4,79.0,82.0,False,False,False,0,51.87611620264361,0.0,0,Brief appearance
+set the tone || aespa,Set The Tone,aespa,2025-05-29,2025-06-02,1,0,5,5,0,,,15,27.6,60.8,64.0,False,False,False,0,89.94834816005014,0.0,0,"High-momentum, low-retention"
+she smiled || day6,She Smiled,DAY6,2025-09-04,2025-09-08,1,0,5,5,0,,,27,32.8,53.0,56.0,False,False,False,0,52.82348462369624,0.0,0,Brief appearance
+skrr (feat. giselle) || haon,Skrr (feat. GISELLE),HAON,2025-11-23,2025-11-27,1,0,5,5,0,,,30,32.6,55.4,58.0,False,True,False,0,79.96399039295932,0.0,0,"High-momentum, low-retention"
+xo (only if you say yes) || enhypen,XO (Only If You Say Yes),ENHYPEN,2025-07-14,2025-07-18,1,0,5,5,0,,,40,42.4,72.2,76.0,False,False,False,0,77.92273498340042,0.0,0,"High-momentum, low-retention"
+3d (feat. jack harlow) (mk remix) || jung kook & jack harlow & mk,3D (feat. Jack Harlow) (MK Remix),Jung Kook & Jack Harlow & MK,2024-10-31,2024-11-03,1,0,4,4,0,,,28,30.25,60.0,62.0,False,False,False,0,49.45506357106466,0.0,0,Brief appearance
+england || yanghongwon,ENGLAND,YANGHONGWON,2025-05-26,2025-05-29,1,0,4,4,0,,,22,28.5,42.0,46.0,False,False,False,0,51.87611620264361,0.0,0,Brief appearance
+eternal sunshine || ariana grande,eternal sunshine,Ariana Grande,2025-03-10,2025-03-13,1,0,4,4,0,,,40,43.25,77.25,85.0,False,False,True,0,90.42482882560084,0.0,0,"High-momentum, low-retention"
+hard || shinee,HARD,SHINee,2024-06-29,2024-07-02,1,0,4,4,0,,,39,44.25,66.5,69.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+home sweet home (feat. taeyang & daesung) || g-dragon & taeyang & daesung,HOME SWEET HOME (feat. TAEYANG & DAESUNG),G-DRAGON & TAEYANG & DAESUNG,2025-11-24,2025-11-27,1,0,4,4,0,,,2,4.25,63.75,69.0,False,True,False,0,80.81019656363544,0.0,0,"High-momentum, low-retention"
+i stan u || iu,I stan U,IU,2025-02-22,2025-02-25,1,0,4,4,0,,,25,31.25,55.0,55.0,False,False,False,0,67.66090393519167,0.0,0,"High-momentum, low-retention"
+in bed/makgulli || beenzino,In Bed/Makgulli,Beenzino,2024-07-05,2024-07-08,1,0,4,4,0,,,20,28.25,45.75,50.0,False,False,False,0,52.82348462369624,0.0,0,Brief appearance
+it's beginning to look a lot like christmas || michael bublé,It's Beginning to Look a Lot like Christmas,Michael Bublé,2024-12-24,2024-12-27,1,0,4,4,0,,,27,33.25,87.0,87.0,False,False,False,0,72.46916901337484,0.0,0,"High-momentum, low-retention"
+kill it || aespa,Kill It,aespa,2025-10-23,2025-10-26,1,0,4,4,0,,,21,32.75,55.0,64.0,False,False,False,0,88.20225731865031,0.0,0,"High-momentum, low-retention"
+letter to myself || taeyeon,Letter To Myself,TAEYEON,2025-11-20,2025-11-23,1,0,4,4,0,,,22,35.0,59.0,63.0,False,False,False,0,95.42087347930511,0.0,0,"High-momentum, low-retention"
+like a fool (feat. y2k92) || beenzino,Like A Fool (Feat. Y2K92),Beenzino,2024-07-05,2024-07-08,1,0,4,4,0,,,28,36.75,43.75,48.0,False,False,False,0,52.82348462369624,0.0,0,Brief appearance
+lockdown || isegye idol,LOCKDOWN,ISEGYE IDOL,2024-06-25,2024-06-28,1,0,4,4,0,,,40,43.0,44.25,47.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+number one girl || rosé,number one girl,ROSÉ,2025-11-24,2025-11-27,1,0,4,4,0,,,8,8.75,76.75,80.0,False,True,False,0,51.87611620264361,0.0,0,Brief appearance
+pierrot || le sserafim,Pierrot,LE SSERAFIM,2025-09-01,2025-09-04,1,0,4,4,0,,,21,28.75,68.25,71.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+rockin' around the christmas tree || brenda lee,Rockin' Around The Christmas Tree,Brenda Lee,2024-12-24,2024-12-27,1,0,4,4,0,,,21,26.0,98.0,98.0,False,False,False,0,71.74132091210902,0.0,0,"High-momentum, low-retention"
+seven (david guetta remix) || jung kook & latto & david guetta,Seven (David Guetta Remix),Jung Kook & Latto & David Guetta,2024-10-31,2024-11-03,1,0,4,4,0,,,23,26.5,59.333333333333336,62.0,False,False,False,0,49.45506357106466,0.0,0,Brief appearance
+"shh.. (feat. hyein, wonsun joe & special narr. patti kim) || iu","Shh.. (Feat. HYEIN, WONSUN JOE & Special Narr. Patti Kim)",IU,2025-02-22,2025-02-25,1,0,4,4,0,,,19,23.75,58.0,58.0,False,False,False,0,60.98927325760417,0.0,0,Brief appearance
+underneath the tree || kelly clarkson,Underneath the Tree,Kelly Clarkson,2024-12-24,2024-12-27,1,0,4,4,0,,,18,24.25,86.0,86.0,False,False,False,0,72.46916901337484,0.0,0,"High-momentum, low-retention"
+v (peace) (feat. akmu) || zion.t,V (Peace) (feat. AKMU),Zion.T,2024-12-13,2024-12-16,1,0,4,4,0,,,36,44.5,55.5,57.0,False,False,False,0,85.97110889658994,0.0,0,"High-momentum, low-retention"
+we got so much || le sserafim,We got so much,LE SSERAFIM,2025-02-21,2025-02-24,1,0,4,4,0,,,25,37.0,68.75,70.0,False,False,False,0,88.71526545328324,0.0,0,"High-momentum, low-retention"
+24yb (intro) || yanghongwon,24YB (Intro),YANGHONGWON,2025-05-26,2025-05-28,1,0,3,3,0,,,26,30.33333333333333,41.333333333333336,44.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+all red || playboi carti,ALL RED,Playboi Carti,2025-09-15,2025-09-17,1,0,3,3,0,,,13,32.333333333333336,83.66666666666667,86.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+boat || george,Boat,george,2024-06-25,2024-06-27,1,0,3,3,0,,,49,49.66666666666666,58.0,58.0,False,False,False,0,49.3418421332557,0.0,0,Brief appearance
+"by color, white color (feat. kovv) || yanghongwon","BY COLOR, WHITE COLOR (Feat. KOVV)",YANGHONGWON,2025-05-26,2025-05-28,1,0,3,3,0,,,30,37.0,39.333333333333336,41.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+cheers to youth || seventeen,Cheers to youth,SEVENTEEN,2025-05-01,2025-05-03,1,0,3,3,0,,,31,39.333333333333336,63.333333333333336,66.0,False,False,False,0,88.8035371377065,0.0,0,"High-momentum, low-retention"
+christmas without you || ava max,Christmas Without You,Ava Max,2024-12-25,2024-12-27,1,0,3,3,0,,,48,48.333333333333336,85.0,85.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+fe!n (feat. playboi carti) || travis scott,FE!N (feat. Playboi Carti),Travis Scott,2024-08-01,2024-08-03,1,0,3,3,0,,,42,45.333333333333336,90.0,91.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+fe!n || travis scott,FE!N,Travis Scott,2024-07-29,2024-07-31,1,0,3,3,0,,,26,33.333333333333336,85.5,87.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+fried || ¥$ & kanye west & ty dolla $ign,FRIED,¥$ & Kanye West & Ty Dolla $ign,2025-08-04,2025-08-06,1,0,3,3,0,,,38,38.66666666666666,71.0,73.0,False,False,False,0,73.5317575397914,0.0,0,"High-momentum, low-retention"
+goslow || yanghongwon,GOSLOW,YANGHONGWON,2025-05-26,2025-05-28,1,0,3,3,0,,,29,30.666666666666668,40.333333333333336,44.0,False,False,False,0,79.35005514530928,0.0,0,"High-momentum, low-retention"
+jingle bell rock || bobby helms,Jingle Bell Rock,Bobby Helms,2024-12-25,2024-12-27,1,0,3,3,0,,,32,33.0,94.0,94.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+kidding || isegye idol,KIDDING,ISEGYE IDOL,2024-08-20,2024-08-22,1,0,3,3,0,,,45,46.0,35.0,42.0,False,False,False,0,76.93988601436577,0.0,0,"High-momentum, low-retention"
+lemon || beenzino,Lemon,Beenzino,2024-07-05,2024-07-07,1,0,3,3,0,,,27,31.666666666666668,43.0,45.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+let it snow! let it snow! let it snow! || dean martin,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,2024-12-25,2024-12-27,1,0,3,3,0,,,30,31.0,95.0,95.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+licorice || aespa,Licorice,aespa,2025-05-30,2025-06-01,1,0,3,3,0,,,30,37.0,59.66666666666666,62.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+luther (with sza) || kendrick lamar,luther (with sza),Kendrick Lamar,2025-11-25,2025-11-27,1,0,3,3,0,,,20,21.0,58.0,64.0,False,True,False,0,82.74855138591079,0.0,0,"High-momentum, low-retention"
+mistletoe || justin bieber,Mistletoe,Justin Bieber,2024-12-25,2024-12-27,1,0,3,3,0,,,35,35.666666666666664,92.0,92.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+monster || day6,Monster,DAY6,2025-09-04,2025-09-06,1,0,3,3,0,,,30,38.66666666666666,51.66666666666666,55.0,False,False,False,0,51.87611620264361,0.0,0,Brief appearance
+mourning || post malone,Mourning,Post Malone,2024-05-21,2024-05-23,1,0,3,3,0,,,23,37.333333333333336,75.66666666666667,78.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+paranoia || heartsteel & league of legends & baekhyun,PARANOIA,HEARTSTEEL & League of Legends & BAEKHYUN,2024-10-26,2024-10-28,1,0,3,3,0,,,37,40.333333333333336,80.66666666666667,83.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+promotion || ¥$ & kanye west & ty dolla $ign,PROMOTION,¥$ & Kanye West & Ty Dolla $ign,2025-08-04,2025-08-06,1,0,3,3,0,,,33,35.0,70.5,72.0,False,False,False,0,83.21608283553262,0.0,0,"High-momentum, low-retention"
+sandman || beenzino,Sandman,Beenzino,2024-07-05,2024-07-07,1,0,3,3,0,,,38,41.333333333333336,42.0,44.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+shxtty game || day6,Shxtty Game,DAY6,2025-09-04,2025-09-06,1,0,3,3,0,,,42,46.66666666666666,50.0,53.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+slide || ¥$ & kanye west & ty dolla $ign,SLIDE,¥$ & Kanye West & Ty Dolla $ign,2025-08-04,2025-08-06,1,0,3,3,0,,,22,32.0,70.5,72.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+somebody || d.o.,Somebody,D.O.,2024-10-04,2024-10-06,1,0,3,3,0,,,47,49.0,76.0,76.0,False,False,False,0,55.51086670510976,0.0,0,Brief appearance
+squabble up || kendrick lamar,squabble up,Kendrick Lamar,2025-11-25,2025-11-27,1,0,3,3,0,,,26,39.66666666666666,83.66666666666667,86.0,False,True,False,0,49.95130417256842,0.0,0,Brief appearance
+stay with me (feat. skinny brown) || ash island,Stay With Me (Feat. Skinny Brown),ASH ISLAND,2024-12-20,2024-12-22,1,0,3,3,0,,,26,36.66666666666666,49.0,52.0,False,False,False,0,88.20225731865031,0.0,0,"High-momentum, low-retention"
+the tortured poets department || taylor swift,The Tortured Poets Department,Taylor Swift,2025-04-21,2025-04-23,1,0,3,3,0,,,29,32.0,83.0,84.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+well...? || yanghongwon,Well…?,YANGHONGWON,2025-05-26,2025-05-28,1,0,3,3,0,,,32,35.333333333333336,40.0,43.0,False,False,False,0,78.65832582200102,0.0,0,"High-momentum, low-retention"
+3d (feat. jack harlow) (alternate ver.) || jung kook & jack harlow,3D (feat. Jack Harlow) (Alternate Ver.),Jung Kook & Jack Harlow,2024-09-30,2024-10-01,1,0,2,2,0,,,4,4.0,,,False,False,False,0,,0.0,0,Brief appearance
+accendio || ive,Accendio,IVE,2025-05-24,2025-05-25,1,0,2,2,0,,,49,49.0,59.5,60.0,False,False,False,0,45.75581545076391,0.0,0,Brief appearance
+as you wish || wjsn,As You Wish,WJSN,2025-01-01,2025-01-02,1,0,2,2,0,,,39,39.0,52.5,53.0,False,False,False,0,45.75581545076391,0.0,0,Brief appearance
+back to me || kanye west & ty dolla $ign,BACK TO ME,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-14,1,0,2,2,0,,,23,34.0,82.0,84.0,False,False,False,0,49.45506357106466,0.0,0,Brief appearance
+but daddy i love him || taylor swift,But Daddy I Love Him,Taylor Swift,2025-04-21,2025-04-22,1,0,2,2,0,,,50,50.0,81.0,82.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+camp || beenzino,Camp,Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,41,41.0,40.0,43.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+circles || post malone,Circles,Post Malone,2024-11-05,2024-11-06,1,0,2,2,0,,,38,38.0,89.0,89.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+combo || riize,Combo,RIIZE,2025-09-05,2025-09-06,1,0,2,2,0,,,41,41.0,38.0,42.0,False,False,False,0,51.87611620264361,0.0,0,Brief appearance
+cream soda || exo,Cream Soda,EXO,2024-07-13,2024-07-14,1,0,2,2,0,,,43,44.5,75.5,77.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+"crime (feat. bek hyunjin, 250) || beenzino","Crime (Feat. Bek Hyunjin, 250)",Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,48,48.0,40.0,43.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+"darling, i (feat. teezo touchdown) || tyler, the creator","Darling, I (feat. Teezo Touchdown)","Tyler, The Creator",2025-10-30,2025-10-31,1,0,2,2,0,,,27,37.0,79.0,81.0,False,False,False,0,91.0298960356961,0.0,0,"High-momentum, low-retention"
+deseydin anlardım || edes,Deseydin Anlardım,EDES,2024-09-28,2024-09-29,1,0,2,2,0,,,39,44.5,1.0,1.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+ditto (250 remix) || newjeans,Ditto (250 Remix),NewJeans,2024-12-21,2024-12-22,1,0,2,2,0,,,35,35.5,58.5,61.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+dope as (interlude) || beenzino,Dope As (Interlude),Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,37,37.0,41.5,44.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+"flights, not feelings || aespa","Flights, Not Feelings",aespa,2025-10-23,2025-10-24,1,0,2,2,0,,,35,38.0,53.0,55.0,False,False,False,0,64.9002933618484,0.0,0,Brief appearance
+good bones || le sserafim,Good Bones,LE SSERAFIM,2025-02-21,2025-02-22,1,0,2,2,0,,,39,41.0,66.5,69.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+gym || beenzino,Gym,Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,46,46.0,39.0,42.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+high note || kinglee & code g,High Note,KingLee & Code G,2025-01-16,2025-01-17,1,0,2,2,0,,,9,9.0,65.0,66.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+horizon || taemin,Horizon,TAEMIN,2025-08-22,2025-08-23,1,0,2,2,0,,,32,34.0,53.5,55.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+hyaena || travis scott,HYAENA,Travis Scott,2024-07-29,2024-07-30,1,0,2,2,0,,,12,24.5,85.0,85.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+i like the way you kiss me || artemas,i like the way you kiss me,Artemas,2025-04-17,2025-04-18,1,0,2,2,0,,,42,46.0,98.0,98.0,False,False,False,0,66.89210274382904,0.0,0,"High-momentum, low-retention"
+it's the most wonderful time of the year || andy williams,It's the Most Wonderful Time of the Year,Andy Williams,2024-12-25,2024-12-26,1,0,2,2,0,,,49,49.0,79.0,79.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+let off steam || leellamarz & yanghongwon,Let off steam,Leellamarz & YANGHONGWON,2025-02-21,2025-02-22,1,0,2,2,0,,,47,48.5,41.0,44.0,False,False,False,0,77.96659649869275,0.0,0,"High-momentum, low-retention"
+live my life || aespa,Live My Life,aespa,2025-05-30,2025-05-31,1,0,2,2,0,,,35,42.5,57.5,61.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+meltdown || travis scott,MELTDOWN,Travis Scott,2024-07-29,2024-07-30,1,0,2,2,0,,,34,38.5,84.0,84.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+mine || aespa,Mine,aespa,2025-05-30,2025-05-31,1,0,2,2,0,,,29,37.5,59.5,63.0,False,False,False,0,51.18438687933534,0.0,0,Brief appearance
+modern jam || travis scott,MODERN JAM,Travis Scott,2024-07-29,2024-07-30,1,0,2,2,0,,,23,32.0,83.0,83.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+my boy only breaks his favorite toys || taylor swift,My Boy Only Breaks His Favorite Toys,Taylor Swift,2025-04-21,2025-04-22,1,0,2,2,0,,,37,37.0,81.5,82.0,False,False,False,0,45.75581545076391,0.0,0,Brief appearance
+my eyes || travis scott,MY EYES,Travis Scott,2024-07-29,2024-07-30,1,0,2,2,0,,,33,41.0,83.0,83.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+"noid || tyler, the creator",Noid,"Tyler, The Creator",2025-10-30,2025-10-31,1,0,2,2,0,,,36,37.5,81.0,82.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+omg (frnk remix) || newjeans,OMG (FRNK Remix),NewJeans,2024-12-21,2024-12-22,1,0,2,2,0,,,43,46.5,56.5,59.0,False,False,False,0,85.34408153667863,0.0,0,"High-momentum, low-retention"
+palisade || yanghongwon,PALISADE,YANGHONGWON,2025-05-26,2025-05-27,1,0,2,2,0,,,42,45.5,37.0,39.0,False,False,False,0,84.84784093517487,0.0,0,"High-momentum, low-retention"
+radio || beenzino,Radio,Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,45,45.0,39.0,42.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+right now (instrumental) || newjeans,Right Now (Instrumental),NewJeans,2025-06-22,2025-06-23,1,0,2,2,0,,,46,46.0,46.0,46.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+rolex || yanghongwon,ROLEX,YANGHONGWON,2025-01-20,2025-01-21,1,0,2,2,0,,,27,34.0,42.0,44.0,False,False,False,0,49.45506357106466,0.0,0,Brief appearance
+sahara || yanghongwon,SAHARA,YANGHONGWON,2025-05-26,2025-05-27,1,0,2,2,0,,,33,33.5,38.5,41.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+seven (feat. latto) (lofi mix) || jung kook & latto,Seven (feat. Latto) (Lofi Mix),Jung Kook & Latto,2024-07-27,2024-07-28,1,0,2,2,0,,,47,47.0,67.0,68.0,False,False,False,0,48.14679289437294,0.0,0,Brief appearance
+slime you out (feat. sza) || drake & sza,Slime You Out (feat. SZA),Drake & SZA,2024-09-17,2024-09-18,1,0,2,2,0,,,37,39.0,75.0,75.0,False,False,False,0,60.98927325760417,0.0,0,Brief appearance
+slow dancing (frnk remix) || v,Slow Dancing (FRNK Remix),V,2024-10-24,2024-10-25,1,0,2,2,0,,,44,44.0,,,False,False,False,0,,0.0,0,Brief appearance
+"so long, london || taylor swift","So Long, London",Taylor Swift,2025-04-21,2025-04-22,1,0,2,2,0,,,44,44.0,81.5,82.0,False,False,False,0,45.75581545076391,0.0,0,Brief appearance
+sos (prod. marshmello) || seventeen,SOS (Prod. Marshmello),SEVENTEEN,2024-10-24,2024-10-25,1,0,2,2,0,,,49,49.0,,,False,False,False,0,,0.0,0,Brief appearance
+"st. chroma (feat. daniel caesar) || tyler, the creator",St. Chroma (feat. Daniel Caesar),"Tyler, The Creator",2025-10-30,2025-10-31,1,0,2,2,0,,,30,32.5,81.0,83.0,False,False,False,0,82.01649320620987,0.0,0,"High-momentum, low-retention"
+stars || kanye west & ty dolla $ign,STARS,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-14,1,0,2,2,0,,,18,31.0,82.5,84.0,False,False,False,0,48.958822969560906,0.0,0,Brief appearance
+stinky kiss (intro) || beenzino,Stinky Kiss (Intro),Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,31,31.0,43.5,46.0,False,False,False,0,49.95130417256842,0.0,0,Brief appearance
+thank god || travis scott,THANK GOD,Travis Scott,2024-07-29,2024-07-30,1,0,2,2,0,,,21,34.0,84.0,84.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+trippy (feat. lance skiiiwalker) || beenzino,Trippy (Feat. Lance Skiiiwalker),Beenzino,2024-07-05,2024-07-06,1,0,2,2,0,,,39,39.0,41.0,44.0,False,False,False,0,50.49265755602708,0.0,0,Brief appearance
+water || tyla,Water,Tyla,2024-10-24,2024-10-25,1,0,2,2,0,,,42,42.0,93.0,93.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+地球儀 - spinning globe || kenshi yonezu,地球儀 - Spinning Globe,Kenshi Yonezu,2024-10-30,2024-10-31,1,0,2,2,0,,,48,48.5,76.0,76.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+a yo (feat. beenzino) || e sens,A Yo (Feat. Beenzino),E SENS,2024-07-15,2024-07-15,1,0,1,1,0,,,35,35.0,38.0,38.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+attention (250 remix) || newjeans,Attention (250 Remix),NewJeans,2024-12-22,2024-12-22,1,0,1,1,0,,,47,47.0,58.0,58.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+bahama || aespa,BAHAMA,aespa,2025-05-30,2025-05-30,1,0,1,1,0,,,41,41.0,56.0,56.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+bubble gum (instrumental) || newjeans,Bubble Gum (Instrumental),NewJeans,2025-05-26,2025-05-26,1,0,1,1,0,,,44,44.0,52.0,52.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+bubble || stayc,Bubble,STAYC,2024-08-18,2024-08-18,1,0,1,1,0,,,47,47.0,58.0,58.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+burn || kanye west & ty dolla $ign,BURN,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-13,1,0,1,1,0,,,40,40.0,80.0,80.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+chasing lightning || le sserafim,Chasing Lightning,LE SSERAFIM,2025-09-01,2025-09-01,1,0,1,1,0,,,40,40.0,60.0,60.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+chemical || post malone,Chemical,Post Malone,2024-07-29,2024-07-29,1,0,1,1,0,,,49,49.0,91.0,91.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+citi+ || yanghongwon,Citi+,YANGHONGWON,2024-12-20,2024-12-20,1,0,1,1,0,,,33,33.0,40.0,40.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+crazier || le sserafim,Crazier,LE SSERAFIM,2025-09-01,2025-09-01,1,0,1,1,0,,,47,47.0,61.0,61.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+delresto (echoes) || travis scott,DELRESTO (ECHOES),Travis Scott,2024-07-29,2024-07-29,1,0,1,1,0,,,39,39.0,,,False,False,False,0,,0.0,0,Brief appearance
+demon || $ecrecy,Demon,$ecrecy,2024-09-28,2024-09-28,1,0,1,1,0,,,34,34.0,38.0,38.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+do it || kanye west & ty dolla $ign,DO IT,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-13,1,0,1,1,0,,,47,47.0,78.0,78.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+don't wanna break up again || ariana grande,don't wanna break up again,Ariana Grande,2025-03-13,2025-03-13,1,0,1,1,0,,,49,49.0,84.0,84.0,False,False,True,0,30.6430334958767,0.0,0,Brief appearance
+dopamine - giselle solo || aespa,Dopamine - GISELLE Solo,aespa,2025-10-12,2025-10-12,1,0,1,1,0,,,49,49.0,63.0,63.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+even for a moment || sung si kyung & naul,Even for a moment,Sung Si Kyung & Naul,2024-10-21,2024-10-21,1,0,1,1,0,,,36,36.0,,,False,False,False,0,,0.0,0,Brief appearance
+event horizon || younha,Event Horizon,Younha,2024-05-29,2024-05-29,1,0,1,1,0,,,50,50.0,64.0,64.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+flooded the face || lil uzi vert,Flooded The Face,Lil Uzi Vert,2024-07-02,2024-07-02,1,0,1,1,0,,,48,48.0,79.0,79.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+flowers || aespa,Flowers,aespa,2025-10-24,2025-10-24,1,0,1,1,0,,,38,38.0,51.0,51.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+fuk sumn || kanye west & ty dolla $ign,FUK SUMN,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-13,1,0,1,1,0,,,31,31.0,80.0,80.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+g.o.a.t || taemin,G.O.A.T,TAEMIN,2025-08-22,2025-08-22,1,0,1,1,0,,,44,44.0,52.0,52.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+get the hell out || day6,Get The Hell Out,DAY6,2025-03-21,2025-03-21,1,0,1,1,0,,,46,46.0,52.0,52.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+god's country || travis scott,GOD'S COUNTRY,Travis Scott,2024-07-29,2024-07-29,1,0,1,1,0,,,43,43.0,,,False,False,False,0,,0.0,0,Brief appearance
+gonna be a rock || boynextdoor,Gonna Be A Rock,BOYNEXTDOOR,2025-09-12,2025-09-12,1,0,1,1,0,,,48,48.0,55.0,55.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+heavy is the crown || linkin park,Heavy Is the Crown,Linkin Park,2025-09-27,2025-09-27,1,0,1,1,0,,,46,46.0,78.0,78.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+heliot emil || changmo,HELIOT EMIL,CHANGMO,2025-02-02,2025-02-02,1,0,1,1,0,,,50,50.0,45.0,45.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+hell yea || leellamarz & yanghongwon,Hell yea,Leellamarz & YANGHONGWON,2025-02-21,2025-02-21,1,0,1,1,0,,,47,47.0,38.0,38.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+honestly || riize,Honestly,RIIZE,2025-05-01,2025-05-01,1,0,1,1,0,,,50,50.0,51.0,51.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+i don't know (with huh yunjin of le sserafim) || j-hope,i don't know (with HUH YUNJIN of LE SSERAFIM),j-hope,2025-03-31,2025-03-31,1,0,1,1,0,,,46,46.0,65.0,65.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+i like me better || lauv,I Like Me Better,Lauv,2025-03-03,2025-03-03,1,0,1,1,0,,,36,36.0,84.0,84.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+item || stray kids,ITEM,Stray Kids,2024-06-04,2024-06-04,1,0,1,1,0,,,40,40.0,69.0,69.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+jeogeumtong || e sens,Jeogeumtong,E SENS,2024-07-15,2024-07-15,1,0,1,1,0,,,39,39.0,38.0,38.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+keys to my life || kanye west & ty dolla $ign,KEYS TO MY LIFE,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-13,1,0,1,1,0,,,24,24.0,79.0,79.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+lalali || seventeen,LALALI,SEVENTEEN,2025-05-02,2025-05-02,1,0,1,1,0,,,44,44.0,61.0,61.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+let me in || exo,Let Me In,EXO,2024-06-15,2024-06-15,1,0,1,1,0,,,50,50.0,72.0,72.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+lie || bts,Lie,BTS,2025-01-23,2025-01-23,1,0,1,1,0,,,33,33.0,70.0,70.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+lock / unlock (with benny blanco & nile rodgers) || j-hope,lock / unlock (with benny blanco & Nile Rodgers),j-hope,2025-03-31,2025-03-31,1,0,1,1,0,,,49,49.0,65.0,65.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+lose my breath (feat. charlie puth) || stray kids & charlie puth,Lose My Breath (Feat. Charlie Puth),Stray Kids & Charlie Puth,2025-05-12,2025-05-12,1,0,1,1,0,,,29,29.0,71.0,71.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+lose my breath || stray kids,Lose My Breath,Stray Kids,2025-05-13,2025-05-13,1,0,1,1,0,,,39,39.0,54.0,54.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+melt away || taeyeon,Melt Away,TAEYEON,2024-11-29,2024-11-29,1,0,1,1,0,,,50,50.0,55.0,55.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+no boss (feat. dok2) || e sens,No Boss (Feat. Dok2),E SENS,2024-07-15,2024-07-15,1,0,1,1,0,,,32,32.0,38.0,38.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+on the street (feat. ash island) || leellamarz,On the street (Feat. ASH ISLAND),Leellamarz,2024-08-16,2024-08-16,1,0,1,1,0,,,49,49.0,36.0,36.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+one kiss || riize,One Kiss,RIIZE,2025-05-01,2025-05-01,1,0,1,1,0,,,47,47.0,50.0,50.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+overdrive || post malone,Overdrive,Post Malone,2024-07-16,2024-07-16,1,0,1,1,0,,,47,47.0,76.0,76.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+paid || kanye west & ty dolla $ign,PAID,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-13,1,0,1,1,0,,,27,27.0,79.0,79.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+pink hoodie || aespa,Pink Hoodie,aespa,2025-10-24,2025-10-24,1,0,1,1,0,,,50,50.0,50.0,50.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+popcorn || d.o.,Popcorn,D.O.,2025-05-05,2025-05-05,1,0,1,1,0,,,36,36.0,65.0,65.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+popular (with playboi carti & madonna) || the weeknd & playboi carti & madonna,Popular (with Playboi Carti & Madonna),The Weeknd & Playboi Carti & Madonna,2024-06-04,2024-06-04,1,0,1,1,0,,,42,42.0,75.0,75.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+push ups || drake,Push Ups,Drake,2025-04-23,2025-04-23,1,0,1,1,0,,,36,36.0,84.0,84.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+"rah tah tah || tyler, the creator",Rah Tah Tah,"Tyler, The Creator",2025-10-31,2025-10-31,1,0,1,1,0,,,50,50.0,81.0,81.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+rumble || kinglee,Rumble,KingLee,2024-12-22,2024-12-22,1,0,1,1,0,,,29,29.0,51.0,51.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+salty & sweet || aespa,Salty & Sweet,aespa,2024-05-18,2024-05-18,1,0,1,1,0,,,46,46.0,74.0,74.0,True,False,False,0,,,0,Brief appearance
+say less || taemin,Say Less,TAEMIN,2025-08-22,2025-08-22,1,0,1,1,0,,,48,48.0,51.0,51.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+serendipity - full length edition || bts,Serendipity - Full Length Edition,BTS,2025-01-23,2025-01-23,1,0,1,1,0,,,35,35.0,72.0,72.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+sirens || travis scott,SIRENS,Travis Scott,2024-07-29,2024-07-29,1,0,1,1,0,,,42,42.0,,,False,False,False,0,,0.0,0,Brief appearance
+snooze (acoustic) (feat. justin bieber) || sza & justin bieber,Snooze (Acoustic) (feat. Justin Bieber),SZA & Justin Bieber,2024-09-17,2024-09-17,1,0,1,1,0,,,43,43.0,,,False,False,False,0,,0.0,0,Brief appearance
+soñar (breaker) || nmixx,Soñar (Breaker),NMIXX,2025-01-18,2025-01-18,1,0,1,1,0,,,46,46.0,58.0,58.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+spark - winter solo || aespa,Spark - WINTER Solo,aespa,2025-10-12,2025-10-12,1,0,1,1,0,,,44,44.0,64.0,64.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+standing next to you - sped up - remix || beat record,Standing Next to You - Sped Up - Remix,Beat Record,2025-03-02,2025-03-02,1,0,1,1,0,,,8,8.0,,,False,False,True,0,,0.0,0,Brief appearance
+super bowl || stray kids,Super Bowl,Stray Kids,2024-06-04,2024-06-04,1,0,1,1,0,,,50,50.0,69.0,69.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+sweet venom || enhypen,Sweet Venom,ENHYPEN,2024-11-18,2024-11-18,1,0,1,1,0,,,50,50.0,,,False,False,False,0,,0.0,0,Brief appearance
+talking || kanye west & ty dolla $ign,TALKING,Kanye West & Ty Dolla $ign,2025-02-13,2025-02-13,1,0,1,1,0,,,26,26.0,78.0,78.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+the breakup anthem || ebstar,The Breakup Anthem,Ebstar,2025-06-16,2025-06-16,1,0,1,1,0,,,45,45.0,1.0,1.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+the unknown sea || taemin,The Unknown Sea,TAEMIN,2025-08-22,2025-08-22,1,0,1,1,0,,,45,45.0,51.0,51.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+time moving slow || ¥$ & kanye west & ty dolla $ign,TIME MOVING SLOW,¥$ & Kanye West & Ty Dolla $ign,2025-08-04,2025-08-04,1,0,1,1,0,,,44,44.0,,,False,False,False,0,,0.0,0,Brief appearance
+topline (feat. tiger jk) || stray kids,TOPLINE (Feat. Tiger JK),Stray Kids,2024-06-04,2024-06-04,1,0,1,1,0,,,49,49.0,71.0,71.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+type shit || future & metro boomin,Type Shit,Future & Metro Boomin,2025-03-24,2025-03-24,1,0,1,1,0,,,48,48.0,,,False,False,True,0,,0.0,0,Brief appearance
+unlove (prod. honne) || zion.t,UNLOVE (prod. HONNE),Zion.T,2024-12-09,2024-12-09,1,0,1,1,0,,,45,45.0,48.0,48.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+wacced out murals || kendrick lamar,wacced out murals,Kendrick Lamar,2025-11-25,2025-11-25,1,0,1,1,0,,,38,38.0,81.0,81.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance
+what the hell || e sens,What The Hell,E SENS,2024-07-15,2024-07-15,1,0,1,1,0,,,41,41.0,37.0,37.0,False,False,False,0,30.6430334958767,0.0,0,Brief appearance

@@ -1,0 +1,12 @@
+step_no,step,decision,rows_affected,rationale
+1,load,Read raw CSV with every column as text; no rows altered,27800,SHA-256 3d131d568c37fab12e85a5e9d919b754e809ced1a855e5e0fc48089b9cf69fc4 recorded so the input can be re-verified
+2,parse_types,Parsed date with explicit DD-MM-YYYY; numerics and booleans explicitly,0,"Parse failures are listed, not coerced silently"
+3,quarantine_ambiguous_snapshot,Quarantined all records on 2025-03-01 from the primary analysis,100,"Keeping either block arbitrarily would invent chart positions; date is treated as unknown, not as absence. Both blocks are kept as sensitivity scenarios."
+4,exact_duplicates,16 exact duplicate rows found; 0 outside the quarantined date,16,"All exact duplicates sit inside the quarantined date, so no separate de-duplication was needed"
+5,normalise_identifiers,Built song_id = NFKC + casefold + whitespace-collapsed song || artist,97,4 song_ids combine more than one raw spelling (capitalisation only); version tags such as Remix or English Version are preserved
+6,same_day_song_duplicates,Checked for one song_id twice on the same valid date,0,Would indicate a merge error or a duplicated listing
+7,recording_id,Built recording_id linking song_ids with the same title whose artist credit changed over time,257,"11 recordings combine 23 song_ids (same title, never on the same date, shared artist, duration within 2 s). Without this, credit changes such as 'Jung Kook & Jack Harlow' -> 'Jung Kook' create false exits/re-entries. song_id is kept for sensitivity analysis."
+8,popularity_zero,"Kept raw zeros in popularity; set popularity_for_analysis to missing (not 0, not an average) for every zero",95,A Top-50 song scoring 0 is implausible; zero contexts: first_observation_then_positive=55; first_two_observations_zero=26; single_observation_song=11; isolated_drop_between_positive_values=3
+9,duration,Added duration_minutes = duration_ms / 60000; flagged <1 min and >7 min,49,"Flags are informational (intros, interludes, long tracks are real); nothing removed. ok: 535 songs; over_7_minutes: 1 songs; under_1_minute: 1 songs"
+10,metadata_changes,Kept event-date metadata on every record; added canonical (modal) song-level attributes,65,Song-level comparisons use canonical values; record-level analysis uses event-date values
+11,calendar,Built complete daily calendar with valid / missing / ambiguous status,5,Missing and ambiguous dates can never count as a confirmed chart absence

@@ -1,0 +1,4 @@
+group,events,median_retention,mean_retention,median_days_to_peak,top10_rate,median_post_peak_decay,median_volatility
+first_observed_entry,475,5.0,29.417,0.0,0.196,1.125,3.559
+re_entry_long_gap,163,2.0,8.209,0.0,0.012,0.879,3.191
+re_entry_short_gap,705,2.0,9.879,0.0,0.007,1.0,3.355

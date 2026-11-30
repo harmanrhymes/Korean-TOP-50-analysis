@@ -1,0 +1,13 @@
+,raw (typed),primary (cleaned)
+records,27800,27700
+observed_dates,555,554
+dates_with_not_50_records,1,0
+exact_duplicate_rows,16,0
+duplicate_date_position_pairs,50,0
+duplicate_date_song_id_pairs,48,0
+invalid_positions,0,0
+unique_raw_song_artist,541,541
+unique_song_ids,537,537
+zero_popularity_records,95,95
+first_date,2024-05-18,2024-05-18
+last_date,2025-11-27,2025-11-27

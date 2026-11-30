@@ -1,0 +1,26 @@
+recording_id,song,artist,first_observed_date,last_observed_date,total_spells,confirmed_reentries,observed_days,longest_spell_days,confirmed_absence_days,mean_gap_calendar_days,median_gap_calendar_days,peak_rank,average_rank,average_popularity,max_popularity,left_censored,right_censored,any_uncertainty,long_gap_reentries
+"our blues, our life || lim young woong","Our Blues, Our Life",Lim Young Woong,2024-05-18,2025-08-14,29,28,361,189,88,3.1785714285714284,2.0,16,36.99445983379501,59.041551246537395,63.0,True,False,True,3
+ditto || newjeans,Ditto,NewJeans,2024-05-18,2025-11-05,27,26,374,170,158,6.230769230769231,3.5,12,33.43850267379679,84.05882352941177,90.0,True,False,True,6
+a bientot || lim young woong,A bientot,Lim Young Woong,2024-05-18,2025-07-20,23,22,280,170,145,6.636363636363637,3.0,18,36.785714285714285,58.767857142857146,62.0,True,False,True,5
+new jeans || newjeans,New Jeans,NewJeans,2024-07-09,2025-10-21,21,20,279,113,186,9.35,1.5,3,31.164874551971327,81.96402877697842,89.0,False,False,True,4
+interlude : dive || jimin,Interlude : Dive,Jimin,2024-05-18,2025-06-29,20,19,363,98,42,2.210526315789474,2.0,7,28.12121212121212,77.1129476584022,86.0,True,False,True,0
+hype boy || newjeans,Hype Boy,NewJeans,2024-05-18,2025-10-13,20,19,321,156,188,10.052631578947368,4.0,15,33.626168224299064,82.57009345794393,88.0,True,False,True,6
+rainbow || lim young woong,Rainbow,Lim Young Woong,2024-05-18,2025-08-12,17,16,403,252,45,2.8125,2.0,14,35.287841191066995,58.91563275434243,63.0,True,False,True,1
+eta || newjeans,ETA,NewJeans,2024-07-23,2025-11-05,17,16,339,115,127,8.0625,2.0,3,31.772861356932154,83.40117994100295,89.0,False,False,True,4
+somebody || jung kook,Somebody,Jung Kook,2024-11-04,2025-03-10,16,15,61,31,65,4.333333333333333,1.0,11,34.9344262295082,83.9,87.0,False,False,True,2
+omg || newjeans,OMG,NewJeans,2024-05-18,2025-10-14,15,14,317,164,193,14.071428571428571,4.0,10,31.993690851735014,86.28391167192429,93.0,True,False,True,6
+love always run away || lim young woong,Love Always Run Away,Lim Young Woong,2024-05-18,2025-02-20,15,14,134,112,145,10.357142857142858,3.0,28,39.91044776119403,59.54477611940298,61.0,True,False,False,3
+christmas love || jimin,Christmas Love,Jimin,2024-06-18,2024-12-28,15,14,29,9,165,11.785714285714286,2.5,24,39.310344827586206,69.72413793103448,71.0,False,False,False,1
+cruel summer || taylor swift,Cruel Summer,Taylor Swift,2024-07-02,2025-09-18,14,13,249,115,190,14.692307692307692,3.0,22,39.855421686746986,97.39759036144578,100.0,False,False,True,5
+you were beautiful || day6,You Were Beautiful,DAY6,2025-03-26,2025-11-26,14,13,60,19,184,14.307692307692308,2.0,26,42.88333333333333,64.66666666666667,67.0,False,False,True,2
+i love you || lim young woong,I Love You,Lim Young Woong,2024-05-19,2025-03-09,13,12,150,117,144,12.083333333333334,2.5,24,37.5,58.64,61.0,False,False,True,2
+who (beautiful mind remix) || jimin,Who (Beautiful Mind Remix),Jimin,2025-07-25,2025-11-27,13,12,78,18,47,4.0,1.5,20,40.53846153846154,63.14102564102564,66.0,False,True,True,1
+closer to you (feat. major lazer) || jung kook,Closer to You (feat. Major Lazer),Jung Kook,2024-11-04,2025-06-08,13,12,60,30,154,13.0,3.5,10,33.25,84.38983050847457,87.0,False,False,True,3
+who (funky remix) || jimin,Who (Funky Remix),Jimin,2025-07-25,2025-11-27,12,11,82,20,43,3.909090909090909,2.0,23,40.09756097560975,63.19512195121951,66.0,False,True,True,1
+perfect night || le sserafim,Perfect Night,LE SSERAFIM,2024-10-29,2025-10-21,11,10,276,191,77,7.8,2.5,9,24.141304347826086,85.89090909090909,91.0,False,False,True,1
+attention || newjeans,Attention,NewJeans,2024-05-18,2025-06-29,11,10,151,55,254,25.7,4.5,26,37.29801324503311,82.33112582781457,85.0,True,False,True,4
+please don't change (feat. dj snake) || jung kook,Please Don't Change (feat. DJ Snake),Jung Kook,2024-11-04,2025-03-15,11,10,101,48,29,3.0,2.5,9,36.12871287128713,84.71,87.0,False,False,True,0
+time of our life -japanese ver.- - japanese ver. || day6,Time of Our Life -Japanese ver.- - Japanese ver.,DAY6,2025-03-26,2025-11-27,10,9,102,51,143,16.11111111111111,2.0,25,37.254901960784316,55.38235294117647,57.0,False,True,True,4
+my love mine all mine || mitski,My Love Mine All Mine,Mitski,2024-12-17,2025-03-30,10,9,81,35,20,2.4444444444444446,2.0,31,43.80246913580247,98.0,99.0,False,False,True,0
+love letter || lim young woong,Love Letter,Lim Young Woong,2024-11-01,2025-02-07,10,9,75,42,24,2.6666666666666665,2.0,32,42.64,58.36,60.0,False,False,False,0
+if i have you only (my love x nerd connection) || nerd connection,If I have you only (My love X Nerd Connection),Nerd Connection,2025-04-02,2025-10-22,10,9,56,22,146,16.444444444444443,2.0,31,42.875,53.642857142857146,55.0,False,False,True,1

@@ -1,0 +1,7 @@
+scenario,ids,spells,confirmed_reentries,ids_with_reentry,reentries_with_uncertainty,one_day_gap_reentries
+"primary (recording_id, 1 Mar quarantined)",525.0,1393.0,868.0,226.0,92.0,320.0
+strict song_id instead of recording_id,537.0,1411.0,874.0,230.0,92.0,323.0
+1 Mar uses block A,525.0,1397.0,872.0,227.0,80.0,322.0
+1 Mar uses block B,525.0,1400.0,875.0,228.0,80.0,325.0
+Jealousyvalhalla split into two,526.0,1394.0,868.0,226.0,92.0,320.0
+naive: every calendar gap is an exit (wrong),,1627.0,1102.0,258.0,,

@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Raw data excluded until redistribution rights are confirmed
+data/raw/*.csv
+# Only the tables the dashboard reads are committed; the rest are rebuilt with `python src/run_all.py`
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/chart_daily_clean.csv
+!data/processed/chart_events_kpis.csv
+!data/processed/event_window_metrics.csv
+!data/processed/recording_kpis.csv
+!data/processed/recording_segments.csv
+!data/processed/presence_grid.csv
+!data/processed/snapshot_calendar.csv
+!data/processed/recording_dimension.csv
+# Personal interview preparation notes are kept out of the repository
+reports/final/interview_prep.md
