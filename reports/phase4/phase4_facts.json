@@ -1,0 +1,897 @@
+{
+  "momentum_7d": {
+    "events_scored": 1330,
+    "events_undefined": 13,
+    "score_range": [
+      30.64,
+      99.47
+    ],
+    "immediate_peak_share": 0.576,
+    "window_complete_share": 0.311,
+    "by_event_type": {
+      "first_observed_entry": {
+        "count": 462,
+        "mean": 59.68,
+        "median": 53.85
+      },
+      "re_entry": {
+        "count": 868,
+        "mean": 45.09,
+        "median": 30.64
+      }
+    },
+    "by_gap_class": {
+      "long_gap": {
+        "count": 163,
+        "mean": 44.05,
+        "median": 30.64
+      },
+      "not_reentry": {
+        "count": 462,
+        "mean": 59.68,
+        "median": 53.85
+      },
+      "short_gap": {
+        "count": 705,
+        "mean": 45.34,
+        "median": 30.64
+      }
+    },
+    "component_spearman": {
+      "P_pop_gain": {
+        "P_pop_gain": 1.0,
+        "P_rank_improvement": 0.301,
+        "P_recovery_speed": 0.283,
+        "P_peak": 0.646
+      },
+      "P_rank_improvement": {
+        "P_pop_gain": 0.301,
+        "P_rank_improvement": 1.0,
+        "P_recovery_speed": 0.976,
+        "P_peak": 0.471
+      },
+      "P_recovery_speed": {
+        "P_pop_gain": 0.283,
+        "P_rank_improvement": 0.976,
+        "P_recovery_speed": 1.0,
+        "P_peak": 0.444
+      },
+      "P_peak": {
+        "P_pop_gain": 0.646,
+        "P_rank_improvement": 0.471,
+        "P_recovery_speed": 0.444,
+        "P_peak": 1.0
+      }
+    }
+  },
+  "momentum_window_spearman": {
+    "3": {
+      "3": 1.0,
+      "7": 0.934,
+      "14": 0.915
+    },
+    "7": {
+      "3": 0.934,
+      "7": 1.0,
+      "14": 0.986
+    },
+    "14": {
+      "3": 0.915,
+      "7": 0.986,
+      "14": 1.0
+    }
+  },
+  "momentum_weight_sensitivity": {
+    "momentum_equal_weights": {
+      "spearman_vs_brief": 0.997,
+      "top20_overlap": 19
+    },
+    "momentum_with_peak": {
+      "spearman_vs_brief": 0.936,
+      "top20_overlap": 17
+    },
+    "momentum_no_pop": {
+      "spearman_vs_brief": 0.896,
+      "top20_overlap": 10
+    }
+  },
+  "recovery_speed_7d": {
+    "events_improved": 570,
+    "events_immediate_peak": 773,
+    "improved_median": 2.633,
+    "improved_mean": 3.866,
+    "by_event_type_median_improved": {
+      "first_observed_entry": 3.0,
+      "re_entry": 2.267
+    },
+    "share_improved_by_event_type": {
+      "first_observed_entry": 0.438,
+      "re_entry": 0.417
+    }
+  },
+  "retention_km": {
+    "first_observed_entry": {
+      "n": 475,
+      "right_censored": 35,
+      "km_median_days": 5.0,
+      "observed_median_days": 5.0,
+      "share_surviving_beyond_7_days": 0.44,
+      "share_surviving_beyond_30_days": 0.231
+    },
+    "re_entry": {
+      "n": 868,
+      "right_censored": 15,
+      "km_median_days": 2.0,
+      "observed_median_days": 2.0,
+      "share_surviving_beyond_7_days": 0.213,
+      "share_surviving_beyond_30_days": 0.068
+    },
+    "re_entry_short_gap": {
+      "n": 705,
+      "right_censored": 12,
+      "km_median_days": 2.0,
+      "observed_median_days": 2.0,
+      "share_surviving_beyond_7_days": 0.212,
+      "share_surviving_beyond_30_days": 0.072
+    },
+    "re_entry_long_gap": {
+      "n": 163,
+      "right_censored": 3,
+      "km_median_days": 2.0,
+      "observed_median_days": 2.0,
+      "share_surviving_beyond_7_days": 0.219,
+      "share_surviving_beyond_30_days": 0.05
+    }
+  },
+  "fandom_proxy": {
+    "eligible_recordings": 272,
+    "ineligible": 253,
+    "score_range": [
+      19.29,
+      91.82
+    ],
+    "top10": [
+      {
+        "song": "I will come to you",
+        "artist": "Jin",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 0,
+        "observed_days": 10,
+        "fandom_proxy_score": 91.82
+      },
+      {
+        "song": "MEOW",
+        "artist": "MEOVV",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 0,
+        "observed_days": 48,
+        "fandom_proxy_score": 87.63
+      },
+      {
+        "song": "Nice Guy",
+        "artist": "BOYNEXTDOOR",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 0,
+        "observed_days": 20,
+        "fandom_proxy_score": 77.22
+      },
+      {
+        "song": "CRAZY",
+        "artist": "LE SSERAFIM",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 0,
+        "observed_days": 83,
+        "fandom_proxy_score": 75.66
+      },
+      {
+        "song": "Home",
+        "artist": "Lim Young Woong",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 0,
+        "observed_days": 191,
+        "fandom_proxy_score": 75.31
+      },
+      {
+        "song": "WAY 4 LUV",
+        "artist": "PLAVE",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 1,
+        "observed_days": 12,
+        "fandom_proxy_score": 72.55
+      },
+      {
+        "song": "Guess featuring Billie Eilish",
+        "artist": "Charli xcx & Billie Eilish",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 0,
+        "observed_days": 8,
+        "fandom_proxy_score": 72.15
+      },
+      {
+        "song": "Sudden Shower",
+        "artist": "ECLIPSE",
+        "confirmed_reentries": 3,
+        "long_gap_reentries": 0,
+        "observed_days": 77,
+        "fandom_proxy_score": 71.58
+      },
+      {
+        "song": "Spring Snow",
+        "artist": "10CM",
+        "confirmed_reentries": 3,
+        "long_gap_reentries": 0,
+        "observed_days": 22,
+        "fandom_proxy_score": 71.55
+      },
+      {
+        "song": "FIELD TRIP",
+        "artist": "\u00a5$ & Kanye West & Ty Dolla $ign",
+        "confirmed_reentries": 1,
+        "long_gap_reentries": 1,
+        "observed_days": 9,
+        "fandom_proxy_score": 69.28
+      }
+    ],
+    "component_spearman": {
+      "P_reentry_rate": {
+        "P_reentry_rate": 1.0,
+        "P_spike_sharpness": -0.727,
+        "P_recovery_speed": -0.206
+      },
+      "P_spike_sharpness": {
+        "P_reentry_rate": -0.727,
+        "P_spike_sharpness": 1.0,
+        "P_recovery_speed": 0.35
+      },
+      "P_recovery_speed": {
+        "P_reentry_rate": -0.206,
+        "P_spike_sharpness": 0.35,
+        "P_recovery_speed": 1.0
+      }
+    },
+    "spearman_vs_equal": 0.973,
+    "spearman_vs_long_gap": 0.699,
+    "top20_overlap_equal": 14,
+    "top20_overlap_long_gap": 4,
+    "spearman_with_observed_days": 0.111
+  },
+  "fandom_threshold_sensitivity": {
+    "3": {
+      "eligible": 354,
+      "top20_overlap_with_7day_rule": 17
+    },
+    "14": {
+      "eligible": 210,
+      "top20_overlap_with_7day_rule": 13
+    },
+    "30": {
+      "eligible": 156,
+      "top20_overlap_with_7day_rule": 10
+    }
+  },
+  "fandom_proxy_artists_min3": [
+    {
+      "artist": "NCT DREAM",
+      "eligible_recordings": 3,
+      "median_fandom_proxy": 60.23,
+      "mean_fandom_proxy": 57.36,
+      "confirmed_reentries": 1
+    },
+    {
+      "artist": "BOYNEXTDOOR",
+      "eligible_recordings": 4,
+      "median_fandom_proxy": 59.04,
+      "mean_fandom_proxy": 59.68,
+      "confirmed_reentries": 2
+    },
+    {
+      "artist": "DAY6",
+      "eligible_recordings": 5,
+      "median_fandom_proxy": 58.26,
+      "mean_fandom_proxy": 57.83,
+      "confirmed_reentries": 32
+    },
+    {
+      "artist": "IU",
+      "eligible_recordings": 3,
+      "median_fandom_proxy": 58.11,
+      "mean_fandom_proxy": 58.17,
+      "confirmed_reentries": 2
+    },
+    {
+      "artist": "RIIZE",
+      "eligible_recordings": 7,
+      "median_fandom_proxy": 56.35,
+      "mean_fandom_proxy": 53.32,
+      "confirmed_reentries": 20
+    },
+    {
+      "artist": "aespa",
+      "eligible_recordings": 5,
+      "median_fandom_proxy": 54.74,
+      "mean_fandom_proxy": 47.32,
+      "confirmed_reentries": 11
+    },
+    {
+      "artist": "Ariana Grande",
+      "eligible_recordings": 3,
+      "median_fandom_proxy": 53.77,
+      "mean_fandom_proxy": 50.4,
+      "confirmed_reentries": 3
+    },
+    {
+      "artist": "NMIXX",
+      "eligible_recordings": 4,
+      "median_fandom_proxy": 53.68,
+      "mean_fandom_proxy": 50.18,
+      "confirmed_reentries": 2
+    },
+    {
+      "artist": "IVE",
+      "eligible_recordings": 5,
+      "median_fandom_proxy": 53.54,
+      "mean_fandom_proxy": 49.36,
+      "confirmed_reentries": 5
+    },
+    {
+      "artist": "Jimin",
+      "eligible_recordings": 14,
+      "median_fandom_proxy": 52.48,
+      "mean_fandom_proxy": 52.99,
+      "confirmed_reentries": 118
+    }
+  ],
+  "album_comeback_advantage_index": {
+    "all_reentries": {
+      "index": 103.7,
+      "ci95": [
+        98.1,
+        109.4
+      ],
+      "n_album_events": 373,
+      "n_single_events": 495,
+      "n_album_recordings": 85,
+      "n_single_recordings": 143,
+      "median_album": 30.64,
+      "median_single": 30.64,
+      "mean_album": 46.02,
+      "mean_single": 44.39
+    },
+    "long_gap_reentries": {
+      "index": 94.8,
+      "ci95": [
+        82.7,
+        107.4
+      ],
+      "n_album_events": 65,
+      "n_single_events": 98,
+      "n_album_recordings": 42,
+      "n_single_recordings": 62,
+      "median_album": 30.64,
+      "median_single": 30.64,
+      "mean_album": 42.63,
+      "mean_single": 44.99
+    }
+  },
+  "additional": {
+    "chart_turnover_rate_mean": 0.0484,
+    "median_comeback_gap_days": 2.0,
+    "median_long_gap_days": 20.0,
+    "peak_top10_rate_first_entries": 0.1958,
+    "peak_top10_rate_reentries": 0.0081,
+    "top10_recovery_rate": 0.0081,
+    "post_peak_decay_median_first": 1.125,
+    "post_peak_decay_median_reentry": 1.0,
+    "rank_volatility_median_first": 3.559,
+    "rank_volatility_median_reentry": 3.304,
+    "comeback_success_threshold_peak_rank": 28.0,
+    "comeback_success_rate": 0.0714,
+    "comeback_success_n": 62,
+    "comeback_success_rate_strict_top10": 0.0069,
+    "comeback_successes": [
+      {
+        "song": "A bientot",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-10-13",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "18",
+        "observed_retention_days": "170"
+      },
+      {
+        "song": "A Psalm of Life",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-10-21",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "25",
+        "observed_retention_days": "112"
+      },
+      {
+        "song": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "first_observed_date": "2024-12-17",
+        "preceding_gap_calendar_days": "5.0",
+        "peak_rank": "9",
+        "observed_retention_days": "11"
+      },
+      {
+        "song": "Alone",
+        "artist": "Jimin",
+        "first_observed_date": "2025-06-02",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "26",
+        "observed_retention_days": "28"
+      },
+      {
+        "song": "Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long) - Trailer Version",
+        "artist": "Fast & Furious: The Fast Saga & Jimin & BTS",
+        "first_observed_date": "2024-10-31",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "12",
+        "observed_retention_days": "57"
+      },
+      {
+        "song": "Attention",
+        "artist": "NewJeans",
+        "first_observed_date": "2024-07-07",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "26",
+        "observed_retention_days": "55"
+      },
+      {
+        "song": "Beautiful Things",
+        "artist": "Benson Boone",
+        "first_observed_date": "2025-02-05",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "20",
+        "observed_retention_days": "82"
+      },
+      {
+        "song": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish",
+        "first_observed_date": "2025-05-28",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "15",
+        "observed_retention_days": "179"
+      },
+      {
+        "song": "Christmas Love",
+        "artist": "Jimin",
+        "first_observed_date": "2024-12-20",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "24",
+        "observed_retention_days": "9"
+      },
+      {
+        "song": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "first_observed_date": "2024-12-28",
+        "preceding_gap_calendar_days": "63.0",
+        "peak_rank": "22",
+        "observed_retention_days": "115"
+      },
+      {
+        "song": "Ditto",
+        "artist": "NewJeans",
+        "first_observed_date": "2024-11-23",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "27",
+        "observed_retention_days": "82"
+      },
+      {
+        "song": "Drama",
+        "artist": "aespa",
+        "first_observed_date": "2025-05-11",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "25",
+        "observed_retention_days": "54"
+      },
+      {
+        "song": "ETA",
+        "artist": "NewJeans",
+        "first_observed_date": "2025-04-27",
+        "preceding_gap_calendar_days": "8.0",
+        "peak_rank": "25",
+        "observed_retention_days": "29"
+      },
+      {
+        "song": "Father",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-11-01",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "28",
+        "observed_retention_days": "81"
+      },
+      {
+        "song": "Fry\u2019s Dream",
+        "artist": "AKMU",
+        "first_observed_date": "2024-09-12",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "18",
+        "observed_retention_days": "45"
+      },
+      {
+        "song": "Get A Guitar",
+        "artist": "RIIZE",
+        "first_observed_date": "2024-12-28",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "23",
+        "observed_retention_days": "89"
+      },
+      {
+        "song": "HAPPY",
+        "artist": "DAY6",
+        "first_observed_date": "2025-08-29",
+        "preceding_gap_calendar_days": "160.0",
+        "peak_rank": "4",
+        "observed_retention_days": "91"
+      },
+      {
+        "song": "Hate You",
+        "artist": "Jung Kook",
+        "first_observed_date": "2024-12-27",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "28",
+        "observed_retention_days": "32"
+      },
+      {
+        "song": "HERO",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-11-05",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "26",
+        "observed_retention_days": "97"
+      },
+      {
+        "song": "I Love You",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-10-22",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "24",
+        "observed_retention_days": "117"
+      },
+      {
+        "song": "If We Ever Meet Again",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-07-30",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "12",
+        "observed_retention_days": "298"
+      },
+      {
+        "song": "Interlude : Dive",
+        "artist": "Jimin",
+        "first_observed_date": "2024-05-24",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "7",
+        "observed_retention_days": "66"
+      },
+      {
+        "song": "Interlude : Dive",
+        "artist": "Jimin",
+        "first_observed_date": "2024-07-30",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "14",
+        "observed_retention_days": "45"
+      },
+      {
+        "song": "Interlude : Dive",
+        "artist": "Jimin",
+        "first_observed_date": "2024-09-14",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "26",
+        "observed_retention_days": "14"
+      },
+      {
+        "song": "Interlude : Dive",
+        "artist": "Jimin",
+        "first_observed_date": "2024-10-22",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "17",
+        "observed_retention_days": "98"
+      },
+      {
+        "song": "Interlude : Dive",
+        "artist": "Jimin",
+        "first_observed_date": "2025-02-14",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "22",
+        "observed_retention_days": "8"
+      },
+      {
+        "song": "Interlude : Dive",
+        "artist": "Jimin",
+        "first_observed_date": "2025-03-06",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "15",
+        "observed_retention_days": "83"
+      },
+      {
+        "song": "Jealousyvalhalla",
+        "artist": "YANGHONGWON",
+        "first_observed_date": "2025-05-26",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "14",
+        "observed_retention_days": "7"
+      },
+      {
+        "song": "Like Crazy",
+        "artist": "Jimin",
+        "first_observed_date": "2025-09-05",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "8",
+        "observed_retention_days": "84"
+      },
+      {
+        "song": "Love Always Run Away",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-10-21",
+        "preceding_gap_calendar_days": "5.0",
+        "peak_rank": "28",
+        "observed_retention_days": "112"
+      },
+      {
+        "song": "Love You With All My Heart",
+        "artist": "Crush",
+        "first_observed_date": "2025-04-23",
+        "preceding_gap_calendar_days": "5.0",
+        "peak_rank": "19",
+        "observed_retention_days": "33"
+      },
+      {
+        "song": "Lovely Touch",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-10-22",
+        "preceding_gap_calendar_days": "137.0",
+        "peak_rank": "25",
+        "observed_retention_days": "111"
+      },
+      {
+        "song": "Lucky Girl Syndrome",
+        "artist": "ILLIT",
+        "first_observed_date": "2025-04-23",
+        "preceding_gap_calendar_days": "16.0",
+        "peak_rank": "21",
+        "observed_retention_days": "33"
+      },
+      {
+        "song": "Melt Down",
+        "artist": "DAY6",
+        "first_observed_date": "2025-10-08",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "28",
+        "observed_retention_days": "23"
+      },
+      {
+        "song": "Memories",
+        "artist": "RIIZE",
+        "first_observed_date": "2024-09-05",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "24",
+        "observed_retention_days": "12"
+      },
+      {
+        "song": "New Jeans",
+        "artist": "NewJeans",
+        "first_observed_date": "2025-04-27",
+        "preceding_gap_calendar_days": "6.0",
+        "peak_rank": "26",
+        "observed_retention_days": "98"
+      },
+      {
+        "song": "OMG",
+        "artist": "NewJeans",
+        "first_observed_date": "2025-04-28",
+        "preceding_gap_calendar_days": "26.0",
+        "peak_rank": "15",
+        "observed_retention_days": "21"
+      },
+      {
+        "song": "Our Blues, Our Life",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-10-13",
+        "preceding_gap_calendar_days": "3.0",
+        "peak_rank": "16",
+        "observed_retention_days": "189"
+      },
+      {
+        "song": "People Pt.2 (feat. IU)",
+        "artist": "Agust D",
+        "first_observed_date": "2024-07-02",
+        "preceding_gap_calendar_days": "24.0",
+        "peak_rank": "14",
+        "observed_retention_days": "126"
+      },
+      {
+        "song": "Rainbow",
+        "artist": "Lim Young Woong",
+        "first_observed_date": "2024-09-10",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "14",
+        "observed_retention_days": "252"
+      },
+      {
+        "song": "Slow Dancing",
+        "artist": "V",
+        "first_observed_date": "2024-09-17",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "4",
+        "observed_retention_days": "223"
+      },
+      {
+        "song": "Snowman",
+        "artist": "Sia",
+        "first_observed_date": "2024-12-21",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "14",
+        "observed_retention_days": "7"
+      },
+      {
+        "song": "Standing Next to You (USHER Remix)",
+        "artist": "Jung Kook & USHER",
+        "first_observed_date": "2025-02-11",
+        "preceding_gap_calendar_days": "14.0",
+        "peak_rank": "21",
+        "observed_retention_days": "15"
+      },
+      {
+        "song": "Standing Next to You",
+        "artist": "Jung Kook",
+        "first_observed_date": "2025-03-03",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "5",
+        "observed_retention_days": "266"
+      },
+      {
+        "song": "STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM)",
+        "artist": "MAX",
+        "first_observed_date": "2025-03-23",
+        "preceding_gap_calendar_days": "15.0",
+        "peak_rank": "28",
+        "observed_retention_days": "28"
+      },
+      {
+        "song": "Sudden Shower",
+        "artist": "ECLIPSE",
+        "first_observed_date": "2025-05-28",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "26",
+        "observed_retention_days": "66"
+      },
+      {
+        "song": "Sugarcoat (NATTY Solo)",
+        "artist": "KISS OF LIFE",
+        "first_observed_date": "2024-08-24",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "26",
+        "observed_retention_days": "14"
+      },
+      {
+        "song": "Time of Our Life -Japanese ver.- - Japanese ver.",
+        "artist": "DAY6",
+        "first_observed_date": "2025-10-08",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "25",
+        "observed_retention_days": "51"
+      },
+      {
+        "song": "Touch",
+        "artist": "KATSEYE",
+        "first_observed_date": "2025-09-05",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "16",
+        "observed_retention_days": "68"
+      },
+      {
+        "song": "VIBE (feat. Jimin of BTS)",
+        "artist": "TAEYANG",
+        "first_observed_date": "2024-06-06",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "28",
+        "observed_retention_days": "40"
+      },
+      {
+        "song": "Welcome to the Show",
+        "artist": "DAY6",
+        "first_observed_date": "2025-09-07",
+        "preceding_gap_calendar_days": "140.0",
+        "peak_rank": "22",
+        "observed_retention_days": "74"
+      },
+      {
+        "song": "Who (Acoustic Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-09-30",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "18",
+        "observed_retention_days": "36"
+      },
+      {
+        "song": "Who (Acoustic Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-11-06",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "27",
+        "observed_retention_days": "22"
+      },
+      {
+        "song": "Who (Beautiful Mind Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-09-30",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "20",
+        "observed_retention_days": "18"
+      },
+      {
+        "song": "Who (Funky Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-10-01",
+        "preceding_gap_calendar_days": "2.0",
+        "peak_rank": "23",
+        "observed_retention_days": "14"
+      },
+      {
+        "song": "Who (Instrumental)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-09-30",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "17",
+        "observed_retention_days": "34"
+      },
+      {
+        "song": "Who (Instrumental)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-11-20",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "26",
+        "observed_retention_days": "8"
+      },
+      {
+        "song": "Who (Rock Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-09-21",
+        "preceding_gap_calendar_days": "7.0",
+        "peak_rank": "16",
+        "observed_retention_days": "45"
+      },
+      {
+        "song": "Who (Rock Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-11-06",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "25",
+        "observed_retention_days": "22"
+      },
+      {
+        "song": "Who (Shibuyakei Remix)",
+        "artist": "Jimin",
+        "first_observed_date": "2025-09-30",
+        "preceding_gap_calendar_days": "1.0",
+        "peak_rank": "20",
+        "observed_retention_days": "18"
+      },
+      {
+        "song": "With you",
+        "artist": "Jimin & HA SUNG WOON",
+        "first_observed_date": "2024-06-08",
+        "preceding_gap_calendar_days": "18.0",
+        "peak_rank": "20",
+        "observed_retention_days": "17"
+      },
+      {
+        "song": "yes, and?",
+        "artist": "Ariana Grande",
+        "first_observed_date": "2025-03-10",
+        "preceding_gap_calendar_days": "19.0",
+        "peak_rank": "25",
+        "observed_retention_days": "9"
+      }
+    ],
+    "artist_dominance_top5": {
+      "Lim Young Woong": 0.1729,
+      "Jimin": 0.157,
+      "NewJeans": 0.1048,
+      "Jung Kook": 0.0699,
+      "V": 0.0499
+    }
+  }
+}

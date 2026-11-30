@@ -1,0 +1,356 @@
+{
+  "window_comparison": {
+    "3d|first_observed_entry": {
+      "events": 475,
+      "window_complete_share": 0.66,
+      "median_popularity_gain": 3.0,
+      "mean_popularity_gain": 3.78,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 3.3,
+      "share_improved": 0.4,
+      "median_days_to_best": 0.0,
+      "median_momentum": 55.02,
+      "mean_momentum": 59.22
+    },
+    "3d|re_entry_long_gap": {
+      "events": 163,
+      "window_complete_share": 0.4,
+      "median_popularity_gain": 0.0,
+      "mean_popularity_gain": 0.17,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 1.81,
+      "share_improved": 0.31,
+      "median_days_to_best": 0.0,
+      "median_momentum": 33.13,
+      "mean_momentum": 44.29
+    },
+    "3d|re_entry_short_gap": {
+      "events": 705,
+      "window_complete_share": 0.47,
+      "median_popularity_gain": 0.0,
+      "mean_popularity_gain": 0.13,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 2.0,
+      "share_improved": 0.38,
+      "median_days_to_best": 0.0,
+      "median_momentum": 33.13,
+      "mean_momentum": 45.56
+    },
+    "7d|first_observed_entry": {
+      "events": 475,
+      "window_complete_share": 0.45,
+      "median_popularity_gain": 6.0,
+      "mean_popularity_gain": 6.09,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 4.16,
+      "share_improved": 0.44,
+      "median_days_to_best": 0.0,
+      "median_momentum": 53.85,
+      "mean_momentum": 59.68
+    },
+    "7d|re_entry_long_gap": {
+      "events": 163,
+      "window_complete_share": 0.25,
+      "median_popularity_gain": 0.0,
+      "mean_popularity_gain": 0.29,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 2.61,
+      "share_improved": 0.37,
+      "median_days_to_best": 0.0,
+      "median_momentum": 30.64,
+      "mean_momentum": 44.05
+    },
+    "7d|re_entry_short_gap": {
+      "events": 705,
+      "window_complete_share": 0.23,
+      "median_popularity_gain": 0.0,
+      "mean_popularity_gain": 0.22,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 2.76,
+      "share_improved": 0.43,
+      "median_days_to_best": 0.0,
+      "median_momentum": 30.64,
+      "mean_momentum": 45.34
+    },
+    "14d|first_observed_entry": {
+      "events": 475,
+      "window_complete_share": 0.34,
+      "median_popularity_gain": 6.0,
+      "mean_popularity_gain": 7.07,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 4.74,
+      "share_improved": 0.45,
+      "median_days_to_best": 0.0,
+      "median_momentum": 53.56,
+      "mean_momentum": 59.62
+    },
+    "14d|re_entry_long_gap": {
+      "events": 163,
+      "window_complete_share": 0.14,
+      "median_popularity_gain": 0.0,
+      "mean_popularity_gain": 0.38,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 3.02,
+      "share_improved": 0.37,
+      "median_days_to_best": 0.0,
+      "median_momentum": 30.05,
+      "mean_momentum": 43.8
+    },
+    "14d|re_entry_short_gap": {
+      "events": 705,
+      "window_complete_share": 0.14,
+      "median_popularity_gain": 0.0,
+      "mean_popularity_gain": 0.27,
+      "median_rank_improvement": 0.0,
+      "mean_rank_improvement": 3.28,
+      "share_improved": 0.44,
+      "median_days_to_best": 0.0,
+      "median_momentum": 30.05,
+      "mean_momentum": 45.44
+    }
+  },
+  "sustainability": {
+    "first_observed_entry": {
+      "events": 475,
+      "median_retention": 5.0,
+      "mean_retention": 29.417,
+      "median_days_to_peak": 0.0,
+      "top10_rate": 0.196,
+      "median_post_peak_decay": 1.125,
+      "median_volatility": 3.559
+    },
+    "re_entry_long_gap": {
+      "events": 163,
+      "median_retention": 2.0,
+      "mean_retention": 8.209,
+      "median_days_to_peak": 0.0,
+      "top10_rate": 0.012,
+      "median_post_peak_decay": 0.879,
+      "median_volatility": 3.191
+    },
+    "re_entry_short_gap": {
+      "events": 705,
+      "median_retention": 2.0,
+      "mean_retention": 9.879,
+      "median_days_to_peak": 0.0,
+      "top10_rate": 0.007,
+      "median_post_peak_decay": 1.0,
+      "median_volatility": 3.355
+    }
+  },
+  "event_study": {
+    "first_entry_day0_n": 475,
+    "first_entry_day7_n": 202,
+    "reentry_day0_n": 868,
+    "reentry_day7_n": 183,
+    "first_entry_median_rank_d0_d7_d14": [
+      36.0,
+      21.5,
+      17.0
+    ],
+    "reentry_median_rank_d0_d7_d14": [
+      48.0,
+      42.0,
+      40.0
+    ],
+    "first_entry_median_pop_d0_d7_d14": [
+      65.0,
+      77.0,
+      80.0
+    ],
+    "reentry_median_pop_d0_d7_d14": [
+      75.0,
+      76.0,
+      75.0
+    ],
+    "pre_exit_median_rank_last_day": 47.0
+  },
+  "momentum_vs_retention_spearman": {
+    "first_observed_entry": 0.731,
+    "re_entry": 0.761
+  },
+  "segment_thresholds": {
+    "sustained_longest_spell_days": 45,
+    "recurring_min_reentries": 4,
+    "high_momentum": 66.1,
+    "short_lived_max_days": 7
+  },
+  "segments": {
+    "Brief appearance": {
+      "recordings": 179,
+      "median_observed_days": 2.0,
+      "median_reentries": 0.0,
+      "median_peak_rank": 39.0,
+      "share_of_chart_days": 0.015
+    },
+    "High-momentum, low-retention": {
+      "recordings": 60,
+      "median_observed_days": 5.0,
+      "median_reentries": 0.0,
+      "median_peak_rank": 30.5,
+      "share_of_chart_days": 0.012
+    },
+    "Other moderate performer": {
+      "recordings": 109,
+      "median_observed_days": 18.0,
+      "median_reentries": 0.0,
+      "median_peak_rank": 22.0,
+      "share_of_chart_days": 0.085
+    },
+    "Recurring chart returner": {
+      "recordings": 36,
+      "median_observed_days": 48.0,
+      "median_reentries": 6.0,
+      "median_peak_rank": 24.0,
+      "share_of_chart_days": 0.064
+    },
+    "Slow-building performer": {
+      "recordings": 7,
+      "median_observed_days": 29.0,
+      "median_reentries": 0.0,
+      "median_peak_rank": 14.0,
+      "share_of_chart_days": 0.007
+    },
+    "Sustained chart performer": {
+      "recordings": 134,
+      "median_observed_days": 119.5,
+      "median_reentries": 1.0,
+      "median_peak_rank": 9.0,
+      "share_of_chart_days": 0.818
+    }
+  },
+  "segment_examples": {
+    "Brief appearance": [
+      {
+        "song": "Filter",
+        "artist": "BTS"
+      },
+      {
+        "song": "Drowning",
+        "artist": "WOODZ"
+      },
+      {
+        "song": "I\u2019ll See You There Tomorrow",
+        "artist": "TOMORROW X TOGETHER"
+      },
+      {
+        "song": "Dancing In The Flames",
+        "artist": "The Weeknd"
+      },
+      {
+        "song": "FOREVER",
+        "artist": "BABYMONSTER"
+      }
+    ],
+    "High-momentum, low-retention": [
+      {
+        "song": "3D (feat. Jack Harlow) (Instrumental)",
+        "artist": "Jung Kook & Jack Harlow"
+      },
+      {
+        "song": "Jealousyvalhalla",
+        "artist": "YANGHONGWON"
+      },
+      {
+        "song": "Seven (feat. Latto) (Band Ver.)",
+        "artist": "Jung Kook & Latto"
+      },
+      {
+        "song": "I will come to you",
+        "artist": "Jin"
+      },
+      {
+        "song": "NIGHT DANCER - BIG Naughty Remix",
+        "artist": "imase & BIG Naughty"
+      }
+    ],
+    "Other moderate performer": [
+      {
+        "song": "Angel Pt. 2 (feat. Jimin of BTS, Charlie Puth and Muni Long)",
+        "artist": "Fast & Furious: The Fast Saga & Jimin & BTS"
+      },
+      {
+        "song": "SOS",
+        "artist": "KANGDANIEL"
+      },
+      {
+        "song": "FLOWER",
+        "artist": "JISOO"
+      },
+      {
+        "song": "ASAP",
+        "artist": "NewJeans"
+      },
+      {
+        "song": "Kill Bill",
+        "artist": "SZA"
+      }
+    ],
+    "Recurring chart returner": [
+      {
+        "song": "Who (Acoustic Remix)",
+        "artist": "Jimin"
+      },
+      {
+        "song": "Who (Instrumental)",
+        "artist": "Jimin"
+      },
+      {
+        "song": "Who (Shibuyakei Remix)",
+        "artist": "Jimin"
+      },
+      {
+        "song": "Who (Funky Remix)",
+        "artist": "Jimin"
+      },
+      {
+        "song": "My Love Mine All Mine",
+        "artist": "Mitski"
+      }
+    ],
+    "Slow-building performer": [
+      {
+        "song": "Girls Never Die",
+        "artist": "tripleS"
+      },
+      {
+        "song": "Wife",
+        "artist": "(G)I-DLE"
+      },
+      {
+        "song": "Igloo",
+        "artist": "KISS OF LIFE"
+      },
+      {
+        "song": "LUNCH",
+        "artist": "Billie Eilish"
+      },
+      {
+        "song": "DRIP",
+        "artist": "BABYMONSTER"
+      }
+    ],
+    "Sustained chart performer": [
+      {
+        "song": "Like Crazy",
+        "artist": "Jimin"
+      },
+      {
+        "song": "London Boy",
+        "artist": "Lim Young Woong"
+      },
+      {
+        "song": "Grain of Sand",
+        "artist": "Lim Young Woong"
+      },
+      {
+        "song": "Polaroid",
+        "artist": "Lim Young Woong"
+      },
+      {
+        "song": "If We Ever Meet Again",
+        "artist": "Lim Young Woong"
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "overview": {
+    "valid_dates": 554,
+    "records": 27700,
+    "unique_song_ids": 537,
+    "unique_recordings": 525,
+    "unique_artist_field_values": 193,
+    "calendar_coverage_pct": 99.11,
+    "observed_days_per_song": {
+      "count": 525.0,
+      "mean": 52.76,
+      "std": 95.07,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 11.0,
+      "75%": 60.0,
+      "max": 553.0
+    },
+    "songs_1_day": 70,
+    "songs_under_7_days": 212,
+    "songs_30_plus_days": 187,
+    "songs_ever_number_1": 9,
+    "songs_ever_top10": 115,
+    "songs_present_whole_window": 0
+  },
+  "artist_concentration": {
+    "top1_share_pct": 17.29,
+    "top5_share_pct": 55.44,
+    "top10_share_pct": 67.4,
+    "top_artist": "Lim Young Woong",
+    "artists_with_1_song": 121
+  },
+  "number_one": {
+    "distinct_number_one_songs": 9,
+    "top_number_one": [
+      {
+        "song_display": "Like Crazy",
+        "artist_display": "Jimin",
+        "days_at_1": 246
+      },
+      {
+        "song_display": "Who",
+        "artist_display": "Jimin",
+        "days_at_1": 129
+      },
+      {
+        "song_display": "Seven (feat. Latto) (Explicit Ver.)",
+        "artist_display": "Jung Kook",
+        "days_at_1": 114
+      },
+      {
+        "song_display": "Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long)",
+        "artist_display": "Fast & Furious: The Fast Saga & Jimin & BTS",
+        "days_at_1": 34
+      },
+      {
+        "song_display": "Magnetic",
+        "artist_display": "ILLIT",
+        "days_at_1": 11
+      }
+    ]
+  },
+  "popularity": {
+    "record_level": {
+      "count": 27605.0,
+      "mean": 77.18,
+      "std": 12.12,
+      "min": 1.0,
+      "25%": 67.0,
+      "50%": 79.0,
+      "75%": 86.0,
+      "max": 100.0
+    },
+    "song_level_median_of_song_medians": 74.0,
+    "song_level": {
+      "count": 513.0,
+      "mean": 71.51,
+      "std": 15.5,
+      "min": 1.0,
+      "25%": 60.0,
+      "50%": 74.0,
+      "75%": 84.0,
+      "max": 100.0
+    }
+  },
+  "rank_vs_popularity": {
+    "record_level_spearman": {
+      "rho": -0.284,
+      "p_value": 0.0,
+      "n": 27605
+    },
+    "song_level_spearman_mean_rank_vs_median_pop": {
+      "rho": -0.294,
+      "p_value": 1.16e-11,
+      "n": 513
+    },
+    "mean_within_date_spearman": -0.303,
+    "median_popularity_rank1": 93.0,
+    "median_popularity_rank50": 77.0
+  },
+  "turnover": {
+    "days_measured": 548,
+    "mean_entering_per_day": 2.42,
+    "median_entering_per_day": 2.0,
+    "max_entering": 18,
+    "max_entering_date": "2024-07-05",
+    "days_with_zero_entries": 73,
+    "top_turnover_days": [
+      {
+        "date": "2024-07-05",
+        "songs_entering": "18"
+      },
+      {
+        "date": "2025-05-26",
+        "songs_entering": "14"
+      },
+      {
+        "date": "2024-07-29",
+        "songs_entering": "11"
+      },
+      {
+        "date": "2024-12-28",
+        "songs_entering": "11"
+      },
+      {
+        "date": "2025-02-13",
+        "songs_entering": "11"
+      }
+    ]
+  },
+  "monthly": {
+    "min_unique_songs": 63,
+    "max_unique_songs": 111,
+    "max_month": "2024-07",
+    "first_month_new_songs_note": "May 2024 counts every song present at the start as first observed (left censoring)"
+  },
+  "album_type": {
+    "record_level_pct": {
+      "single": 64.57,
+      "album": 35.43,
+      "compilation": 0.0
+    },
+    "song_level_pct": {
+      "single": 56.38,
+      "album": 43.62
+    },
+    "song_level_n": {
+      "single": 296,
+      "album": 229
+    }
+  },
+  "explicit": {
+    "record_level_pct": {
+      "False": 90.44,
+      "True": 9.56
+    },
+    "song_level_pct": {
+      "False": 82.29,
+      "True": 17.71
+    },
+    "song_level_n": {
+      "False": 432,
+      "True": 93
+    }
+  },
+  "duration_song_level_min": {
+    "count": 525.0,
+    "mean": 3.194,
+    "std": 0.719,
+    "min": 0.604,
+    "25%": 2.784,
+    "50%": 3.1,
+    "75%": 3.507,
+    "max": 9.129
+  },
+  "total_tracks_song_level": {
+    "count": 525.0,
+    "mean": 7.4,
+    "std": 6.35,
+    "min": 1.0,
+    "25%": 2.0,
+    "50%": 6.0,
+    "75%": 11.0,
+    "max": 40.0
+  },
+  "by_album_type_song_level": {
+    "single": {
+      "n_songs": 296,
+      "median_popularity": 75.0,
+      "median_observed_days": 18.0,
+      "median_peak_rank": 21.5
+    },
+    "album": {
+      "n_songs": 229,
+      "median_popularity": 72.0,
+      "median_observed_days": 7.0,
+      "median_peak_rank": 28.0
+    }
+  },
+  "by_explicit_song_level": {
+    "False": {
+      "n_songs": 432,
+      "median_popularity": 73.0,
+      "median_observed_days": 17.0,
+      "median_peak_rank": 24.0
+    },
+    "True": {
+      "n_songs": 93,
+      "median_popularity": 81.0,
+      "median_observed_days": 3.0,
+      "median_peak_rank": 29.0
+    }
+  },
+  "explicit_top_artists": {
+    "Beenzino": 15,
+    "Travis Scott": 10,
+    "Kanye West & Ty Dolla $ign": 8,
+    "\u00a5$ & Kanye West & Ty Dolla $ign": 6,
+    "Tyler, The Creator": 4,
+    "Kendrick Lamar": 4,
+    "Taylor Swift": 3,
+    "Jung Kook": 2
+  },
+  "song_level_correlations": {
+    "duration_vs_median_popularity": {
+      "rho": -0.078,
+      "p_value": 0.0762,
+      "n": 513
+    },
+    "total_tracks_vs_median_popularity": {
+      "rho": -0.123,
+      "p_value": 0.00541,
+      "n": 513
+    },
+    "duration_vs_observed_days": {
+      "rho": -0.056,
+      "p_value": 0.202,
+      "n": 525
+    },
+    "total_tracks_vs_observed_days": {
+      "rho": -0.212,
+      "p_value": 9.23e-07,
+      "n": 525
+    },
+    "duration_vs_peak_rank": {
+      "rho": 0.108,
+      "p_value": 0.0135,
+      "n": 525
+    }
+  }
+}

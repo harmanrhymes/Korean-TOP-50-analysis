@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Raw data excluded until redistribution rights are confirmed
+data/raw/*.csv
+# Processed tables contain the full chart data; rebuild them with `python src/run_all.py`
+data/processed/*
+!data/processed/.gitkeep
+# Personal interview preparation notes are kept out of the repository
+reports/final/interview_prep.md

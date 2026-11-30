@@ -1,0 +1,10 @@
+window_days,group,events,window_complete_share,median_popularity_gain,mean_popularity_gain,median_rank_improvement,mean_rank_improvement,share_improved,median_days_to_best,median_momentum,mean_momentum
+3,first_observed_entry,475,0.659,3.0,3.784,0.0,3.299,0.402,0.0,55.02,59.22
+3,re_entry_long_gap,163,0.405,0.0,0.172,0.0,1.81,0.313,0.0,33.126,44.291
+3,re_entry_short_gap,705,0.468,0.0,0.13,0.0,1.997,0.377,0.0,33.126,45.558
+7,first_observed_entry,475,0.451,6.0,6.089,0.0,4.156,0.438,0.0,53.846,59.683
+7,re_entry_long_gap,163,0.252,0.0,0.288,0.0,2.613,0.368,0.0,30.643,44.049
+7,re_entry_short_gap,705,0.231,0.0,0.221,0.0,2.755,0.428,0.0,30.643,45.336
+14,first_observed_entry,475,0.335,6.0,7.067,0.0,4.741,0.446,0.0,53.556,59.616
+14,re_entry_long_gap,163,0.141,0.0,0.38,0.0,3.018,0.374,0.0,30.052,43.797
+14,re_entry_short_gap,705,0.135,0.0,0.27,0.0,3.275,0.443,0.0,30.052,45.444

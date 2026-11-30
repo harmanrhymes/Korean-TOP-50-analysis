@@ -1,0 +1,5 @@
+ambiguous_date,snapshot_block,neighbour,songs_in_block,songs_shared_with_neighbour,mean_abs_position_diff,mean_abs_popularity_diff
+2025-03-01,A,previous_day (2025-02-28),50,47,1.745,0.064
+2025-03-01,A,next_day (2025-03-02),50,45,1.889,0.4
+2025-03-01,B,previous_day (2025-02-28),50,45,1.778,0.289
+2025-03-01,B,next_day (2025-03-02),50,44,1.75,0.182

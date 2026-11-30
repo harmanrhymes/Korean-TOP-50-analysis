@@ -1,0 +1,484 @@
+{
+  "events_total": 1393,
+  "event_types": {
+    "re_entry": 868,
+    "first_observed_entry": 475,
+    "left_censored_start": 50
+  },
+  "censoring": {
+    "none": 1293,
+    "right": 50,
+    "left": 50
+  },
+  "uncertainty_any": 177,
+  "uncertainty_flags": {
+    "none": 1216,
+    "contains_unknown_days": 111,
+    "gap_contains_unknown_days": 52,
+    "entry_date_uncertain": 16,
+    "exit_date_uncertain": 16
+  },
+  "recordings": 525,
+  "recordings_with_reentry": 226,
+  "reentry_count_distribution": {
+    "0": 299,
+    "1": 90,
+    "2": 35,
+    "3": 26,
+    "4": 22,
+    "5": 7,
+    "6": 11,
+    "7": 3,
+    "8": 5,
+    "9": 6,
+    "10": 3,
+    "11": 1,
+    "12": 3,
+    "13": 2,
+    "14": 3,
+    "15": 1,
+    "16": 2,
+    "19": 2,
+    "20": 1,
+    "22": 1,
+    "26": 1,
+    "28": 1
+  },
+  "max_reentries": [
+    {
+      "song": "Our Blues, Our Life",
+      "artist": "Lim Young Woong",
+      "confirmed_reentries": 28,
+      "observed_days": 361
+    },
+    {
+      "song": "Ditto",
+      "artist": "NewJeans",
+      "confirmed_reentries": 26,
+      "observed_days": 374
+    },
+    {
+      "song": "A bientot",
+      "artist": "Lim Young Woong",
+      "confirmed_reentries": 22,
+      "observed_days": 280
+    },
+    {
+      "song": "New Jeans",
+      "artist": "NewJeans",
+      "confirmed_reentries": 20,
+      "observed_days": 279
+    },
+    {
+      "song": "Interlude : Dive",
+      "artist": "Jimin",
+      "confirmed_reentries": 19,
+      "observed_days": 363
+    },
+    {
+      "song": "Hype Boy",
+      "artist": "NewJeans",
+      "confirmed_reentries": 19,
+      "observed_days": 321
+    },
+    {
+      "song": "Rainbow",
+      "artist": "Lim Young Woong",
+      "confirmed_reentries": 16,
+      "observed_days": 403
+    },
+    {
+      "song": "ETA",
+      "artist": "NewJeans",
+      "confirmed_reentries": 16,
+      "observed_days": 339
+    },
+    {
+      "song": "Somebody",
+      "artist": "Jung Kook",
+      "confirmed_reentries": 15,
+      "observed_days": 61
+    },
+    {
+      "song": "OMG",
+      "artist": "NewJeans",
+      "confirmed_reentries": 14,
+      "observed_days": 317
+    }
+  ],
+  "gap_calendar_days_reentries": {
+    "count": 868.0,
+    "mean": 9.3,
+    "std": 28.9,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 2.0,
+    "75%": 5.0,
+    "max": 507.0
+  },
+  "gap_1_day": 320,
+  "gap_2_to_7": 385,
+  "gap_8_to_30": 111,
+  "gap_over_30": 52,
+  "reentry_retention_days": {
+    "count": 868.0,
+    "mean": 9.57,
+    "std": 26.19,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 2.0,
+    "75%": 6.0,
+    "max": 298.0
+  },
+  "first_entry_retention_days": {
+    "count": 475.0,
+    "mean": 29.42,
+    "std": 63.88,
+    "min": 1.0,
+    "25%": 2.0,
+    "50%": 5.0,
+    "75%": 26.0,
+    "max": 495.0
+  },
+  "reentry_gap_class": {
+    "short_gap": 705,
+    "long_gap": 163
+  },
+  "boundary_flicker_reentries": 584,
+  "suspected_listing_dropouts": [
+    {
+      "song": "Slow Dancing",
+      "artist": "V",
+      "first_observed_date": "2024-09-17",
+      "prev_exit_rank": "5.0",
+      "entry_rank": "6"
+    },
+    {
+      "song": "Standing Next to You",
+      "artist": "Jung Kook",
+      "first_observed_date": "2025-03-03",
+      "prev_exit_rank": "8.0",
+      "entry_rank": "8"
+    },
+    {
+      "song": "You & Me (Coachella ver.)",
+      "artist": "JENNIE",
+      "first_observed_date": "2024-10-10",
+      "prev_exit_rank": "4.0",
+      "entry_rank": "16"
+    }
+  ],
+  "prev_exit_rank_median": 47.0,
+  "share_prev_exit_rank_41_50": 0.893,
+  "share_reentries_peak_top10": 0.0081,
+  "share_reentries_peak_top20": 0.0392,
+  "first_entries_peak_top10": 0.1958,
+  "long_gap_top": [
+    {
+      "song": "HAPPY",
+      "artist": "DAY6",
+      "first_observed_date": "2025-08-29",
+      "preceding_gap_calendar_days": "160.0",
+      "entry_rank": "42",
+      "peak_rank": "4",
+      "observed_retention_days": "91"
+    },
+    {
+      "song": "Lost and Found",
+      "artist": "KingLee & Lil' Flip",
+      "first_observed_date": "2025-01-16",
+      "preceding_gap_calendar_days": "18.0",
+      "entry_rank": "8",
+      "peak_rank": "8",
+      "observed_retention_days": "2"
+    },
+    {
+      "song": "People Pt.2 (feat. IU)",
+      "artist": "Agust D",
+      "first_observed_date": "2024-07-02",
+      "preceding_gap_calendar_days": "24.0",
+      "entry_rank": "35",
+      "peak_rank": "14",
+      "observed_retention_days": "126"
+    },
+    {
+      "song": "OMG",
+      "artist": "NewJeans",
+      "first_observed_date": "2025-04-28",
+      "preceding_gap_calendar_days": "26.0",
+      "entry_rank": "41",
+      "peak_rank": "15",
+      "observed_retention_days": "21"
+    },
+    {
+      "song": "Left and Right (Feat. Jung Kook of BTS)",
+      "artist": "Charlie Puth",
+      "first_observed_date": "2024-11-28",
+      "preceding_gap_calendar_days": "28.0",
+      "entry_rank": "29",
+      "peak_rank": "19",
+      "observed_retention_days": "4"
+    },
+    {
+      "song": "With you",
+      "artist": "Jimin & HA SUNG WOON",
+      "first_observed_date": "2024-06-08",
+      "preceding_gap_calendar_days": "18.0",
+      "entry_rank": "44",
+      "peak_rank": "20",
+      "observed_retention_days": "17"
+    },
+    {
+      "song": "Lucky Girl Syndrome",
+      "artist": "ILLIT",
+      "first_observed_date": "2025-04-23",
+      "preceding_gap_calendar_days": "16.0",
+      "entry_rank": "44",
+      "peak_rank": "21",
+      "observed_retention_days": "33"
+    },
+    {
+      "song": "Standing Next to You (USHER Remix)",
+      "artist": "Jung Kook & USHER",
+      "first_observed_date": "2025-02-11",
+      "preceding_gap_calendar_days": "14.0",
+      "entry_rank": "34",
+      "peak_rank": "21",
+      "observed_retention_days": "15"
+    },
+    {
+      "song": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "first_observed_date": "2024-12-28",
+      "preceding_gap_calendar_days": "63.0",
+      "entry_rank": "48",
+      "peak_rank": "22",
+      "observed_retention_days": "115"
+    },
+    {
+      "song": "Welcome to the Show",
+      "artist": "DAY6",
+      "first_observed_date": "2025-09-07",
+      "preceding_gap_calendar_days": "140.0",
+      "entry_rank": "44",
+      "peak_rank": "22",
+      "observed_retention_days": "74"
+    }
+  ],
+  "long_gap_leaders": [
+    {
+      "song": "Ditto",
+      "artist": "NewJeans",
+      "long_gap_reentries": 6,
+      "confirmed_reentries": 26
+    },
+    {
+      "song": "Hype Boy",
+      "artist": "NewJeans",
+      "long_gap_reentries": 6,
+      "confirmed_reentries": 19
+    },
+    {
+      "song": "OMG",
+      "artist": "NewJeans",
+      "long_gap_reentries": 6,
+      "confirmed_reentries": 14
+    },
+    {
+      "song": "A bientot",
+      "artist": "Lim Young Woong",
+      "long_gap_reentries": 5,
+      "confirmed_reentries": 22
+    },
+    {
+      "song": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "long_gap_reentries": 5,
+      "confirmed_reentries": 13
+    },
+    {
+      "song": "New Jeans",
+      "artist": "NewJeans",
+      "long_gap_reentries": 4,
+      "confirmed_reentries": 20
+    },
+    {
+      "song": "ETA",
+      "artist": "NewJeans",
+      "long_gap_reentries": 4,
+      "confirmed_reentries": 16
+    },
+    {
+      "song": "Attention",
+      "artist": "NewJeans",
+      "long_gap_reentries": 4,
+      "confirmed_reentries": 10
+    },
+    {
+      "song": "Time of Our Life -Japanese ver.- - Japanese ver.",
+      "artist": "DAY6",
+      "long_gap_reentries": 4,
+      "confirmed_reentries": 9
+    },
+    {
+      "song": "Left and Right (Feat. Jung Kook of BTS)",
+      "artist": "Charlie Puth",
+      "long_gap_reentries": 4,
+      "confirmed_reentries": 8
+    }
+  ],
+  "reentry_entry_rank_median": 48.0,
+  "first_entry_rank_median": 36.0,
+  "presence_grid_status": {
+    "present": 27700,
+    "absent": 7998,
+    "unknown": 310
+  },
+  "sensitivity": {
+    "primary (recording_id, 1 Mar quarantined)": {
+      "ids": 525,
+      "spells": 1393,
+      "confirmed_reentries": 868,
+      "ids_with_reentry": 226,
+      "reentries_with_uncertainty": 92,
+      "one_day_gap_reentries": 320
+    },
+    "strict song_id instead of recording_id": {
+      "ids": 537,
+      "spells": 1411,
+      "confirmed_reentries": 874,
+      "ids_with_reentry": 230,
+      "reentries_with_uncertainty": 92,
+      "one_day_gap_reentries": 323
+    },
+    "1 Mar uses block A": {
+      "ids": 525,
+      "spells": 1397,
+      "confirmed_reentries": 872,
+      "ids_with_reentry": 227,
+      "reentries_with_uncertainty": 80,
+      "one_day_gap_reentries": 322
+    },
+    "1 Mar uses block B": {
+      "ids": 525,
+      "spells": 1400,
+      "confirmed_reentries": 875,
+      "ids_with_reentry": 228,
+      "reentries_with_uncertainty": 80,
+      "one_day_gap_reentries": 325
+    },
+    "Jealousyvalhalla split into two": {
+      "ids": 526,
+      "spells": 1394,
+      "confirmed_reentries": 868,
+      "ids_with_reentry": 226,
+      "reentries_with_uncertainty": 92,
+      "one_day_gap_reentries": 320
+    },
+    "naive: every calendar gap is an exit (wrong)": {
+      "spells": 1627,
+      "confirmed_reentries": 1102,
+      "ids_with_reentry": 258
+    }
+  },
+  "strict_song_id_reentries": 874,
+  "march1_blockB_changed_recordings": [
+    {
+      "recording_id": "closer to you (feat. major lazer) || jung kook",
+      "primary": 12,
+      "block_B": 13
+    },
+    {
+      "recording_id": "please don't change (feat. dj snake) || jung kook",
+      "primary": 10,
+      "block_B": 11
+    },
+    {
+      "recording_id": "shot glass of tears || jung kook",
+      "primary": 4,
+      "block_B": 5
+    },
+    {
+      "recording_id": "too sad to dance || jung kook",
+      "primary": 8,
+      "block_B": 9
+    },
+    {
+      "recording_id": "wherever u r (ft. v of bts) || umi & v",
+      "primary": 2,
+      "block_B": 3
+    },
+    {
+      "recording_id": "i like me better || lauv",
+      "primary": 0,
+      "block_B": 1
+    },
+    {
+      "recording_id": "saturn || sza",
+      "primary": 0,
+      "block_B": 1
+    }
+  ],
+  "top_artists_by_reentries": [
+    {
+      "artist": "Lim Young Woong",
+      "recordings": 23,
+      "confirmed_reentries": 159,
+      "reentries_per_30_observed_days": 0.996
+    },
+    {
+      "artist": "Jimin",
+      "recordings": 23,
+      "confirmed_reentries": 120,
+      "reentries_per_30_observed_days": 0.853
+    },
+    {
+      "artist": "NewJeans",
+      "recordings": 21,
+      "confirmed_reentries": 113,
+      "reentries_per_30_observed_days": 1.168
+    },
+    {
+      "artist": "Jung Kook",
+      "recordings": 12,
+      "confirmed_reentries": 63,
+      "reentries_per_30_observed_days": 1.517
+    },
+    {
+      "artist": "DAY6",
+      "recordings": 12,
+      "confirmed_reentries": 35,
+      "reentries_per_30_observed_days": 2.414
+    },
+    {
+      "artist": "V",
+      "recordings": 16,
+      "confirmed_reentries": 20,
+      "reentries_per_30_observed_days": 0.434
+    },
+    {
+      "artist": "RIIZE",
+      "recordings": 10,
+      "confirmed_reentries": 20,
+      "reentries_per_30_observed_days": 1.132
+    },
+    {
+      "artist": "LE SSERAFIM",
+      "recordings": 14,
+      "confirmed_reentries": 20,
+      "reentries_per_30_observed_days": 0.638
+    },
+    {
+      "artist": "Charlie Puth",
+      "recordings": 3,
+      "confirmed_reentries": 16,
+      "reentries_per_30_observed_days": 1.832
+    },
+    {
+      "artist": "Taylor Swift",
+      "recordings": 7,
+      "confirmed_reentries": 15,
+      "reentries_per_30_observed_days": 1.471
+    }
+  ]
+}
