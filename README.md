@@ -27,7 +27,7 @@ behaves.
 ## Repository structure
 ```text
 data/raw/            <- put Atlantic_South_Korea.csv here (not distributed)
-data/processed/      <- generated tables (git-ignored; rebuild with run_all.py)
+data/processed/      <- generated tables (the 8 the dashboard reads are committed; rebuild all with run_all.py)
 src/                 <- data_cleaning, chart_events, metrics, statistics_tests, visualizations, eda, run_phase1..6
 dashboard/           <- app.py, data.py, charts.py, views/ (7 pages)
 tests/               <- 40 tests: unit, synthetic, output QA and dashboard smoke tests
@@ -67,7 +67,7 @@ Chart events are computed once on the full validated history, so filters never c
 (if their distribution is permitted) or add a private data source.
 
 ## Data licence
-The brief does not grant redistribution rights. `data/raw/*.csv` and `data/processed/` are git-ignored. Confirm rights with Atlantic and Unified Mentor
+The brief does not grant redistribution rights. `data/raw/*.csv` is git-ignored; the processed tables the dashboard needs are published with the owner's approval. Confirm rights with Atlantic and Unified Mentor
 before publishing any raw or processed data.
 
 ## Limitations

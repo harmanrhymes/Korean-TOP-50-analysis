@@ -1,0 +1,526 @@
+recording_id,song_display,artist_display,raw_spellings,artist_credits,version_tags,observed_days,first_observed_date,last_observed_date,canonical_duration_ms,n_distinct_duration_ms,canonical_album_type,n_distinct_album_type,canonical_total_tracks,n_distinct_total_tracks,canonical_is_explicit,n_distinct_is_explicit,n_distinct_album_cover_url,canonical_duration_minutes,metadata_changed
+1-800-hot-n-fun || le sserafim,1-800-hot-n-fun,LE SSERAFIM,1,1,original_or_untagged,8,2025-09-01,2025-09-08,173431,1,single,1,5,1,False,1,1,2.8905166666666666,False
+24yb (intro) || yanghongwon,24YB (Intro),YANGHONGWON,1,1,interlude_intro_outro,3,2025-05-26,2025-05-28,83240,1,album,1,8,1,False,1,1,1.3873333333333333,False
+3d (alternate ver.) || jung kook & jack harlow,3D (Alternate Ver.),Jung Kook & Jack Harlow,1,1,alternate_version,20,2024-10-02,2024-10-21,162545,1,album,2,7,2,False,1,2,2.7090833333333335,True
+3d (feat. jack harlow) (alternate ver.) || jung kook & jack harlow,3D (feat. Jack Harlow) (Alternate Ver.),Jung Kook & Jack Harlow,1,1,alternate_version,2,2024-09-30,2024-10-01,162545,1,single,1,3,1,False,1,1,2.7090833333333335,False
+3d (feat. jack harlow) (instrumental) || jung kook & jack harlow,3D (feat. Jack Harlow) (Instrumental),Jung Kook & Jack Harlow,1,1,instrumental,11,2024-09-30,2024-10-13,199550,1,album,2,7,2,False,1,2,3.325833333333333,True
+3d (feat. jack harlow) (mk remix) || jung kook & jack harlow & mk,3D (feat. Jack Harlow) (MK Remix),Jung Kook & Jack Harlow & MK,1,1,remix,4,2024-10-31,2024-11-03,186241,1,single,1,1,1,True,1,1,3.104016666666667,False
+3d (feat. jack harlow) || jung kook,3D (feat. Jack Harlow),Jung Kook,2,2,original_or_untagged,419,2024-09-30,2025-11-27,201812,1,album,2,7,2,True,1,2,3.3635333333333333,True
+3d (justin timberlake remix) || jung kook & justin timberlake,3D (Justin Timberlake Remix),Jung Kook & Justin Timberlake,1,1,remix,6,2024-11-25,2024-12-05,160942,1,single,1,1,1,False,1,1,2.682366666666667,False
+990 (feat. kim ximya) || beenzino,990 (Feat. Kim Ximya),Beenzino,1,1,original_or_untagged,5,2024-07-05,2024-07-09,213613,1,album,1,18,1,True,1,1,3.560216666666667,False
+a bientot || lim young woong,A bientot,Lim Young Woong,1,1,original_or_untagged,280,2024-05-18,2025-07-20,256372,1,album,1,12,1,False,1,1,4.272866666666666,False
+a psalm of life || lim young woong,A Psalm of Life,Lim Young Woong,1,1,original_or_untagged,121,2024-06-06,2025-02-27,233360,1,album,1,12,1,False,1,1,3.8893333333333335,False
+a yo (feat. beenzino) || e sens,A Yo (Feat. Beenzino),E SENS,1,1,original_or_untagged,1,2024-07-15,2024-07-15,232000,1,album,1,13,1,False,1,1,3.8666666666666667,False
+abcd || nayeon,ABCD,NAYEON,1,1,original_or_untagged,26,2025-06-17,2025-07-13,162840,1,album,1,7,1,False,1,1,2.714,False
+accendio || ive,Accendio,IVE,1,1,original_or_untagged,2,2025-05-24,2025-05-25,192013,1,single,1,6,1,False,1,1,3.2002166666666665,False
+after like || ive,After LIKE,IVE,1,1,original_or_untagged,48,2024-05-18,2024-07-04,176973,1,single,1,2,1,False,1,1,2.94955,False
+ak47 || men's tear & 뷰티풀너드,AK47,Men's Tear & 뷰티풀너드,1,1,original_or_untagged,24,2025-03-02,2025-03-27,160500,1,single,1,1,1,False,1,1,2.675,False
+all i want for christmas is you || mariah carey,All I Want for Christmas Is You,Mariah Carey,1,1,original_or_untagged,12,2024-12-11,2024-12-27,241106,1,album,1,10,1,False,1,1,4.018433333333333,False
+all or nothing || j money & kinglee,All Or Nothing,J Money & KingLee,1,1,original_or_untagged,2,2024-12-22,2025-01-17,171481,1,single,1,1,1,True,1,1,2.858016666666667,False
+all red || playboi carti,ALL RED,Playboi Carti,1,1,original_or_untagged,3,2025-09-15,2025-09-17,148053,1,single,1,1,1,True,1,1,2.46755,False
+allergy || (g)i-dle,Allergy,(G)I-DLE,1,1,original_or_untagged,25,2024-05-18,2024-06-11,162786,1,single,1,6,1,False,1,1,2.7131,False
+alone || jimin,Alone,Jimin,1,1,original_or_untagged,406,2024-05-18,2025-07-20,211250,1,single,1,6,1,False,1,1,3.5208333333333335,False
+"angel pt. 1 (feat. jimin of bts, jvke & muni long) - trailer version || fast & furious: the fast saga & jimin & bts","Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long) - Trailer Version",Fast & Furious: The Fast Saga & Jimin & BTS,1,1,trailer_version,87,2024-05-18,2025-01-03,62789,1,single,1,1,1,False,1,1,1.0464833333333334,False
+"angel pt. 1 (feat. jimin of bts, jvke & muni long) || fast & furious: the fast saga & jimin & bts","Angel Pt. 1 (feat. Jimin of BTS, JVKE & Muni Long)",Fast & Furious: The Fast Saga & Jimin & BTS,2,2,original_or_untagged,218,2024-05-20,2024-12-23,175802,1,single,2,2,2,False,1,2,2.9300333333333333,True
+"angel pt. 2 (feat. jimin of bts, charlie puth and muni long) || fast & furious: the fast saga & jimin & bts","Angel Pt. 2 (feat. Jimin of BTS, Charlie Puth and Muni Long)",Fast & Furious: The Fast Saga & Jimin & BTS,1,1,original_or_untagged,65,2024-06-17,2024-11-04,176454,1,single,1,2,2,False,1,2,2.9409,True
+another level || jin,Another Level,Jin,1,1,original_or_untagged,11,2025-11-17,2025-11-27,162834,1,album,2,8,2,False,1,2,2.7139,True
+antifragile || le sserafim,ANTIFRAGILE,LE SSERAFIM,1,1,original_or_untagged,50,2024-05-18,2024-07-18,184444,1,album,1,13,1,False,1,1,3.0740666666666665,False
+apt. || rosé & bruno mars,APT.,ROSÉ & Bruno Mars,1,1,original_or_untagged,39,2025-10-20,2025-11-27,169917,1,single,1,1,1,False,1,2,2.83195,True
+armageddon || aespa,Armageddon,aespa,2,2,original_or_untagged,180,2025-05-29,2025-11-27,196466,1,album,2,10,2,False,1,5,3.2744333333333335,True
+as you wish || wjsn,As You Wish,WJSN,1,1,original_or_untagged,2,2025-01-01,2025-01-02,195667,1,single,1,7,1,False,1,1,3.2611166666666667,False
+asap || newjeans,ASAP,NewJeans,1,1,original_or_untagged,44,2024-07-23,2024-09-04,134386,1,single,1,6,1,False,1,1,2.2397666666666667,False
+attention (250 remix) || newjeans,Attention (250 Remix),NewJeans,1,1,remix,1,2024-12-22,2024-12-22,181400,1,album,1,12,1,False,1,1,3.0233333333333334,False
+attention || newjeans,Attention,NewJeans,1,1,original_or_untagged,151,2024-05-18,2025-06-29,180066,1,single,1,4,1,False,1,1,3.0011,False
+back to me || kanye west & ty dolla $ign,BACK TO ME,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,2,2025-02-13,2025-02-14,295471,1,album,1,16,1,True,1,1,4.924516666666666,False
+baddie || ive,Baddie,IVE,1,1,original_or_untagged,62,2024-10-14,2025-01-22,154360,1,single,1,6,1,False,1,1,2.5726666666666667,False
+baggy jeans || nct,Baggy Jeans,NCT,1,1,original_or_untagged,24,2024-08-30,2024-09-28,211386,1,album,1,10,1,False,1,1,3.5231,False
+bahama || aespa,BAHAMA,aespa,1,1,original_or_untagged,1,2025-05-30,2025-05-30,190533,1,album,1,10,1,False,1,1,3.17555,False
+bam yang gang || bibi,Bam Yang Gang,BIBI,1,1,original_or_untagged,75,2025-02-15,2025-05-07,146197,1,single,1,2,1,False,1,1,2.4366166666666667,False
+be mine || jimin,Be Mine,Jimin,1,1,original_or_untagged,129,2025-07-21,2025-11-27,207347,1,album,1,7,1,False,1,1,3.455783333333333,False
+beautiful things || benson boone,Beautiful Things,Benson Boone,1,1,original_or_untagged,84,2025-02-01,2025-04-30,180304,1,single,2,1,2,False,1,3,3.0050666666666666,True
+better things || aespa,Better Things,aespa,1,1,original_or_untagged,32,2024-08-19,2024-10-06,203216,1,single,1,1,1,False,1,1,3.3869333333333334,False
+big dawgs || hanumankind & kalmi,Big Dawgs,Hanumankind & Kalmi,1,1,original_or_untagged,6,2025-08-25,2025-08-31,190666,1,single,1,1,1,True,1,1,3.177766666666667,False
+birds of a feather || billie eilish,BIRDS OF A FEATHER,Billie Eilish,1,1,original_or_untagged,185,2025-05-21,2025-11-24,210373,1,album,1,10,1,False,1,1,3.5062166666666665,False
+bite me || enhypen,Bite Me,ENHYPEN,1,1,original_or_untagged,23,2024-05-24,2024-06-18,157531,1,single,1,6,1,False,1,1,2.6255166666666665,False
+bling-bang-bang-born || creepy nuts,Bling-Bang-Bang-Born,Creepy Nuts,1,1,original_or_untagged,43,2025-01-24,2025-03-30,168135,1,single,1,2,1,False,1,1,2.80225,False
+blue || v,Blue,V,1,1,original_or_untagged,67,2024-09-10,2025-01-11,149853,1,single,1,6,1,False,1,1,2.49755,False
+boat || george,Boat,george,1,1,original_or_untagged,3,2024-06-25,2024-06-27,191994,1,single,1,1,1,False,1,1,3.1999,False
+boom boom bass || riize,Boom Boom Bass,RIIZE,1,1,original_or_untagged,95,2025-06-18,2025-09-24,152889,1,album,1,8,1,False,1,2,2.54815,True
+"boys like girls (feat. gist, jayci yucca) || leellamarz","Boys Like Girls (Feat. Gist, Jayci yucca)",Leellamarz,1,1,original_or_untagged,5,2024-10-27,2024-10-31,146373,1,album,1,12,1,False,1,1,2.43955,False
+broken melodies || nct dream,Broken Melodies,NCT DREAM,1,1,original_or_untagged,12,2024-06-21,2024-07-21,226160,1,single,2,1,2,False,1,2,3.7693333333333334,True
+bubble gum (instrumental) || newjeans,Bubble Gum (Instrumental),NewJeans,1,1,instrumental,1,2025-05-26,2025-05-26,200266,1,single,1,4,1,False,1,1,3.3377666666666665,False
+bubble gum || newjeans,Bubble Gum,NewJeans,1,1,original_or_untagged,128,2025-05-26,2025-10-14,200266,1,single,1,4,1,False,1,1,3.3377666666666665,False
+bubble || stayc,Bubble,STAYC,1,1,original_or_untagged,1,2024-08-18,2024-08-18,179275,1,single,1,6,1,False,1,1,2.9879166666666666,False
+burn || kanye west & ty dolla $ign,BURN,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-02-13,2025-02-13,111458,1,album,1,16,1,True,1,1,1.8576333333333332,False
+but daddy i love him || taylor swift,But Daddy I Love Him,Taylor Swift,1,1,original_or_untagged,2,2025-04-21,2025-04-22,340428,1,album,1,16,1,True,1,1,5.6738,False
+but sometimes || boynextdoor,But Sometimes,BOYNEXTDOOR,1,1,original_or_untagged,19,2024-09-06,2024-09-27,175106,1,single,1,6,1,False,1,1,2.918433333333333,False
+"by color, white color (feat. kovv) || yanghongwon","BY COLOR, WHITE COLOR (Feat. KOVV)",YANGHONGWON,1,1,original_or_untagged,3,2025-05-26,2025-05-28,196000,1,album,1,8,1,False,1,1,3.2666666666666666,False
+bye || ariana grande,bye,Ariana Grande,1,1,original_or_untagged,5,2025-03-10,2025-03-15,164927,1,album,1,13,1,False,1,1,2.7487833333333334,False
+camp || beenzino,Camp,Beenzino,1,1,original_or_untagged,2,2024-07-05,2024-07-06,220493,1,album,1,18,1,True,1,1,3.6748833333333333,False
+candy (feat. zion.t) || jay park,Candy (Feat. Zion.T),Jay Park,1,1,original_or_untagged,7,2024-05-26,2024-06-09,186019,1,single,1,1,1,False,1,1,3.1003166666666666,False
+carnival || ¥$ & kanye west & ty dolla $ign,CARNIVAL,¥$ & Kanye West & Ty Dolla $ign,2,2,original_or_untagged,17,2025-02-13,2025-03-20,264324,1,album,2,16,2,True,1,3,4.4054,True
+chasing lightning || le sserafim,Chasing Lightning,LE SSERAFIM,1,1,original_or_untagged,1,2025-09-01,2025-09-01,205090,1,single,1,5,1,False,1,1,3.4181666666666666,False
+chasing that feeling || tomorrow x together,Chasing That Feeling,TOMORROW X TOGETHER,1,1,original_or_untagged,5,2024-10-14,2024-10-18,182670,1,album,1,10,1,False,1,1,3.0445,False
+cheers to youth || seventeen,Cheers to youth,SEVENTEEN,1,1,original_or_untagged,3,2025-05-01,2025-05-03,191546,1,album,1,33,1,False,1,1,3.1924333333333332,False
+chemical || post malone,Chemical,Post Malone,1,1,original_or_untagged,1,2024-07-29,2024-07-29,184013,1,single,1,1,1,True,1,1,3.066883333333333,False
+cherish (my love) || illit,Cherish (My Love),ILLIT,1,1,original_or_untagged,36,2025-10-23,2025-11-27,176854,1,single,1,7,2,False,1,2,2.9475666666666664,True
+chihiro || billie eilish,CHIHIRO,Billie Eilish,1,1,original_or_untagged,4,2025-05-19,2025-05-25,303440,1,album,1,10,1,False,1,1,5.057333333333333,False
+chill kill || red velvet,Chill Kill,Red Velvet,1,1,original_or_untagged,17,2024-11-15,2024-12-01,214800,1,album,1,10,1,False,1,1,3.58,False
+chk chk boom || stray kids,Chk Chk Boom,Stray Kids,1,1,original_or_untagged,17,2025-07-21,2025-08-09,148051,1,album,1,8,1,False,1,2,2.4675166666666666,True
+christmas love || jimin,Christmas Love,Jimin,1,1,original_or_untagged,29,2024-06-18,2024-12-28,197930,1,single,1,1,1,False,1,1,3.2988333333333335,False
+christmas tree || v,Christmas Tree,V,1,1,original_or_untagged,72,2024-07-02,2024-09-19,209946,1,single,1,2,1,False,1,1,3.4991,False
+christmas without you || ava max,Christmas Without You,Ava Max,1,1,original_or_untagged,3,2024-12-25,2024-12-27,169245,1,single,1,1,1,False,1,1,2.82075,False
+circles || post malone,Circles,Post Malone,1,1,original_or_untagged,2,2024-11-05,2024-11-06,215280,1,album,1,17,1,False,1,1,3.588,False
+citi+ || yanghongwon,Citi+,YANGHONGWON,1,1,original_or_untagged,1,2024-12-20,2024-12-20,151666,1,single,1,1,1,False,1,1,2.5277666666666665,False
+click like (prod. crush) (feat. paul blanco) || various artists,Click Like (Prod. Crush) (Feat. Paul Blanco),Various Artists,1,1,original_or_untagged,4,2024-09-07,2024-09-13,165986,1,single,1,4,1,False,1,1,2.7664333333333335,False
+closer than this || jimin,Closer Than This,Jimin,1,1,original_or_untagged,334,2024-12-24,2025-11-27,223302,2,single,2,1,2,False,1,2,3.7217,True
+closer to you (feat. major lazer) || jung kook,Closer to You (feat. Major Lazer),Jung Kook,1,1,original_or_untagged,60,2024-11-04,2025-06-08,170995,1,album,1,11,1,False,1,1,2.8499166666666667,False
+coca cola red (feat. oygli) || beenzino,Coca Cola Red (Feat. oygli),Beenzino,1,1,original_or_untagged,5,2024-07-05,2024-07-09,200253,1,album,1,18,1,True,1,1,3.33755,False
+combo || riize,Combo,RIIZE,1,1,original_or_untagged,2,2025-09-05,2025-09-06,219551,1,album,1,9,1,False,1,1,3.6591833333333335,False
+come back to me || rm,Come back to me,RM,1,1,original_or_untagged,6,2025-05-12,2025-05-26,388960,1,single,2,1,3,False,1,3,6.482666666666667,True
+cool with you || newjeans,Cool With You,NewJeans,1,1,original_or_untagged,86,2024-07-23,2024-10-19,147880,1,single,1,6,1,False,1,1,2.4646666666666666,False
+cosmic || red velvet,Cosmic,Red Velvet,1,1,original_or_untagged,25,2025-06-26,2025-07-21,225864,1,single,1,6,1,False,1,1,3.7644,False
+crazier || le sserafim,Crazier,LE SSERAFIM,1,1,original_or_untagged,1,2025-09-01,2025-09-01,178736,1,single,1,5,1,False,1,1,2.9789333333333334,False
+crazy || le sserafim,CRAZY,LE SSERAFIM,1,1,original_or_untagged,83,2025-09-01,2025-11-23,164554,1,album,2,8,2,False,1,2,2.742566666666667,True
+cream soda || exo,Cream Soda,EXO,1,1,original_or_untagged,2,2024-07-13,2024-07-14,185320,1,album,1,9,1,False,1,2,3.0886666666666667,True
+"crime (feat. bek hyunjin, 250) || beenzino","Crime (Feat. Bek Hyunjin, 250)",Beenzino,1,1,original_or_untagged,2,2024-07-05,2024-07-06,216280,1,album,1,18,1,True,1,1,3.6046666666666667,False
+crooked || g-dragon,CROOKED,G-DRAGON,1,1,original_or_untagged,7,2025-11-02,2025-11-27,224792,1,album,1,12,1,False,1,1,3.7465333333333333,False
+cruel summer || taylor swift,Cruel Summer,Taylor Swift,1,1,original_or_untagged,249,2024-07-02,2025-09-18,178426,1,album,1,18,1,False,1,1,2.9737666666666667,False
+cupid - twin ver. || fifty fifty,Cupid - Twin Ver.,FIFTY FIFTY,1,1,original_or_untagged,65,2024-05-18,2024-08-06,174253,1,single,1,3,1,False,1,1,2.9042166666666667,False
+cupid || fifty fifty,Cupid,FIFTY FIFTY,1,1,original_or_untagged,52,2024-05-18,2024-07-12,174253,1,single,1,3,1,False,1,1,2.9042166666666667,False
+cupido || engel montaz & kuv507 & latinnites music,Cupido,Engel Montaz & Kuv507 & Latinnites Music,1,1,original_or_untagged,4,2025-01-06,2025-01-10,215000,1,single,1,1,1,False,1,1,3.5833333333333335,False
+dance the night (from barbie the album) || dua lipa,Dance The Night (From Barbie The Album),Dua Lipa,1,1,original_or_untagged,18,2024-06-03,2024-08-11,176579,1,single,1,1,1,False,1,1,2.9429833333333333,False
+dancing in the flames || the weeknd,Dancing In The Flames,The Weeknd,1,1,original_or_untagged,7,2025-09-15,2025-09-21,220036,1,single,1,1,1,False,1,1,3.6672666666666665,False
+dangerous || boynextdoor,Dangerous,BOYNEXTDOOR,1,1,original_or_untagged,12,2025-09-04,2025-09-15,143773,1,single,2,1,2,False,1,2,2.3962166666666667,True
+dangerously || charlie puth,Dangerously,Charlie Puth,1,1,original_or_untagged,28,2024-05-18,2024-07-01,199133,1,album,1,14,2,False,1,2,3.3188833333333334,True
+dare to love (feat. big naughty) || b.i,Dare to Love (feat. BIG Naughty),B.I,1,1,original_or_untagged,8,2024-06-25,2024-07-04,175716,1,album,1,15,1,False,1,1,2.9286,False
+"darling, i (feat. teezo touchdown) || tyler, the creator","Darling, I (feat. Teezo Touchdown)","Tyler, The Creator",1,1,original_or_untagged,2,2025-10-30,2025-10-31,253834,1,album,1,14,1,True,1,1,4.230566666666666,False
+dash || nmixx,DASH,NMIXX,1,1,original_or_untagged,54,2025-01-17,2025-03-12,166979,1,album,1,7,1,False,1,1,2.782983333333333,False
+deja vu || tomorrow x together,Deja Vu,TOMORROW X TOGETHER,1,1,original_or_untagged,28,2025-04-03,2025-04-30,171427,1,album,1,7,1,False,1,1,2.8571166666666667,False
+delresto (echoes) || travis scott,DELRESTO (ECHOES),Travis Scott,1,1,original_or_untagged,1,2024-07-29,2024-07-29,274137,1,album,1,19,1,True,1,1,4.56895,False
+demon || $ecrecy,Demon,$ecrecy,1,1,original_or_untagged,1,2024-09-28,2024-09-28,139080,1,album,1,15,1,True,1,1,2.318,False
+deseydin anlardım || edes,Deseydin Anlardım,EDES,1,1,original_or_untagged,2,2024-09-28,2024-09-29,150857,1,single,1,1,1,False,1,1,2.514283333333333,False
+die 4 you || dean,DIE 4 YOU,DEAN,1,1,original_or_untagged,28,2024-11-19,2024-12-16,194045,1,single,1,1,1,False,1,2,3.2340833333333334,True
+die with a smile || lady gaga & bruno mars,Die With A Smile,Lady Gaga & Bruno Mars,1,1,original_or_untagged,103,2025-08-17,2025-11-27,251667,1,single,1,1,1,False,1,1,4.19445,False
+discord || qwer,Discord,QWER,1,1,original_or_untagged,5,2024-12-10,2024-12-16,167800,1,single,1,4,1,False,1,1,2.796666666666667,False
+ditto (250 remix) || newjeans,Ditto (250 Remix),NewJeans,1,1,remix,2,2024-12-21,2024-12-22,201866,1,album,1,12,1,False,1,1,3.3644333333333334,False
+ditto || newjeans,Ditto,NewJeans,1,1,original_or_untagged,374,2024-05-18,2025-11-05,185506,1,single,1,1,1,False,1,1,3.0917666666666666,False
+do it || kanye west & ty dolla $ign,DO IT,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-02-13,2025-02-13,225000,1,album,1,16,1,True,1,1,3.75,False
+do or die || lim young woong,Do or Die,Lim Young Woong,1,1,original_or_untagged,388,2024-10-10,2025-11-19,205440,1,single,1,1,1,False,1,1,3.424,False
+don't look back in anger - remastered || oasis,Don't Look Back in Anger - Remastered,Oasis,2,1,remastered,7,2025-08-29,2025-09-04,289560,1,album,1,40,1,False,1,2,4.826,True
+don't wanna break up again || ariana grande,don't wanna break up again,Ariana Grande,1,1,original_or_untagged,1,2025-03-13,2025-03-13,174006,1,album,1,13,1,True,1,1,2.9001,False
+dopamine - giselle solo || aespa,Dopamine - GISELLE Solo,aespa,1,1,original_or_untagged,1,2025-10-12,2025-10-12,194093,1,single,1,4,1,False,1,1,3.2348833333333333,False
+dope as (interlude) || beenzino,Dope As (Interlude),Beenzino,1,1,interlude_intro_outro,2,2024-07-05,2024-07-06,67106,1,album,1,18,1,True,1,1,1.1184333333333334,False
+double take || dhruv,double take,Dhruv,1,1,original_or_untagged,31,2025-09-22,2025-11-08,171743,1,album,1,8,1,False,1,1,2.8623833333333333,False
+down bad || taylor swift,Down Bad,Taylor Swift,1,1,original_or_untagged,5,2025-04-21,2025-04-25,261228,1,album,1,16,1,True,1,1,4.3538,False
+drama || aespa,Drama,aespa,1,1,original_or_untagged,222,2024-11-11,2025-10-12,214973,1,album,1,7,1,False,1,1,3.582883333333333,False
+dreamers [music from the fifa world cup qatar 2022 official soundtrack] || jung kook & bts,Dreamers [Music from the FIFA World Cup Qatar 2022 Official Soundtrack],Jung Kook & BTS,1,1,original_or_untagged,161,2024-05-18,2024-11-20,201391,1,single,1,1,1,False,1,1,3.356516666666667,False
+drip || babymonster,DRIP,BABYMONSTER,1,1,original_or_untagged,24,2025-11-04,2025-11-27,180845,1,album,1,9,1,False,1,2,3.0140833333333332,True
+drowning || woodz,Drowning,WOODZ,1,1,original_or_untagged,7,2025-11-13,2025-11-22,244986,1,single,1,7,1,False,1,1,4.0831,False
+"earth, wind & fire || boynextdoor","Earth, Wind & Fire",BOYNEXTDOOR,1,1,original_or_untagged,25,2025-04-17,2025-05-11,179040,1,album,1,7,1,False,1,1,2.984,False
+easy || le sserafim,EASY,LE SSERAFIM,1,1,original_or_untagged,140,2025-02-21,2025-08-31,164545,1,single,1,5,1,False,1,1,2.7424166666666667,False
+either way || ive,Either Way,IVE,1,1,original_or_untagged,38,2024-09-27,2024-11-03,166946,1,single,1,1,1,False,1,1,2.7824333333333335,False
+elevator || lim young woong,Elevator,Lim Young Woong,1,1,original_or_untagged,6,2024-11-16,2024-12-08,207434,1,single,1,2,1,False,1,1,3.4572333333333334,False
+england || yanghongwon,ENGLAND,YANGHONGWON,1,1,original_or_untagged,4,2025-05-26,2025-05-29,154413,1,album,1,8,1,False,1,1,2.57355,False
+espresso || sabrina carpenter,Espresso,Sabrina Carpenter,1,1,original_or_untagged,176,2025-04-17,2025-10-11,175459,1,single,2,1,2,True,1,2,2.9243166666666665,True
+eta || newjeans,ETA,NewJeans,1,1,original_or_untagged,339,2024-07-23,2025-11-05,151373,1,single,1,6,1,False,1,1,2.522883333333333,False
+eternal sunshine || ariana grande,eternal sunshine,Ariana Grande,1,1,original_or_untagged,4,2025-03-10,2025-03-13,210200,1,album,1,13,1,False,1,2,3.5033333333333334,True
+euphoria || kendrick lamar,euphoria,Kendrick Lamar,1,1,original_or_untagged,3,2025-05-03,2025-05-06,383639,1,single,1,1,1,True,1,1,6.393983333333333,False
+"eve, psyche & the bluebeard’s wife || le sserafim","Eve, Psyche & The Bluebeard’s wife",LE SSERAFIM,1,1,original_or_untagged,131,2024-05-26,2024-10-03,185538,1,album,1,13,1,False,1,1,3.0923,False
+even for a moment || sung si kyung & naul,Even for a moment,Sung Si Kyung & Naul,1,1,original_or_untagged,1,2024-10-21,2024-10-21,293160,1,single,1,1,1,False,1,1,4.886,False
+event horizon || younha,Event Horizon,Younha,1,1,original_or_untagged,1,2024-05-29,2024-05-29,300786,1,album,1,14,1,False,1,1,5.0131,False
+every moment with you || jaessbee,Every Moment With You,JAESSBEE,1,1,original_or_untagged,8,2025-11-14,2025-11-21,172280,1,single,1,1,1,False,1,1,2.8713333333333333,False
+face-off || jimin,Face-off,Jimin,1,1,original_or_untagged,404,2024-05-18,2025-07-20,229627,1,single,1,6,1,True,1,1,3.8271166666666665,False
+fact check || nct 127,Fact Check,NCT 127,1,1,original_or_untagged,9,2024-10-07,2024-10-20,184653,1,album,1,9,1,False,1,1,3.07755,False
+falling || jin,Falling,Jin,1,1,original_or_untagged,11,2025-11-17,2025-11-27,178838,1,album,2,10,3,False,1,3,2.9806333333333335,True
+fast forward || jeon somi,Fast Forward,JEON SOMI,1,1,original_or_untagged,76,2024-08-09,2024-10-23,160578,1,single,1,5,1,False,1,2,2.6763,True
+fate || (g)i-dle,Fate,(G)I-DLE,1,1,original_or_untagged,96,2025-02-21,2025-06-04,161546,1,album,1,8,1,False,1,1,2.6924333333333332,False
+father || lim young woong,Father,Lim Young Woong,1,1,original_or_untagged,106,2024-10-26,2025-02-27,238106,1,album,1,12,1,False,1,1,3.9684333333333335,False
+fe!n (feat. playboi carti) || travis scott,FE!N (feat. Playboi Carti),Travis Scott,1,1,original_or_untagged,3,2024-08-01,2024-08-03,191700,1,album,1,19,1,True,1,1,3.195,False
+fe!n || travis scott,FE!N,Travis Scott,1,1,original_or_untagged,3,2024-07-29,2024-07-31,191700,1,album,1,19,1,True,1,1,3.195,False
+field trip || ¥$ & kanye west & ty dolla $ign,FIELD TRIP,¥$ & Kanye West & Ty Dolla $ign,1,1,original_or_untagged,9,2025-08-04,2025-08-25,167228,2,album,1,16,1,True,1,4,2.7871333333333332,True
+fighting (feat. lee young ji) || bss,Fighting (Feat. Lee Young Ji),BSS,1,1,original_or_untagged,18,2024-05-18,2024-06-07,204466,1,single,1,3,1,False,1,1,3.407766666666667,False
+filter || bts,Filter,BTS,1,1,original_or_untagged,7,2024-06-12,2025-04-07,180220,1,album,1,20,1,False,1,1,3.0036666666666667,False
+"flights, not feelings || aespa","Flights, Not Feelings",aespa,1,1,original_or_untagged,2,2025-10-23,2025-10-24,181666,1,single,1,6,1,False,1,2,3.0277666666666665,True
+flooded the face || lil uzi vert,Flooded The Face,Lil Uzi Vert,1,1,original_or_untagged,1,2024-07-02,2024-07-02,192727,1,album,1,26,1,True,1,1,3.2121166666666667,False
+flower || jisoo,FLOWER,JISOO,1,1,original_or_untagged,44,2024-05-18,2024-07-24,173134,1,single,1,2,1,False,1,1,2.8855666666666666,False
+flowers || aespa,Flowers,aespa,1,1,original_or_untagged,1,2025-10-24,2025-10-24,190733,1,single,1,6,1,False,1,1,3.1788833333333333,False
+for us || v,For Us,V,1,1,original_or_untagged,71,2024-09-10,2025-01-09,171160,1,single,1,6,1,False,1,1,2.8526666666666665,False
+forever || babymonster,FOREVER,BABYMONSTER,1,1,original_or_untagged,7,2025-07-12,2025-07-18,212734,1,single,1,1,1,False,1,1,3.5455666666666668,False
+fortnight (feat. post malone) || taylor swift,Fortnight (feat. Post Malone),Taylor Swift,1,1,original_or_untagged,43,2025-04-21,2025-06-06,228965,1,album,1,16,1,False,1,1,3.8160833333333333,False
+fri(end)s (instrumental) || v,FRI(END)S (Instrumental),V,1,1,instrumental,8,2025-03-17,2025-03-24,148435,1,single,1,4,1,False,1,1,2.4739166666666668,False
+fri(end)s (slowed down) || v,FRI(END)S (Slowed Down),V,1,1,slowed,8,2025-03-17,2025-03-24,162000,1,single,1,4,1,False,1,1,2.7,False
+fri(end)s (sped up) || v,FRI(END)S (Sped Up),V,1,1,sped_up,8,2025-03-17,2025-03-24,123000,1,single,1,4,1,False,1,1,2.05,False
+fri(end)s || v,FRI(END)S,V,1,1,original_or_untagged,120,2025-03-17,2025-07-22,148082,1,single,1,4,1,False,1,1,2.4680333333333335,False
+fried || ¥$ & kanye west & ty dolla $ign,FRIED,¥$ & Kanye West & Ty Dolla $ign,1,1,original_or_untagged,3,2025-08-04,2025-08-06,179256,2,album,1,16,1,True,1,2,2.9876,True
+fry’s dream || akmu,Fry’s Dream,AKMU,1,1,original_or_untagged,53,2024-08-23,2024-10-26,204576,1,single,1,2,1,False,1,2,3.4096,True
+fuk sumn || kanye west & ty dolla $ign,FUK SUMN,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-02-13,2025-02-13,209577,1,album,1,16,1,True,1,1,3.49295,False
+g.o.a.t || taemin,G.O.A.T,TAEMIN,1,1,original_or_untagged,1,2025-08-22,2025-08-22,178533,1,single,1,7,1,False,1,1,2.97555,False
+get a guitar || riize,Get A Guitar,RIIZE,1,1,original_or_untagged,188,2024-09-06,2025-04-24,160371,1,single,1,2,1,False,1,3,2.67285,True
+get the hell out || day6,Get The Hell Out,DAY6,1,1,original_or_untagged,1,2025-03-21,2025-03-21,166227,1,album,1,7,1,False,1,1,2.77045,False
+get up || newjeans,Get Up,NewJeans,1,1,original_or_untagged,38,2024-07-23,2024-08-29,36226,1,single,1,6,1,False,1,1,0.6037666666666667,False
+girls never die || triples,Girls Never Die,tripleS,1,1,original_or_untagged,46,2025-05-11,2025-06-27,187920,1,album,1,10,1,False,1,1,3.132,False
+god of music || seventeen,God of Music,SEVENTEEN,1,1,original_or_untagged,11,2024-10-24,2024-11-03,205133,1,album,1,8,1,False,1,1,3.4188833333333335,False
+god's country || travis scott,GOD'S COUNTRY,Travis Scott,1,1,original_or_untagged,1,2024-07-29,2024-07-29,127991,1,album,1,19,1,True,1,1,2.133183333333333,False
+gods || league of legends & newjeans,GODS,League of Legends & NewJeans,1,1,original_or_untagged,111,2024-10-06,2025-01-31,220878,1,single,1,1,1,False,1,2,3.6813,True
+gonna be a rock || boynextdoor,Gonna Be A Rock,BOYNEXTDOOR,1,1,original_or_untagged,1,2025-09-12,2025-09-12,197253,1,album,1,7,1,False,1,1,3.28755,False
+good bones || le sserafim,Good Bones,LE SSERAFIM,1,1,original_or_untagged,2,2025-02-21,2025-02-22,160001,1,single,1,5,1,False,1,1,2.6666833333333333,False
+goslow || yanghongwon,GOSLOW,YANGHONGWON,1,1,original_or_untagged,3,2025-05-26,2025-05-28,171053,1,album,1,8,1,False,1,1,2.8508833333333334,False
+grain of sand || lim young woong,Grain of Sand,Lim Young Woong,1,1,original_or_untagged,515,2024-06-08,2025-11-22,220309,1,single,1,1,1,False,1,1,3.6718166666666665,False
+greedy || tate mcrae,greedy,Tate McRae,1,1,original_or_untagged,9,2024-10-04,2024-10-13,131872,1,single,1,1,1,True,1,1,2.1978666666666666,False
+guess featuring billie eilish || charli xcx & billie eilish,Guess featuring Billie Eilish,Charli xcx & Billie Eilish,1,1,original_or_untagged,8,2025-08-07,2025-08-16,143330,1,single,1,1,1,False,1,1,2.3888333333333334,False
+gym || beenzino,Gym,Beenzino,1,1,original_or_untagged,2,2024-07-05,2024-07-06,205240,1,album,1,18,1,True,1,1,3.4206666666666665,False
+haegeum || agust d,Haegeum,Agust D,1,1,original_or_untagged,149,2024-05-18,2024-10-25,168926,1,album,1,10,1,False,1,1,2.8154333333333335,False
+happy || day6,HAPPY,DAY6,1,1,original_or_untagged,92,2025-03-21,2025-11-27,189934,1,album,2,7,1,False,1,2,3.165566666666667,True
+hard || shinee,HARD,SHINee,1,1,original_or_untagged,4,2024-06-29,2024-07-02,176720,1,album,1,10,1,False,1,1,2.945333333333333,False
+hate you || jung kook,Hate You,Jung Kook,1,1,original_or_untagged,137,2024-11-04,2025-03-30,154236,1,album,1,11,1,False,1,1,2.5706,False
+heart on the window (with wendy) || jin,Heart on the Window (with WENDY),Jin,1,1,original_or_untagged,11,2025-11-17,2025-11-27,177093,1,album,2,10,3,False,1,3,2.95155,True
+heavy is the crown || linkin park,Heavy Is the Crown,Linkin Park,1,1,original_or_untagged,1,2025-09-27,2025-09-27,167012,1,single,1,2,1,False,1,1,2.783533333333333,False
+heliot emil || changmo,HELIOT EMIL,CHANGMO,1,1,original_or_untagged,1,2025-02-02,2025-02-02,138106,1,single,1,5,1,False,1,1,2.3017666666666665,False
+hell yea || leellamarz & yanghongwon,Hell yea,Leellamarz & YANGHONGWON,1,1,original_or_untagged,1,2025-02-21,2025-02-21,193770,1,single,1,5,1,False,1,1,3.2295,False
+here with me || d4vd,Here With Me,d4vd,1,1,original_or_untagged,50,2025-10-08,2025-11-26,242484,1,single,1,9,2,False,1,2,4.0414,True
+hero || lim young woong,HERO,Lim Young Woong,1,1,original_or_untagged,111,2024-10-23,2025-02-20,216586,1,single,1,2,1,False,1,1,3.609766666666667,False
+heya || ive,HEYA,IVE,1,1,original_or_untagged,61,2025-05-01,2025-06-30,189680,1,single,1,6,1,False,1,1,3.1613333333333333,False
+high note || kinglee & code g,High Note,KingLee & Code G,1,1,original_or_untagged,2,2025-01-16,2025-01-17,241104,1,single,1,1,1,True,1,1,4.0184,False
+holssi || iu,Holssi,IU,1,1,original_or_untagged,29,2025-02-22,2025-03-26,190786,1,single,1,5,1,False,1,1,3.1797666666666666,False
+home sweet home (feat. taeyang & daesung) || g-dragon & taeyang & daesung,HOME SWEET HOME (feat. TAEYANG & DAESUNG),G-DRAGON & TAEYANG & DAESUNG,1,1,original_or_untagged,4,2025-11-24,2025-11-27,211330,1,single,1,1,1,False,1,1,3.5221666666666667,False
+home || lim young woong,Home,Lim Young Woong,1,1,original_or_untagged,191,2025-05-08,2025-11-22,235333,1,single,1,2,1,False,1,1,3.9222166666666665,False
+honestly || riize,Honestly,RIIZE,1,1,original_or_untagged,1,2025-05-01,2025-05-01,194090,1,single,1,5,1,False,1,1,3.2348333333333334,False
+horizon || taemin,Horizon,TAEMIN,1,1,original_or_untagged,2,2025-08-22,2025-08-23,176786,1,single,1,7,1,False,1,1,2.9464333333333332,False
+"how can i love the heartbreak, you're the one i love || akmu","How can I love the heartbreak, you're the one I love",AKMU,1,1,original_or_untagged,33,2025-10-15,2025-11-18,290095,1,album,1,10,1,False,1,1,4.8349166666666665,False
+how sweet (instrumental) || newjeans,How Sweet (Instrumental),NewJeans,1,1,instrumental,5,2025-05-26,2025-05-30,219013,1,single,1,4,1,False,1,1,3.6502166666666667,False
+how sweet || newjeans,How Sweet,NewJeans,1,1,original_or_untagged,184,2025-05-26,2025-11-27,219026,1,single,1,4,1,False,1,1,3.6504333333333334,False
+hyaena || travis scott,HYAENA,Travis Scott,1,1,original_or_untagged,2,2024-07-29,2024-07-30,222085,1,album,1,19,1,True,1,1,3.701416666666667,False
+hype boy || newjeans,Hype Boy,NewJeans,1,1,original_or_untagged,321,2024-05-18,2025-10-13,179026,1,single,1,4,1,False,1,1,2.9837666666666665,False
+i am || ive,I AM,IVE,1,1,original_or_untagged,159,2024-05-18,2024-10-23,183853,1,album,1,11,1,False,1,1,3.064216666666667,False
+i don't know (with huh yunjin of le sserafim) || j-hope,i don't know (with HUH YUNJIN of LE SSERAFIM),j-hope,1,1,original_or_untagged,1,2025-03-31,2025-03-31,183149,1,single,1,6,1,False,1,1,3.0524833333333334,False
+i don’t think that i like her || charlie puth,I Don’t Think That I Like Her,Charlie Puth,1,1,original_or_untagged,8,2024-05-29,2024-07-01,188507,1,album,1,12,1,False,1,1,3.141783333333333,False
+i had some help (feat. morgan wallen) || post malone & morgan wallen,I Had Some Help (Feat. Morgan Wallen),Post Malone & Morgan Wallen,1,1,original_or_untagged,9,2025-05-12,2025-05-23,178205,1,single,1,1,1,True,1,1,2.970083333333333,False
+i like me better || lauv,I Like Me Better,Lauv,1,1,original_or_untagged,1,2025-03-03,2025-03-03,197436,1,album,1,17,1,False,1,1,3.2906,False
+i like the way you kiss me || artemas,i like the way you kiss me,Artemas,1,1,original_or_untagged,2,2025-04-17,2025-04-18,142514,1,single,1,1,1,False,1,1,2.3752333333333335,False
+i love you || lim young woong,I Love You,Lim Young Woong,1,1,original_or_untagged,150,2024-05-19,2025-03-09,239026,1,album,1,12,1,False,1,1,3.9837666666666665,False
+i stan u || iu,I stan U,IU,1,1,original_or_untagged,4,2025-02-22,2025-02-25,192573,1,single,1,5,1,False,1,1,3.20955,False
+i will come to you || jin,I will come to you,Jin,1,1,original_or_untagged,10,2025-11-17,2025-11-27,156964,1,album,2,8,2,False,1,2,2.6160666666666668,True
+i wonder... (with jung kook of bts) || j-hope,i wonder... (with Jung Kook of BTS),j-hope,1,1,original_or_untagged,14,2025-03-31,2025-04-13,163598,1,single,1,6,1,False,1,1,2.7266333333333335,False
+i'll be there || jin,I'll Be There,Jin,1,1,original_or_untagged,25,2025-10-27,2025-11-20,181677,1,single,1,1,1,False,1,1,3.02795,False
+if i have you only (my love x nerd connection) || nerd connection,If I have you only (My love X Nerd Connection),Nerd Connection,1,1,original_or_untagged,56,2025-04-02,2025-10-22,250573,1,single,1,2,1,False,1,1,4.176216666666667,False
+"if i’m s, can you be my n? || tws","If I’m S, Can You Be My N?",TWS,1,1,original_or_untagged,21,2025-07-02,2025-07-23,168026,1,single,1,6,1,False,1,1,2.8004333333333333,False
+if we ever meet again || lim young woong,If We Ever Meet Again,Lim Young Woong,1,1,original_or_untagged,502,2024-05-18,2025-10-11,274386,1,album,1,12,1,False,1,1,4.5731,False
+igloo || kiss of life,Igloo,KISS OF LIFE,1,1,original_or_untagged,33,2025-10-26,2025-11-27,131786,1,single,1,7,1,False,1,1,2.1964333333333332,False
+impossible || riize,Impossible,RIIZE,1,1,original_or_untagged,40,2025-04-20,2025-06-21,182332,1,single,2,2,2,False,1,2,3.038866666666667,True
+in bed/makgulli || beenzino,In Bed/Makgulli,Beenzino,1,1,original_or_untagged,4,2024-07-05,2024-07-08,277120,1,album,1,18,1,True,1,1,4.618666666666667,False
+in bloom || zerobaseone,In Bloom,ZEROBASEONE,1,1,original_or_untagged,6,2024-07-13,2024-07-22,180988,1,single,1,6,1,False,1,1,3.0164666666666666,False
+interlude : dive || jimin,Interlude : Dive,Jimin,1,1,interlude_intro_outro,363,2024-05-18,2025-06-29,130996,1,single,1,6,1,False,1,1,2.1832666666666665,False
+interlude : showtime || jimin,Interlude : Showtime,Jimin,1,1,interlude_intro_outro,129,2025-07-21,2025-11-27,78492,1,album,1,7,1,False,1,1,1.3082,False
+intro: singularity || bts,Intro: Singularity,BTS,1,1,interlude_intro_outro,6,2024-08-18,2024-08-28,196998,1,album,1,11,1,False,1,1,3.2833,False
+istj || nct dream,ISTJ,NCT DREAM,1,1,original_or_untagged,7,2024-07-19,2024-07-25,185280,1,album,1,10,1,False,1,1,3.088,False
+it's beginning to look a lot like christmas || michael bublé,It's Beginning to Look a Lot like Christmas,Michael Bublé,1,1,original_or_untagged,4,2024-12-24,2024-12-27,207199,1,album,1,21,1,False,1,1,3.453316666666667,False
+it's the most wonderful time of the year || andy williams,It's the Most Wonderful Time of the Year,Andy Williams,1,1,original_or_untagged,2,2024-12-25,2024-12-26,151000,1,album,1,12,1,False,1,1,2.5166666666666666,False
+item || stray kids,ITEM,Stray Kids,1,1,original_or_untagged,1,2024-06-04,2024-06-04,191533,1,album,1,12,1,False,1,1,3.1922166666666665,False
+i’ll be there || jin,I’ll Be There,Jin,1,1,original_or_untagged,7,2025-11-21,2025-11-27,181677,1,album,1,10,2,False,1,2,3.02795,True
+i’ll see you there tomorrow || tomorrow x together,I’ll See You There Tomorrow,TOMORROW X TOGETHER,1,1,original_or_untagged,7,2025-04-18,2025-04-26,196694,1,album,1,7,1,False,1,1,3.2782333333333336,False
+jealousyvalhalla || yanghongwon,JEALOUSYVALHALLA,YANGHONGWON,2,1,original_or_untagged,11,2025-05-19,2025-06-01,148200,2,album,2,8,2,False,1,2,2.47,True
+jeogeumtong || e sens,Jeogeumtong,E SENS,1,1,original_or_untagged,1,2024-07-15,2024-07-15,138374,1,album,1,13,1,False,1,1,2.306233333333333,False
+jingle bell rock || bobby helms,Jingle Bell Rock,Bobby Helms,1,1,original_or_untagged,3,2024-12-25,2024-12-27,130973,1,single,1,2,1,False,1,1,2.1828833333333333,False
+k-pop || travis scott & bad bunny & the weeknd,K-POP,Travis Scott & Bad Bunny & The Weeknd,1,1,original_or_untagged,6,2024-07-23,2024-07-30,185220,1,single,1,1,2,True,1,2,3.087,True
+keys to my life || kanye west & ty dolla $ign,KEYS TO MY LIFE,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-02-13,2025-02-13,174083,1,album,1,16,1,True,1,1,2.9013833333333334,False
+kidding || isegye idol,KIDDING,ISEGYE IDOL,1,1,original_or_untagged,3,2024-08-20,2024-08-22,210081,1,single,1,2,1,False,1,1,3.50135,False
+kill bill || sza,Kill Bill,SZA,1,1,original_or_untagged,43,2024-05-18,2024-07-04,153946,1,album,1,23,1,False,1,1,2.5657666666666668,False
+kill it || aespa,Kill It,aespa,1,1,original_or_untagged,4,2025-10-23,2025-10-26,199626,1,single,1,6,1,False,1,3,3.3271,True
+kitsch || ive,Kitsch,IVE,1,1,original_or_untagged,92,2024-05-18,2024-08-19,195440,1,album,1,11,1,False,1,1,3.2573333333333334,False
+klaxon || (g)i-dle,Klaxon,(G)I-DLE,1,1,original_or_untagged,22,2025-07-22,2025-08-16,175106,1,single,1,4,1,False,1,1,2.918433333333333,False
+lalalala || stray kids,LALALALA,Stray Kids,1,1,original_or_untagged,5,2024-11-11,2024-11-15,182224,1,album,1,8,1,False,1,1,3.0370666666666666,False
+lalali || seventeen,LALALI,SEVENTEEN,1,1,original_or_untagged,1,2025-05-02,2025-05-02,171680,1,album,1,33,1,False,1,1,2.8613333333333335,False
+last christmas - single version || wham!,Last Christmas - Single Version,Wham!,1,1,original_or_untagged,8,2024-12-17,2024-12-27,265960,1,album,1,16,1,False,1,1,4.432666666666667,False
+left and right (feat. jung kook of bts) || charlie puth,Left and Right (Feat. Jung Kook of BTS),Charlie Puth,1,1,original_or_untagged,226,2024-05-18,2025-09-15,154486,1,album,1,12,1,False,1,1,2.5747666666666666,False
+lemon || beenzino,Lemon,Beenzino,1,1,original_or_untagged,3,2024-07-05,2024-07-07,182000,1,album,1,18,1,True,1,1,3.033333333333333,False
+let it snow! let it snow! let it snow! || dean martin,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,1,1,original_or_untagged,3,2024-12-25,2024-12-27,117146,1,album,1,12,1,False,1,1,1.9524333333333332,False
+let me in || exo,Let Me In,EXO,1,1,original_or_untagged,1,2024-06-15,2024-06-15,197533,1,single,1,1,1,False,1,1,3.2922166666666666,False
+let off steam || leellamarz & yanghongwon,Let off steam,Leellamarz & YANGHONGWON,1,1,original_or_untagged,2,2025-02-21,2025-02-22,219428,1,single,1,5,1,False,1,1,3.6571333333333333,False
+let's say goodbye || parc jae jung,Let's Say Goodbye,Parc Jae Jung,1,1,original_or_untagged,78,2024-07-14,2024-10-01,243853,1,album,1,10,1,False,1,1,4.064216666666667,False
+letter to myself || taeyeon,Letter To Myself,TAEYEON,1,1,original_or_untagged,4,2025-11-20,2025-11-23,184060,1,single,1,6,1,False,1,1,3.0676666666666668,False
+licorice || aespa,Licorice,aespa,1,1,original_or_untagged,3,2025-05-30,2025-06-01,158933,1,album,1,10,1,False,1,1,2.6488833333333335,False
+lie || bts,Lie,BTS,1,1,original_or_untagged,1,2025-01-23,2025-01-23,215752,1,album,1,15,1,False,1,1,3.5958666666666668,False
+like a fool (feat. y2k92) || beenzino,Like A Fool (Feat. Y2K92),Beenzino,1,1,original_or_untagged,4,2024-07-05,2024-07-08,202013,1,album,1,18,1,True,1,1,3.3668833333333335,False
+like crazy (deep house remix) || jimin,Like Crazy (Deep House Remix),Jimin,1,1,remix,28,2024-05-19,2024-07-09,180719,1,single,1,5,1,False,1,1,3.0119833333333332,False
+like crazy (english version) || jimin,Like Crazy (English Version),Jimin,1,1,english_version,428,2024-05-18,2025-07-23,212253,1,single,1,6,1,False,1,1,3.53755,False
+like crazy (instrumental) || jimin,Like Crazy (Instrumental),Jimin,1,1,instrumental,6,2024-06-11,2024-06-22,212216,1,single,1,5,1,False,1,1,3.5369333333333333,False
+like crazy (uk garage remix) || jimin,Like Crazy (UK Garage Remix),Jimin,1,1,remix,25,2024-05-19,2024-07-03,210395,1,single,1,5,1,False,1,1,3.5065833333333334,False
+like crazy || jimin,Like Crazy,Jimin,1,1,original_or_untagged,553,2024-05-18,2025-11-27,212241,1,single,1,6,1,False,1,1,3.53735,False
+like that || future & metro boomin,Like That,Future & Metro Boomin,1,1,original_or_untagged,4,2025-03-27,2025-03-31,267706,1,album,1,17,1,True,1,1,4.461766666666667,False
+lilith (feat. suga of bts) (diablo iv anthem) || halsey & suga,Lilith (feat. SUGA of BTS) (Diablo IV Anthem),Halsey & SUGA,1,1,original_or_untagged,80,2024-06-07,2024-09-13,180933,1,single,1,1,1,True,1,1,3.01555,False
+little light || doyoung,Little Light,DOYOUNG,1,1,original_or_untagged,8,2025-04-25,2025-05-04,224866,1,album,1,10,1,False,1,1,3.7477666666666667,False
+live my life || aespa,Live My Life,aespa,1,1,live_or_stage,2,2025-05-30,2025-05-31,159133,1,album,1,10,1,False,1,1,2.6522166666666664,False
+lock / unlock (with benny blanco & nile rodgers) || j-hope,lock / unlock (with benny blanco & Nile Rodgers),j-hope,1,1,original_or_untagged,1,2025-03-31,2025-03-31,181970,1,single,1,6,1,False,1,1,3.0328333333333335,False
+lockdown || isegye idol,LOCKDOWN,ISEGYE IDOL,1,1,original_or_untagged,4,2024-06-25,2024-06-28,201906,1,single,1,2,1,False,1,1,3.3651,False
+london boy || lim young woong,London Boy,Lim Young Woong,1,1,original_or_untagged,520,2024-05-18,2025-11-19,244500,1,single,1,2,1,False,1,1,4.075,False
+lose my breath (feat. charlie puth) || stray kids & charlie puth,Lose My Breath (Feat. Charlie Puth),Stray Kids & Charlie Puth,1,1,original_or_untagged,1,2025-05-12,2025-05-12,166913,1,single,1,2,1,False,1,1,2.7818833333333335,False
+lose my breath || stray kids,Lose My Breath,Stray Kids,1,1,original_or_untagged,1,2025-05-13,2025-05-13,166913,1,single,1,2,1,False,1,1,2.7818833333333335,False
+lost and found || kinglee & lil' flip,Lost and Found,KingLee & Lil' Flip,1,1,original_or_untagged,3,2024-12-28,2025-01-17,219032,1,single,1,1,1,True,1,1,3.650533333333333,False
+lost! || rm,LOST!,RM,1,1,original_or_untagged,7,2025-05-26,2025-06-01,233013,1,album,1,11,1,True,1,1,3.88355,False
+love 119 || riize,Love 119,RIIZE,1,1,original_or_untagged,106,2025-01-07,2025-04-27,173489,1,single,1,1,1,False,1,1,2.8914833333333334,False
+love always run away || lim young woong,Love Always Run Away,Lim Young Woong,1,1,original_or_untagged,134,2024-05-18,2025-02-20,242760,1,single,1,2,1,False,1,1,4.046,False
+love dive || ive,LOVE DIVE,IVE,1,1,original_or_untagged,6,2024-05-18,2024-06-19,177186,1,single,1,2,1,False,1,1,2.9531,False
+love lee || akmu,Love Lee,AKMU,1,1,original_or_untagged,82,2024-08-22,2024-11-12,179683,1,single,1,2,1,False,1,2,2.9947166666666667,True
+love letter || lim young woong,Love Letter,Lim Young Woong,1,1,original_or_untagged,75,2024-11-01,2025-02-07,215040,1,album,1,12,1,False,1,1,3.584,False
+love me again || v,Love Me Again,V,1,1,original_or_untagged,467,2024-08-13,2025-11-27,182293,1,single,1,2,1,False,1,1,3.0382166666666666,False
+love me like this || nmixx,Love Me Like This,NMIXX,1,1,original_or_untagged,18,2024-05-18,2024-06-07,188718,1,single,1,6,1,False,1,2,3.1453,True
+love station || lim young woong,Love Station,Lim Young Woong,1,1,original_or_untagged,5,2024-11-17,2024-12-05,191293,1,album,1,12,1,False,1,1,3.1882166666666665,False
+love wins all || iu,Love wins all,IU,1,1,original_or_untagged,83,2025-01-26,2025-04-22,271080,1,single,1,1,1,False,1,1,4.518,False
+love you with all my heart || crush,Love You With All My Heart,Crush,1,1,original_or_untagged,34,2025-04-17,2025-05-25,244186,1,single,1,2,1,False,1,1,4.069766666666666,False
+"love, money, fame (feat. dj khaled) || seventeen","LOVE, MONEY, FAME (feat. DJ Khaled)",SEVENTEEN,1,1,original_or_untagged,15,2025-10-16,2025-10-30,186386,1,single,1,6,1,False,1,1,3.1064333333333334,False
+lovely touch || lim young woong,Lovely Touch,Lim Young Woong,1,1,original_or_untagged,119,2024-05-23,2025-02-20,195173,1,album,1,12,1,False,1,1,3.252883333333333,False
+lovin on me || jack harlow,Lovin On Me,Jack Harlow,1,1,original_or_untagged,15,2025-01-14,2025-01-31,138411,1,single,1,1,1,True,1,1,2.30685,False
+loving you || lim young woong,Loving You,Lim Young Woong,1,1,original_or_untagged,8,2024-11-17,2024-12-07,212293,1,album,1,12,1,False,1,1,3.5382166666666666,False
+lucky girl syndrome || illit,Lucky Girl Syndrome,ILLIT,1,1,original_or_untagged,57,2025-03-28,2025-06-13,140021,1,single,1,4,1,False,1,1,2.3336833333333336,False
+lunch || billie eilish,LUNCH,Billie Eilish,1,1,original_or_untagged,29,2025-05-19,2025-06-16,179586,1,album,1,10,1,False,1,1,2.9931,False
+luther (with sza) || kendrick lamar,luther (with sza),Kendrick Lamar,1,1,original_or_untagged,3,2025-11-25,2025-11-27,177598,1,album,1,12,1,False,1,1,2.959966666666667,False
+maestro || seventeen,MAESTRO,SEVENTEEN,1,1,original_or_untagged,13,2025-05-01,2025-05-16,198906,1,album,1,33,1,False,1,1,3.3151,False
+magnetic || illit,Magnetic,ILLIT,1,1,original_or_untagged,244,2025-03-27,2025-11-27,160688,1,single,1,4,1,False,1,1,2.6781333333333333,False
+maniac || viviz,MANIAC,VIVIZ,1,1,original_or_untagged,13,2025-01-31,2025-02-28,195520,1,single,1,5,1,False,1,1,3.2586666666666666,False
+mantra || jennie,Mantra,JENNIE,1,1,original_or_untagged,46,2025-10-13,2025-11-27,136627,1,single,1,1,1,True,1,1,2.2771166666666667,False
+mars || d.o.,Mars,D.O.,1,1,original_or_untagged,2,2025-05-12,2025-05-18,187266,1,single,1,6,1,False,1,1,3.1211,False
+melt away || taeyeon,Melt Away,TAEYEON,1,1,original_or_untagged,1,2024-11-29,2024-11-29,196000,1,single,1,6,1,False,1,1,3.2666666666666666,False
+melt down || day6,Melt Down,DAY6,1,1,original_or_untagged,66,2025-09-04,2025-11-13,165587,1,album,1,8,1,False,1,1,2.7597833333333335,False
+meltdown || travis scott,MELTDOWN,Travis Scott,1,1,original_or_untagged,2,2024-07-29,2024-07-30,246133,1,album,1,19,1,True,1,1,4.102216666666667,False
+memories || riize,Memories,RIIZE,1,1,original_or_untagged,43,2024-08-31,2024-10-19,178013,1,single,1,1,1,False,1,1,2.9668833333333335,False
+meow || meovv,MEOW,MEOVV,1,1,original_or_untagged,48,2025-09-08,2025-10-26,172073,1,single,1,1,1,False,1,3,2.8678833333333333,True
+midas touch || kiss of life,Midas Touch,KISS OF LIFE,1,1,original_or_untagged,78,2025-04-05,2025-06-29,162880,1,single,1,2,1,False,1,1,2.7146666666666666,False
+midnight fiction || illit,Midnight Fiction,ILLIT,1,1,original_or_untagged,17,2025-03-28,2025-04-13,168104,1,single,1,4,1,False,1,1,2.8017333333333334,False
+million dollar baby || tommy richman,MILLION DOLLAR BABY,Tommy Richman,1,1,original_or_untagged,118,2025-05-09,2025-09-07,155151,1,single,1,2,1,False,1,3,2.58585,True
+mine || aespa,Mine,aespa,1,1,original_or_untagged,2,2025-05-30,2025-05-31,193253,1,album,1,10,1,False,1,1,3.2208833333333335,False
+mistletoe || justin bieber,Mistletoe,Justin Bieber,1,1,original_or_untagged,3,2024-12-25,2024-12-27,182946,1,album,1,15,1,False,1,1,3.0491,False
+modern jam || travis scott,MODERN JAM,Travis Scott,1,1,original_or_untagged,2,2024-07-29,2024-07-30,255412,1,album,1,19,1,True,1,1,4.256866666666666,False
+monet || beenzino,Monet,Beenzino,1,1,original_or_untagged,8,2024-07-05,2024-07-12,158520,1,album,1,18,1,True,1,1,2.642,False
+monster || day6,Monster,DAY6,1,1,original_or_untagged,3,2025-09-04,2025-09-06,216490,1,album,1,8,1,False,1,1,3.6081666666666665,False
+moonlit floor (kiss me) || lisa,Moonlit Floor (Kiss Me),LISA,1,1,original_or_untagged,9,2025-10-26,2025-11-03,155757,1,single,1,1,1,False,1,1,2.59595,False
+moonlit floor || lisa,Moonlit Floor,LISA,1,1,original_or_untagged,8,2025-10-18,2025-10-25,155757,1,single,1,1,1,False,1,1,2.59595,False
+mourning || post malone,Mourning,Post Malone,1,1,original_or_untagged,3,2024-05-21,2024-05-23,147819,1,single,1,1,1,True,1,1,2.46365,False
+my boy only breaks his favorite toys || taylor swift,My Boy Only Breaks His Favorite Toys,Taylor Swift,1,1,original_or_untagged,2,2025-04-21,2025-04-22,203801,1,album,1,16,1,False,1,1,3.3966833333333333,False
+my eyes || travis scott,MY EYES,Travis Scott,1,1,original_or_untagged,2,2024-07-29,2024-07-30,251249,1,album,1,19,1,True,1,1,4.187483333333334,False
+my love mine all mine || mitski,My Love Mine All Mine,Mitski,1,1,original_or_untagged,81,2024-12-17,2025-03-30,137773,1,album,1,11,1,False,1,1,2.2962166666666666,False
+my name is malguem || qwer,My Name is Malguem,QWER,1,1,original_or_untagged,64,2025-09-25,2025-11-27,188320,1,single,1,8,1,False,1,1,3.1386666666666665,False
+my starry love || lim young woong,My Starry Love,Lim Young Woong,1,1,original_or_untagged,30,2024-11-12,2025-01-11,230813,1,single,1,2,1,False,1,1,3.8468833333333334,False
+my world || illit,My World,ILLIT,1,1,original_or_untagged,15,2025-03-28,2025-04-11,107463,1,single,1,4,1,False,1,1,1.79105,False
+my you || jung kook,My You,Jung Kook,1,1,original_or_untagged,30,2024-07-05,2024-10-01,165070,1,single,1,1,1,False,1,1,2.7511666666666668,False
+nemonemo || yena,NEMONEMO,YENA,1,1,original_or_untagged,24,2025-10-09,2025-11-12,178026,1,single,1,3,1,False,1,1,2.9671,False
+nest || lim young woong,Nest,Lim Young Woong,1,1,original_or_untagged,36,2024-11-12,2025-01-11,172280,1,album,1,12,1,False,1,1,2.8713333333333333,False
+neuron (with gaeko & yoon mirae) || j-hope,NEURON (with Gaeko & YOON MIRAE),j-hope,1,1,original_or_untagged,6,2025-03-31,2025-04-05,273290,1,single,1,6,1,False,1,1,4.554833333333334,False
+neva play (feat. rm of bts) || megan thee stallion & rm,Neva Play (feat. RM of BTS),Megan Thee Stallion & RM,1,1,original_or_untagged,15,2025-09-08,2025-09-22,157173,1,single,1,1,1,True,1,1,2.61955,False
+never let go || jung kook,Never Let Go,Jung Kook,1,1,original_or_untagged,88,2025-06-09,2025-09-06,166812,1,single,1,1,1,False,1,1,2.7802,False
+new jeans || newjeans,New Jeans,NewJeans,1,1,original_or_untagged,279,2024-07-09,2025-10-21,108986,1,single,1,2,1,False,1,1,1.8164333333333333,False
+new woman (feat. rosalía) || lisa & rosalía,New Woman (feat. ROSALÍA),LISA & ROSALÍA,1,1,original_or_untagged,29,2025-08-17,2025-09-14,179789,1,single,1,1,1,False,1,1,2.9964833333333334,False
+nice guy || boynextdoor,Nice Guy,BOYNEXTDOOR,1,1,original_or_untagged,20,2025-09-11,2025-10-04,164920,1,album,1,7,1,False,1,1,2.748666666666667,False
+night dancer - big naughty remix || imase & big naughty,NIGHT DANCER - BIG Naughty Remix,imase & BIG Naughty,1,1,remix,10,2024-05-21,2024-06-09,210451,1,single,1,2,1,False,1,1,3.5075166666666666,False
+night dancer || imase,NIGHT DANCER,imase,1,1,original_or_untagged,48,2024-05-18,2024-07-04,210600,1,album,1,7,1,False,1,1,3.51,False
+no boss (feat. dok2) || e sens,No Boss (Feat. Dok2),E SENS,1,1,original_or_untagged,1,2024-07-15,2024-07-15,188000,1,album,1,13,1,False,1,1,3.1333333333333333,False
+no tomorrow - spotify singles || various artists,No Tomorrow - Spotify Singles,Various Artists,1,1,original_or_untagged,3,2025-04-08,2025-04-11,308000,1,single,1,1,1,False,1,1,5.133333333333334,False
+"noid || tyler, the creator",Noid,"Tyler, The Creator",1,1,original_or_untagged,2,2025-10-30,2025-10-31,284363,1,album,2,14,2,True,1,2,4.7393833333333335,True
+not like us || kendrick lamar,Not Like Us,Kendrick Lamar,1,1,original_or_untagged,53,2025-05-09,2025-08-03,274192,1,single,1,1,1,True,1,1,4.569866666666667,False
+number one girl || rosé,number one girl,ROSÉ,1,1,original_or_untagged,4,2025-11-24,2025-11-27,216442,1,single,1,2,1,False,1,2,3.6073666666666666,True
+off the record || ive,Off The Record,IVE,1,1,original_or_untagged,28,2024-10-07,2024-11-03,188733,1,single,1,1,1,False,1,1,3.14555,False
+omg (frnk remix) || newjeans,OMG (FRNK Remix),NewJeans,1,1,remix,2,2024-12-21,2024-12-22,210400,1,album,1,12,1,False,1,1,3.506666666666667,False
+omg || newjeans,OMG,NewJeans,1,1,original_or_untagged,317,2024-05-18,2025-10-14,212253,1,single,1,2,1,False,1,1,3.53755,False
+on the street (feat. ash island) || leellamarz,On the street (Feat. ASH ISLAND),Leellamarz,1,1,original_or_untagged,1,2024-08-16,2024-08-16,209154,1,single,1,1,1,False,1,1,3.4859,False
+one kiss || riize,One Kiss,RIIZE,1,1,original_or_untagged,1,2025-05-01,2025-05-01,212062,1,single,1,5,1,False,1,1,3.5343666666666667,False
+"our blues, our life || lim young woong","Our Blues, Our Life",Lim Young Woong,1,1,original_or_untagged,361,2024-05-18,2025-08-14,207386,1,album,1,12,1,False,1,1,3.4564333333333335,False
+overdrive || post malone,Overdrive,Post Malone,1,1,original_or_untagged,1,2024-07-16,2024-07-16,147679,1,single,1,1,1,False,1,1,2.461316666666667,False
+paid || kanye west & ty dolla $ign,PAID,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-02-13,2025-02-13,195117,1,album,1,16,1,True,1,1,3.25195,False
+paint the town red || doja cat,Paint The Town Red,Doja Cat,1,1,original_or_untagged,65,2024-08-31,2024-11-03,230480,2,album,2,15,2,True,1,2,3.8413333333333335,True
+palisade || yanghongwon,PALISADE,YANGHONGWON,1,1,original_or_untagged,2,2025-05-26,2025-05-27,88240,1,album,1,8,1,False,1,1,1.4706666666666666,False
+paranoia || heartsteel & league of legends & baekhyun,PARANOIA,HEARTSTEEL & League of Legends & BAEKHYUN,1,1,original_or_untagged,3,2024-10-26,2024-10-28,198817,1,single,1,1,1,False,1,1,3.313616666666667,False
+people pt.2 (feat. iu) || agust d,People Pt.2 (feat. IU),Agust D,1,1,original_or_untagged,144,2024-05-18,2024-11-04,213995,1,album,1,10,1,False,1,1,3.5665833333333334,False
+perfect night || le sserafim,Perfect Night,LE SSERAFIM,1,1,original_or_untagged,276,2024-10-29,2025-10-21,159080,1,single,1,1,1,False,1,1,2.6513333333333335,False
+pierrot || le sserafim,Pierrot,LE SSERAFIM,1,1,original_or_untagged,4,2025-09-01,2025-09-04,170315,1,single,1,5,1,False,1,1,2.8385833333333332,False
+pink hoodie || aespa,Pink Hoodie,aespa,1,1,original_or_untagged,1,2025-10-24,2025-10-24,146546,1,single,1,6,1,False,1,1,2.4424333333333332,False
+please don't change (feat. dj snake) || jung kook,Please Don't Change (feat. DJ Snake),Jung Kook,1,1,original_or_untagged,101,2024-11-04,2025-03-15,146684,1,album,1,11,1,False,1,1,2.444733333333333,False
+please please please || sabrina carpenter,Please Please Please,Sabrina Carpenter,1,1,original_or_untagged,56,2025-06-10,2025-09-01,186365,1,single,1,2,1,True,1,1,3.1060833333333333,False
+pleasure shop || key,Pleasure Shop,KEY,1,1,original_or_untagged,4,2025-09-25,2025-09-29,182280,1,single,1,6,1,False,1,1,3.038,False
+plot twist || tws,plot twist,TWS,1,1,original_or_untagged,130,2025-01-28,2025-06-17,152400,1,single,1,5,1,False,1,1,2.54,False
+polaroid || lim young woong,Polaroid,Lim Young Woong,1,1,original_or_untagged,507,2024-05-18,2025-10-11,206400,1,single,1,2,1,False,1,1,3.44,False
+popcorn || d.o.,Popcorn,D.O.,1,1,original_or_untagged,1,2025-05-05,2025-05-05,181320,1,single,1,1,1,False,1,1,3.022,False
+popular (with playboi carti & madonna) || the weeknd & playboi carti & madonna,Popular (with Playboi Carti & Madonna),The Weeknd & Playboi Carti & Madonna,1,1,original_or_untagged,1,2024-06-04,2024-06-04,215466,1,single,1,1,1,True,1,1,3.5911,False
+power || g-dragon,POWER,G-DRAGON,1,1,original_or_untagged,26,2025-11-02,2025-11-27,143242,1,single,1,1,1,False,1,1,2.387366666666667,False
+promise || jimin,Promise,Jimin,1,1,original_or_untagged,35,2024-05-18,2024-07-12,151011,1,single,1,1,1,False,1,1,2.51685,False
+promotion || ¥$ & kanye west & ty dolla $ign,PROMOTION,¥$ & Kanye West & Ty Dolla $ign,1,1,original_or_untagged,3,2025-08-04,2025-08-06,158876,1,album,1,16,1,True,1,2,2.6479333333333335,True
+pump up the volume! || plave,Pump Up The Volume!,PLAVE,1,1,original_or_untagged,40,2025-08-22,2025-11-02,179386,1,single,1,1,1,False,1,1,2.9897666666666667,False
+push ups || drake,Push Ups,Drake,1,1,original_or_untagged,1,2025-04-23,2025-04-23,232774,1,single,1,1,1,True,1,1,3.879566666666667,False
+queencard || (g)i-dle,Queencard,(G)I-DLE,1,1,original_or_untagged,119,2024-05-18,2024-09-29,161240,1,single,1,6,1,False,1,1,2.687333333333333,False
+radio || beenzino,Radio,Beenzino,1,1,original_or_untagged,2,2024-07-05,2024-07-06,211013,1,album,1,18,1,True,1,1,3.5168833333333334,False
+"rah tah tah || tyler, the creator",Rah Tah Tah,"Tyler, The Creator",1,1,original_or_untagged,1,2025-10-31,2025-10-31,165412,1,album,1,14,1,True,1,1,2.756866666666667,False
+rainbow || lim young woong,Rainbow,Lim Young Woong,1,1,original_or_untagged,403,2024-05-18,2025-08-12,196400,1,album,1,12,1,False,1,1,3.2733333333333334,False
+rainy days || v,Rainy Days,V,1,1,original_or_untagged,206,2024-08-13,2025-03-24,179560,1,single,1,2,1,False,1,1,2.9926666666666666,False
+rebirth (intro) || jimin,Rebirth (Intro),Jimin,1,1,interlude_intro_outro,129,2025-07-21,2025-11-27,144624,1,album,1,7,1,False,1,1,2.4104,False
+right now (instrumental) || newjeans,Right Now (Instrumental),NewJeans,1,1,instrumental,2,2025-06-22,2025-06-23,160413,1,single,1,4,1,False,1,1,2.67355,False
+right now || newjeans,Right Now,NewJeans,1,1,original_or_untagged,57,2025-06-22,2025-08-19,160413,1,single,1,4,1,False,1,1,2.67355,False
+rockin' around the christmas tree || brenda lee,Rockin' Around The Christmas Tree,Brenda Lee,1,1,original_or_untagged,4,2024-12-24,2024-12-27,126266,1,album,1,12,1,False,1,1,2.104433333333333,False
+rockstar || lisa,Rockstar,LISA,1,1,original_or_untagged,19,2025-06-30,2025-07-19,138213,1,single,1,5,1,True,1,1,2.30355,False
+rolex || yanghongwon,ROLEX,YANGHONGWON,1,1,original_or_untagged,2,2025-01-20,2025-01-21,178336,1,single,1,1,1,False,1,1,2.9722666666666666,False
+roller coaster || nmixx,Roller Coaster,NMIXX,1,1,original_or_untagged,15,2024-07-08,2024-07-22,179373,1,single,1,1,1,False,1,1,2.98955,False
+rumble || kinglee,Rumble,KingLee,1,1,original_or_untagged,1,2024-12-22,2024-12-22,174403,1,single,1,1,1,True,1,1,2.9067166666666666,False
+runaway || kanye west,Runaway,Kanye West,1,1,original_or_untagged,11,2025-08-25,2025-09-04,547733,1,album,1,13,1,True,1,1,9.128883333333333,False
+running wild || jin,Running Wild,Jin,1,1,original_or_untagged,11,2025-11-17,2025-11-27,151646,1,album,2,8,3,False,1,3,2.527433333333333,True
+s-class || stray kids,S-Class,Stray Kids,1,1,original_or_untagged,31,2024-06-04,2024-07-04,195688,1,album,1,12,1,False,1,2,3.2614666666666667,True
+sahara || yanghongwon,SAHARA,YANGHONGWON,1,1,original_or_untagged,2,2025-05-26,2025-05-27,183600,1,album,1,8,1,False,1,1,3.06,False
+salty & sweet || aespa,Salty & Sweet,aespa,1,1,original_or_untagged,1,2024-05-18,2024-05-18,201760,1,single,1,6,1,False,1,1,3.3626666666666667,False
+sandman || beenzino,Sandman,Beenzino,1,1,original_or_untagged,3,2024-07-05,2024-07-07,175866,1,album,1,18,1,True,1,1,2.9311,False
+santa tell me || ariana grande,Santa Tell Me,Ariana Grande,1,1,original_or_untagged,11,2024-12-17,2024-12-27,204093,1,single,1,1,1,False,1,1,3.40155,False
+saturn || sza,Saturn,SZA,1,1,original_or_untagged,8,2025-03-08,2025-03-16,186191,1,single,1,5,1,False,1,1,3.1031833333333334,False
+say less || taemin,Say Less,TAEMIN,1,1,original_or_untagged,1,2025-08-22,2025-08-22,155693,1,single,1,7,1,False,1,1,2.594883333333333,False
+scenery || v,Scenery,V,1,1,original_or_untagged,12,2024-08-29,2024-09-09,294252,1,single,1,1,1,False,1,1,4.9042,False
+see that? || nmixx,See that?,NMIXX,1,1,original_or_untagged,24,2025-08-20,2025-09-12,182795,1,single,1,6,1,False,1,1,3.0465833333333334,False
+serendipity - full length edition || bts,Serendipity - Full Length Edition,BTS,1,1,original_or_untagged,1,2025-01-23,2025-01-23,276707,1,album,1,26,1,False,1,1,4.611783333333333,False
+set me free pt.2 || jimin,Set Me Free Pt.2,Jimin,1,1,original_or_untagged,428,2024-05-18,2025-07-23,200929,1,single,1,1,1,True,1,1,3.3488166666666666,False
+set the tone || aespa,Set The Tone,aespa,1,1,original_or_untagged,5,2025-05-29,2025-06-02,202533,1,album,1,10,1,False,1,1,3.37555,False
+seven (david guetta remix) || jung kook & latto & david guetta,Seven (David Guetta Remix),Jung Kook & Latto & David Guetta,1,1,remix,4,2024-10-31,2024-11-03,157440,1,single,1,2,1,True,1,1,2.624,False
+seven (feat. latto) (alesso remix) || jung kook & latto,Seven (feat. Latto) (Alesso Remix),Jung Kook & Latto,1,1,remix,8,2024-08-26,2024-09-08,162480,1,single,1,4,1,True,1,1,2.708,False
+seven (feat. latto) (band ver.) || jung kook & latto,Seven (feat. Latto) (Band Ver.),Jung Kook & Latto,1,1,original_or_untagged,10,2024-07-19,2024-08-05,189626,1,single,1,5,1,False,1,1,3.160433333333333,False
+seven (feat. latto) (explicit ver.) || jung kook,Seven (feat. Latto) (Explicit Ver.),Jung Kook,3,3,explicit_version,495,2024-07-16,2025-11-27,183550,2,album,2,11,2,True,1,2,3.0591666666666666,True
+seven (feat. latto) (instrumental) || jung kook & latto,Seven (feat. Latto) (Instrumental),Jung Kook & Latto,2,2,instrumental,22,2024-07-16,2024-08-06,184240,1,single,1,3,1,False,1,1,3.070666666666667,False
+seven (feat. latto) (lofi mix) || jung kook & latto,Seven (feat. Latto) (Lofi Mix),Jung Kook & Latto,1,1,original_or_untagged,2,2024-07-27,2024-07-28,201253,1,single,1,7,1,False,1,1,3.354216666666667,False
+seven (feat. latto) (summer mix) || jung kook & latto,Seven (feat. Latto) (Summer Mix),Jung Kook & Latto,1,1,original_or_untagged,6,2024-07-19,2024-07-28,201706,1,single,1,5,1,False,1,1,3.3617666666666666,False
+sexy in the air || taemin,Sexy In The Air,TAEMIN,1,1,original_or_untagged,11,2025-08-20,2025-08-30,194800,1,single,1,7,1,False,1,1,3.2466666666666666,False
+she smiled || day6,She Smiled,DAY6,1,1,original_or_untagged,5,2025-09-04,2025-09-08,202992,1,album,1,8,1,False,1,1,3.3832,False
+sheesh || babymonster,SHEESH,BABYMONSTER,1,1,original_or_untagged,91,2025-04-03,2025-07-05,170356,1,single,1,7,1,False,1,1,2.8392666666666666,False
+"shh.. (feat. hyein, wonsun joe & special narr. patti kim) || iu","Shh.. (Feat. HYEIN, WONSUN JOE & Special Narr. Patti Kim)",IU,1,1,original_or_untagged,4,2025-02-22,2025-02-25,226760,1,single,1,5,1,False,1,1,3.779333333333333,False
+shoong! (feat. lisa of blackpink) || taeyang,Shoong! (feat. LISA of BLACKPINK),TAEYANG,1,1,original_or_untagged,10,2024-05-18,2024-05-27,205101,1,album,1,6,1,False,1,1,3.41835,False
+shopper || iu,Shopper,IU,1,1,original_or_untagged,16,2025-02-22,2025-03-10,215720,1,single,1,5,1,False,1,1,3.5953333333333335,False
+shot glass of tears || jung kook,Shot Glass of Tears,Jung Kook,1,1,original_or_untagged,43,2024-11-04,2024-12-29,167246,1,album,1,11,1,False,1,1,2.7874333333333334,False
+shxtty game || day6,Shxtty Game,DAY6,1,1,original_or_untagged,3,2025-09-04,2025-09-06,189408,1,album,1,8,1,False,1,1,3.1568,False
+siren || riize,Siren,RIIZE,1,1,original_or_untagged,32,2025-04-05,2025-05-06,147961,1,single,1,1,1,False,1,1,2.4660166666666665,False
+sirens || travis scott,SIRENS,Travis Scott,1,1,original_or_untagged,1,2024-07-29,2024-07-29,204447,1,album,1,19,1,True,1,1,3.40745,False
+skrr (feat. giselle) || haon,Skrr (feat. GISELLE),HAON,1,1,original_or_untagged,5,2025-11-23,2025-11-27,219200,1,single,1,1,1,False,1,1,3.6533333333333333,False
+slide || ¥$ & kanye west & ty dolla $ign,SLIDE,¥$ & Kanye West & Ty Dolla $ign,1,1,original_or_untagged,3,2025-08-04,2025-08-06,198060,1,album,1,16,1,True,1,2,3.301,True
+slime you out (feat. sza) || drake & sza,Slime You Out (feat. SZA),Drake & SZA,1,1,original_or_untagged,2,2024-09-17,2024-09-18,310490,1,single,1,1,1,True,1,1,5.174833333333333,False
+slow dance (feat. sofia carson) || jimin,Slow Dance (feat. Sofia Carson),Jimin,1,1,original_or_untagged,129,2025-07-21,2025-11-27,188399,1,album,1,7,1,False,1,1,3.1399833333333333,False
+slow dancing (frnk remix) || v,Slow Dancing (FRNK Remix),V,1,1,remix,2,2024-10-24,2024-10-25,169840,1,single,1,2,1,False,1,1,2.8306666666666667,False
+slow dancing (piano ver.) || v,Slow Dancing (Piano Ver.),V,1,1,original_or_untagged,60,2024-09-10,2024-12-31,188093,1,single,1,6,1,False,1,1,3.1348833333333332,False
+slow dancing || v,Slow Dancing,V,1,1,original_or_untagged,233,2024-09-10,2025-05-08,187026,1,single,1,6,1,False,1,1,3.1171,False
+small girl (feat. d.o.) || lee young ji,Small girl (feat. D.O.),Lee Young Ji,1,1,original_or_untagged,93,2025-06-22,2025-10-01,189706,1,single,1,6,1,False,1,1,3.161766666666667,False
+smart || le sserafim,Smart,LE SSERAFIM,1,1,original_or_untagged,116,2025-02-21,2025-06-20,166384,1,single,1,9,2,False,1,2,2.773066666666667,True
+smeraldo garden marching band (feat. loco) || jimin,Smeraldo Garden Marching Band (feat. Loco),Jimin,2,2,original_or_untagged,149,2025-06-30,2025-11-27,182840,1,album,2,7,2,False,1,2,3.0473333333333334,True
+"smoke (prod. dynamicduo, padi) || various artists","Smoke (Prod. Dynamicduo, Padi)",Various Artists,1,1,original_or_untagged,46,2024-09-07,2024-10-22,209546,1,single,1,4,1,False,1,1,3.4924333333333335,False
+smoothie || nct dream,Smoothie,NCT DREAM,1,1,original_or_untagged,11,2025-03-27,2025-04-06,188080,1,single,1,6,1,False,1,1,3.1346666666666665,False
+snooze (acoustic) (feat. justin bieber) || sza & justin bieber,Snooze (Acoustic) (feat. Justin Bieber),SZA & Justin Bieber,1,1,acoustic,1,2024-09-17,2024-09-17,190464,1,single,1,1,1,True,1,1,3.1744,False
+snow flower (feat. peakboy) || v,Snow Flower (feat. Peakboy),V,1,1,original_or_untagged,12,2024-08-29,2024-09-09,229013,1,single,1,1,1,False,1,1,3.816883333333333,False
+snowman || sia,Snowman,Sia,1,1,original_or_untagged,10,2024-12-17,2024-12-27,165900,1,album,1,13,1,False,1,1,2.765,False
+"so long, london || taylor swift","So Long, London",Taylor Swift,1,1,original_or_untagged,2,2025-04-21,2025-04-22,262974,1,album,1,16,1,False,1,1,4.3829,False
+somebody || d.o.,Somebody,D.O.,1,1,original_or_untagged,3,2024-10-04,2024-10-06,158733,1,single,1,7,1,False,1,1,2.64555,False
+somebody || jung kook,Somebody,Jung Kook,1,1,original_or_untagged,61,2024-11-04,2025-03-10,168599,1,album,1,11,1,False,1,1,2.8099833333333333,False
+sos (prod. marshmello) || seventeen,SOS (Prod. Marshmello),SEVENTEEN,1,1,original_or_untagged,2,2024-10-24,2024-10-25,192013,1,album,1,8,1,False,1,1,3.2002166666666665,False
+sos || kangdaniel,SOS,KANGDANIEL,1,1,original_or_untagged,49,2024-07-07,2024-09-02,191826,1,single,1,5,1,False,1,4,3.1971,True
+soñar (breaker) || nmixx,Soñar (Breaker),NMIXX,1,1,original_or_untagged,1,2025-01-18,2025-01-18,173053,1,album,1,7,1,False,1,1,2.8842166666666667,False
+spark - winter solo || aespa,Spark - WINTER Solo,aespa,1,1,original_or_untagged,1,2025-10-12,2025-10-12,200680,1,single,1,4,1,False,1,1,3.3446666666666665,False
+spicy || aespa,Spicy,aespa & Nitepunk,2,2,original_or_untagged,121,2024-05-18,2024-09-17,197040,1,single,1,6,2,False,1,2,3.284,True
+spot! || zico & jennie,SPOT!,ZICO & JENNIE,2,2,original_or_untagged,90,2025-04-28,2025-10-22,167706,1,single,1,1,1,False,1,1,2.7951,False
+spring snow || 10cm,Spring Snow,10CM,1,1,original_or_untagged,22,2025-05-17,2025-06-13,201595,1,single,1,2,1,False,1,1,3.359916666666667,False
+squabble up || kendrick lamar,squabble up,Kendrick Lamar,1,1,original_or_untagged,3,2025-11-25,2025-11-27,157992,1,album,1,12,1,True,1,1,2.6332,False
+"st. chroma (feat. daniel caesar) || tyler, the creator",St. Chroma (feat. Daniel Caesar),"Tyler, The Creator",1,1,original_or_untagged,2,2025-10-30,2025-10-31,197019,1,album,1,14,1,True,1,1,3.28365,False
+standing next to you (usher remix) || jung kook & usher,Standing Next to You (USHER Remix),Jung Kook & USHER,2,1,remix,72,2024-12-02,2025-02-25,214760,1,single,1,1,1,False,1,2,3.5793333333333335,True
+standing next to you - sped up - remix || beat record,Standing Next to You - Sped Up - Remix,Beat Record,1,1,remix;sped_up,1,2025-03-02,2025-03-02,211104,1,album,1,10,1,True,1,1,3.5184,False
+standing next to you || jung kook,Standing Next to You,Jung Kook,1,1,original_or_untagged,383,2024-11-04,2025-11-27,206019,1,album,1,11,1,False,1,1,3.43365,False
+stars || kanye west & ty dolla $ign,STARS,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,2,2025-02-13,2025-02-14,115238,1,album,1,16,1,True,1,1,1.9206333333333334,False
+stay alive (prod. suga of bts) || jung kook,Stay Alive (Prod. SUGA of BTS),Jung Kook,1,1,original_or_untagged,13,2024-07-07,2024-08-12,210928,1,single,1,1,1,False,1,1,3.5154666666666667,False
+stay with me (feat. skinny brown) || ash island,Stay With Me (Feat. Skinny Brown),ASH ISLAND,1,1,original_or_untagged,3,2024-12-20,2024-12-22,172146,1,single,1,1,1,False,1,1,2.8691,False
+steady || nct wish,Steady,NCT WISH,1,1,original_or_untagged,5,2025-09-26,2025-10-02,179680,1,album,1,7,1,False,1,1,2.994666666666667,False
+"steal the show - from ""elemental"" || lauv","Steal The Show - From ""Elemental""",Lauv,1,1,original_or_untagged,105,2024-06-19,2024-10-03,191779,1,single,1,1,1,False,1,1,3.1963166666666667,False
+sticky || kiss of life,Sticky,KISS OF LIFE,1,1,original_or_untagged,109,2025-07-02,2025-10-21,157120,1,single,1,2,1,False,1,1,2.6186666666666665,False
+still with you || jung kook,Still With You,Jung Kook,1,1,original_or_untagged,109,2024-07-05,2024-10-23,239905,1,single,1,1,1,False,1,1,3.9984166666666665,False
+stinky kiss (intro) || beenzino,Stinky Kiss (Intro),Beenzino,1,1,interlude_intro_outro,2,2024-07-05,2024-07-06,167400,1,album,1,18,1,True,1,1,2.79,False
+stupid in love (feat. huh yunjin of le sserafim) || max,STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM),MAX,1,1,original_or_untagged,31,2025-02-18,2025-04-20,173336,1,album,1,12,1,False,1,1,2.888933333333333,False
+sudden shower || eclipse,Sudden Shower,ECLIPSE,1,1,original_or_untagged,77,2025-05-09,2025-08-02,233031,1,single,1,8,1,False,1,1,3.88385,False
+sugarcoat (natty solo) || kiss of life,Sugarcoat (NATTY Solo),KISS OF LIFE,1,1,original_or_untagged,17,2024-08-22,2024-09-13,179866,1,single,1,6,1,False,1,1,2.9977666666666667,False
+summer (feat. be’o) || paul blanco,Summer (Feat. BE’O),Paul Blanco,1,1,original_or_untagged,23,2024-08-05,2024-08-27,199866,1,single,1,1,1,True,1,1,3.3311,False
+sunflower - spider-man: into the spider-verse || post malone,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone,1,1,original_or_untagged,23,2024-06-23,2024-09-24,157560,1,album,1,17,1,False,1,1,2.626,False
+super bowl || stray kids,Super Bowl,Stray Kids,1,1,original_or_untagged,1,2024-06-04,2024-06-04,183160,1,album,1,12,1,False,1,1,3.0526666666666666,False
+super lady || (g)i-dle,Super Lady,(G)I-DLE,1,1,original_or_untagged,14,2025-02-01,2025-02-16,152186,1,album,1,8,1,False,1,1,2.5364333333333335,False
+super shy || newjeans,Super Shy,NewJeans,1,1,original_or_untagged,408,2024-07-09,2025-09-19,154666,1,single,1,2,1,False,1,1,2.5777666666666668,False
+super tuna || jin,Super Tuna,Jin,1,1,original_or_untagged,8,2025-10-27,2025-11-03,114693,1,single,1,1,1,False,1,1,1.91155,False
+super || seventeen,Super,SEVENTEEN,1,1,original_or_untagged,79,2024-05-18,2024-08-08,200386,1,single,1,6,1,False,1,1,3.3397666666666668,False
+supernatural (instrumental) || newjeans,Supernatural (Instrumental),NewJeans,1,1,instrumental,6,2025-06-22,2025-06-27,191000,1,single,1,4,1,False,1,1,3.183333333333333,False
+supernatural || newjeans,Supernatural,NewJeans,1,1,original_or_untagged,157,2025-06-22,2025-11-27,191000,1,single,1,4,1,False,1,1,3.183333333333333,False
+supernova - japanese version || kangdaniel,Supernova - Japanese Version,KANGDANIEL,1,1,original_or_untagged,10,2024-08-12,2024-08-21,208133,1,single,1,1,1,False,1,1,3.4688833333333333,False
+supernova || aespa,Supernova,aespa,2,2,original_or_untagged,195,2025-05-15,2025-11-27,178880,1,album,2,10,3,False,1,8,2.981333333333333,True
+supersonic || fromis_9,Supersonic,fromis_9,1,1,original_or_untagged,105,2025-08-15,2025-11-27,174146,1,single,1,3,1,False,1,1,2.902433333333333,False
+swan song || le sserafim,Swan Song,LE SSERAFIM,1,1,original_or_untagged,22,2025-02-21,2025-03-16,157179,1,single,1,5,1,False,1,1,2.61965,False
+sweet night || v,Sweet Night,V,1,1,original_or_untagged,23,2024-08-13,2024-09-08,214258,1,single,1,2,1,False,1,1,3.5709666666666666,False
+sweet venom || enhypen,Sweet Venom,ENHYPEN,1,1,original_or_untagged,1,2024-11-18,2024-11-18,148753,1,album,1,7,1,False,1,1,2.479216666666667,False
+t.b.h || qwer,T.B.H,QWER,1,1,original_or_untagged,155,2025-04-06,2025-10-18,175880,1,single,1,7,1,False,1,1,2.9313333333333333,False
+take two || bts,Take Two,BTS,1,1,original_or_untagged,155,2024-06-11,2024-11-17,229953,1,single,1,1,1,False,1,1,3.83255,False
+talk saxy || riize,Talk Saxy,RIIZE,1,1,original_or_untagged,22,2024-10-29,2025-01-27,190941,1,single,1,1,1,False,1,1,3.18235,False
+talking || kanye west & ty dolla $ign,TALKING,Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-02-13,2025-02-13,185110,1,album,1,16,1,True,1,1,3.085166666666667,False
+taste || sabrina carpenter,Taste,Sabrina Carpenter,1,1,original_or_untagged,25,2025-08-28,2025-09-29,157279,1,album,1,12,1,False,1,2,2.6213166666666665,True
+teddy bear || stayc,Teddy Bear,STAYC,1,1,original_or_untagged,13,2024-05-18,2024-06-05,189773,1,single,1,2,1,False,1,1,3.1628833333333333,False
+thank god || travis scott,THANK GOD,Travis Scott,1,1,original_or_untagged,2,2024-07-29,2024-07-30,184888,1,album,1,19,1,True,1,1,3.0814666666666666,False
+that's what i like || bruno mars,That's What I Like,Bruno Mars,1,1,original_or_untagged,5,2024-06-19,2025-11-12,206693,1,album,1,9,1,False,1,1,3.4448833333333333,False
+the astronaut || jin,The Astronaut,Jin,2,1,original_or_untagged,7,2025-06-09,2025-11-01,282463,1,single,1,1,1,False,1,1,4.707716666666666,False
+the breakup anthem || ebstar,The Breakup Anthem,Ebstar,1,1,original_or_untagged,1,2025-06-16,2025-06-16,186540,1,album,1,40,1,False,1,1,3.109,False
+the first snow || exo,The First Snow,EXO,1,1,original_or_untagged,15,2024-12-17,2024-12-31,207667,1,single,1,6,1,False,1,1,3.461116666666667,False
+the planet || bts,The Planet,BTS,1,1,original_or_untagged,41,2024-05-18,2024-07-16,178156,1,single,1,1,1,False,1,1,2.9692666666666665,False
+the tortured poets department || taylor swift,The Tortured Poets Department,Taylor Swift,1,1,original_or_untagged,3,2025-04-21,2025-04-23,293048,1,album,1,16,1,True,1,1,4.884133333333334,False
+the unknown sea || taemin,The Unknown Sea,TAEMIN,1,1,original_or_untagged,1,2025-08-22,2025-08-22,196640,1,single,1,7,1,False,1,1,3.2773333333333334,False
+thirsty || aespa,Thirsty,aespa,1,1,original_or_untagged,47,2024-05-18,2024-07-04,193413,1,single,1,6,1,False,1,1,3.22355,False
+tick-tack || illit,Tick-Tack,ILLIT,1,1,original_or_untagged,2,2025-11-24,2025-11-27,129468,1,single,1,5,1,False,1,1,2.1578,False
+time moving slow || ¥$ & kanye west & ty dolla $ign,TIME MOVING SLOW,¥$ & Kanye West & Ty Dolla $ign,1,1,original_or_untagged,1,2025-08-04,2025-08-04,159678,1,album,1,16,1,True,1,1,2.6613,False
+time of our life -japanese ver.- - japanese ver. || day6,Time of Our Life -Japanese ver.- - Japanese ver.,DAY6,1,1,original_or_untagged,102,2025-03-26,2025-11-27,205588,1,single,1,4,1,False,1,1,3.4264666666666668,False
+timeless (with playboi carti) || the weeknd & playboi carti,Timeless (with Playboi Carti),The Weeknd & Playboi Carti,1,1,original_or_untagged,12,2025-09-29,2025-10-10,256000,1,single,1,1,1,True,1,1,4.266666666666667,False
+to. x || taeyeon,To. X,TAEYEON,1,1,original_or_untagged,154,2024-11-28,2025-05-07,170386,1,single,1,6,1,False,1,1,2.8397666666666668,False
+too much || the kid laroi & jung kook & central cee,TOO MUCH,The Kid LAROI,2,2,original_or_untagged,22,2024-10-21,2024-11-11,203894,1,single,2,1,2,True,1,2,3.398233333333333,True
+too sad to dance || jung kook,Too Sad to Dance,Jung Kook,1,1,original_or_untagged,42,2024-11-04,2025-03-23,175911,1,album,1,11,1,False,1,1,2.93185,False
+topline (feat. tiger jk) || stray kids,TOPLINE (Feat. Tiger JK),Stray Kids,1,1,original_or_untagged,1,2024-06-04,2024-06-04,203546,1,album,1,12,1,False,1,1,3.3924333333333334,False
+touch || katseye,Touch,KATSEYE,1,1,original_or_untagged,78,2025-08-26,2025-11-15,129882,1,single,1,1,1,False,1,2,2.1647,True
+travel again (feat. cautious clay) || beenzino,Travel Again (Feat. Cautious Clay),Beenzino,1,1,original_or_untagged,10,2024-07-05,2024-07-14,257066,1,album,1,18,1,True,1,1,4.284433333333333,False
+trippy (feat. lance skiiiwalker) || beenzino,Trippy (Feat. Lance Skiiiwalker),Beenzino,1,1,original_or_untagged,2,2024-07-05,2024-07-06,277040,1,album,1,18,1,True,1,1,4.617333333333334,False
+trust in me || lim young woong,Trust in me,Lim Young Woong,1,1,original_or_untagged,25,2024-11-13,2024-12-08,242786,1,single,1,2,1,False,1,1,4.046433333333334,False
+type shit || future & metro boomin,Type Shit,Future & Metro Boomin,1,1,original_or_untagged,1,2025-03-24,2025-03-24,228266,1,album,1,17,1,True,1,1,3.8044333333333333,False
+underneath the tree || kelly clarkson,Underneath the Tree,Kelly Clarkson,1,1,original_or_untagged,4,2024-12-24,2024-12-27,229640,1,album,1,14,1,False,1,1,3.8273333333333333,False
+unforgiven (feat. nile rodgers) || le sserafim,UNFORGIVEN (feat. Nile Rodgers),LE SSERAFIM,1,1,original_or_untagged,103,2024-05-18,2024-08-28,182148,1,album,1,13,1,False,1,1,3.0358,False
+unlove (prod. honne) || zion.t,UNLOVE (prod. HONNE),Zion.T,1,1,original_or_untagged,1,2024-12-09,2024-12-09,180044,1,album,1,10,1,False,1,1,3.0007333333333333,False
+up - karina solo || aespa,UP - KARINA Solo,aespa,1,1,original_or_untagged,48,2025-10-11,2025-11-27,166640,1,single,1,4,1,False,1,1,2.7773333333333334,False
+v (peace) (feat. akmu) || zion.t,V (Peace) (feat. AKMU),Zion.T,1,1,original_or_untagged,4,2024-12-13,2024-12-16,148747,1,album,1,10,1,False,1,1,2.4791166666666666,False
+vampire || olivia rodrigo,vampire,Olivia Rodrigo,1,1,original_or_untagged,38,2024-07-02,2024-08-12,219724,1,single,1,1,1,True,1,1,3.6620666666666666,False
+vancouver 2 || big naughty,Vancouver 2,BIG Naughty,1,1,original_or_untagged,17,2024-09-20,2024-10-06,202213,1,single,1,1,1,False,1,1,3.370216666666667,False
+vancouver || big naughty,Vancouver,BIG Naughty,1,1,original_or_untagged,9,2024-06-05,2024-09-22,216280,1,single,1,2,1,False,1,1,3.6046666666666667,False
+vibe (feat. jimin of bts) || taeyang,VIBE (feat. Jimin of BTS),TAEYANG,1,1,original_or_untagged,69,2024-05-18,2024-11-11,175775,1,album,1,6,1,False,1,1,2.9295833333333334,False
+wacced out murals || kendrick lamar,wacced out murals,Kendrick Lamar,1,1,original_or_untagged,1,2025-11-25,2025-11-25,317092,1,album,1,12,1,True,1,1,5.284866666666667,False
+walk || nct 127,Walk,NCT 127,1,1,original_or_untagged,10,2025-07-17,2025-07-26,191826,1,album,1,11,1,False,1,1,3.1971,False
+warmth || lim young woong,Warmth,Lim Young Woong,1,1,original_or_untagged,195,2025-05-08,2025-11-24,235053,1,single,1,2,1,False,1,1,3.91755,False
+water || tyla,Water,Tyla,1,1,original_or_untagged,2,2024-10-24,2024-10-25,200255,1,single,1,1,1,False,1,1,3.3375833333333333,False
+way 4 luv || plave,WAY 4 LUV,PLAVE,1,1,original_or_untagged,12,2025-08-23,2025-10-27,219453,1,single,1,6,1,False,1,1,3.65755,False
+we can't be friends (wait for your love) || ariana grande,we can't be friends (wait for your love),Ariana Grande,1,1,original_or_untagged,59,2025-03-11,2025-05-11,228639,1,album,1,13,1,False,1,1,3.81065,False
+we got so much || le sserafim,We got so much,LE SSERAFIM,1,1,original_or_untagged,4,2025-02-21,2025-02-24,165748,1,single,1,5,1,False,1,1,2.7624666666666666,False
+welcome to my world (feat. nævis) || aespa,Welcome To MY World (feat. nævis),aespa,1,1,original_or_untagged,8,2024-05-18,2024-05-25,206920,1,single,1,1,1,False,1,1,3.4486666666666665,False
+welcome to the show || day6,Welcome to the Show,DAY6,1,1,original_or_untagged,97,2025-03-20,2025-11-26,217067,1,album,2,7,1,False,1,2,3.617783333333333,True
+well...? || yanghongwon,Well…?,YANGHONGWON,1,1,original_or_untagged,3,2025-05-26,2025-05-28,140733,1,album,1,8,1,False,1,1,2.34555,False
+what the hell || e sens,What The Hell,E SENS,1,1,original_or_untagged,1,2024-07-15,2024-07-15,151750,1,album,1,13,1,False,1,1,2.529166666666667,False
+wherever u r (ft. v of bts) || umi & v,wherever u r (ft. V of BTS),UMI & V,1,1,original_or_untagged,69,2024-12-31,2025-03-16,153034,1,single,1,1,1,False,1,2,2.5505666666666666,True
+whiplash || aespa,Whiplash,aespa,1,1,original_or_untagged,36,2025-10-23,2025-11-27,183226,1,single,1,6,1,False,1,3,3.0537666666666667,True
+who (acoustic remix) || jimin,Who (Acoustic Remix),Jimin,1,1,remix;acoustic,97,2025-07-25,2025-11-27,184075,1,album,1,10,1,False,1,1,3.0679166666666666,False
+who (beautiful mind remix) || jimin,Who (Beautiful Mind Remix),Jimin,1,1,remix,78,2025-07-25,2025-11-27,177953,1,album,1,10,1,False,1,1,2.965883333333333,False
+who (funky remix) || jimin,Who (Funky Remix),Jimin,1,1,remix,82,2025-07-25,2025-11-27,188498,1,album,1,10,1,False,1,1,3.1416333333333335,False
+who (instrumental) || jimin,Who (Instrumental),Jimin,1,1,instrumental,90,2025-07-25,2025-11-27,170887,1,album,1,10,1,False,1,1,2.848116666666667,False
+who (rock remix) || jimin,Who (Rock Remix),Jimin,1,1,remix,101,2025-07-25,2025-11-27,171995,1,album,1,10,1,False,1,1,2.8665833333333333,False
+who (shibuyakei remix) || jimin,Who (Shibuyakei Remix),Jimin,1,1,remix,89,2025-07-25,2025-11-27,166809,1,album,1,10,1,False,1,1,2.78015,False
+who || jimin,Who,Jimin,1,1,original_or_untagged,129,2025-07-21,2025-11-27,170887,1,album,1,7,1,False,1,1,2.848116666666667,False
+why? || plave,Why?,PLAVE,1,1,original_or_untagged,5,2025-08-26,2025-09-03,147373,1,single,1,1,1,False,1,1,2.4562166666666667,False
+wife || (g)i-dle,Wife,(G)I-DLE,1,1,original_or_untagged,36,2025-01-24,2025-02-28,121226,1,album,2,8,2,False,1,2,2.0204333333333335,True
+winter bear || v,Winter Bear,V,1,1,original_or_untagged,12,2024-08-29,2024-09-09,174824,1,single,1,1,1,False,1,1,2.9137333333333335,False
+with you || jimin & ha sung woon,With you,Jimin & HA SUNG WOON,1,1,original_or_untagged,22,2024-05-20,2025-01-23,201905,1,single,1,2,1,False,1,1,3.365083333333333,False
+xo (only if you say yes) || enhypen,XO (Only If You Say Yes),ENHYPEN,1,1,original_or_untagged,5,2025-07-14,2025-07-18,188332,1,album,1,9,1,False,1,1,3.1388666666666665,False
+"yes or no (feat. huh yunjin of le sserafim, crush) || groovyroom","Yes or No (Feat. HUH YUNJIN of LE SSERAFIM, Crush)",GroovyRoom,1,1,original_or_untagged,13,2025-01-19,2025-01-31,179146,1,single,1,1,1,False,1,1,2.9857666666666667,False
+"yes or no (feat. 허윤진 of le sserafim, crush) || groovyroom & huh yunjin","Yes or No (Feat. 허윤진 of LE SSERAFIM, Crush)",GroovyRoom & HUH YUNJIN,1,1,original_or_untagged,52,2025-02-01,2025-03-27,179146,1,single,1,1,1,False,1,1,2.9857666666666667,False
+yes or no || jung kook,Yes or No,Jung Kook,1,1,original_or_untagged,179,2024-11-04,2025-05-08,147557,1,album,1,11,1,False,1,1,2.4592833333333335,False
+"yes, and? || ariana grande","yes, and?",Ariana Grande,1,1,original_or_untagged,43,2025-01-14,2025-03-19,214994,1,single,2,1,2,True,1,2,3.5832333333333333,True
+you & me (coachella ver.) || jennie,You & Me (Coachella ver.),JENNIE,1,1,live_or_stage,3,2024-10-07,2024-10-11,179864,1,single,1,2,1,False,1,1,2.997733333333333,False
+you & me || jennie,You & Me,JENNIE,1,1,original_or_untagged,63,2024-10-08,2025-01-13,179164,1,single,1,2,1,False,1,1,2.986066666666667,False
+you were beautiful || day6,You Were Beautiful,DAY6,1,1,original_or_untagged,60,2025-03-26,2025-11-26,283160,1,album,1,14,1,False,1,1,4.719333333333333,False
+young man || hyukoh & 落日飛車 sunset rollercoaster,Young Man,HYUKOH & 落日飛車 Sunset Rollercoaster,1,1,original_or_untagged,9,2025-07-05,2025-07-14,257286,1,single,2,1,2,False,1,2,4.2881,True
+アイドル || yoasobi,アイドル,YOASOBI,1,1,original_or_untagged,118,2024-05-18,2024-10-06,213233,2,single,2,1,2,False,1,2,3.5538833333333333,True
+地球儀 - spinning globe || kenshi yonezu,地球儀 - Spinning Globe,Kenshi Yonezu,1,1,original_or_untagged,2,2024-10-30,2024-10-31,273437,1,single,1,1,1,False,1,1,4.557283333333333,False
+愛を伝えたいだとか || aimyon,愛を伝えたいだとか,Aimyon,1,1,original_or_untagged,34,2024-05-18,2024-06-20,235240,1,album,1,11,1,False,1,1,3.9206666666666665,False
+踊り子 || vaundy,踊り子,Vaundy,1,1,original_or_untagged,85,2025-06-30,2025-09-26,229328,1,album,1,35,1,False,1,1,3.8221333333333334,False
+青い珊瑚礁 || seiko matsuda,青い珊瑚礁,Seiko Matsuda,1,1,original_or_untagged,11,2025-06-30,2025-07-10,219973,1,album,1,36,1,False,1,1,3.6662166666666667,False
+녹아내려요 melt down || day6,녹아내려요 Melt Down,DAY6,1,1,original_or_untagged,2,2025-10-05,2025-10-07,165587,1,single,1,8,1,False,1,1,2.7597833333333335,False
+"무제(無題) (untitled, 2014) || g-dragon","무제(無題) (Untitled, 2014)",G-DRAGON,1,1,original_or_untagged,2,2025-11-05,2025-11-27,222867,1,single,1,5,1,False,1,1,3.71445,False
+예뻤어 || day6,예뻤어,DAY6,1,1,original_or_untagged,2,2025-10-05,2025-10-07,283160,1,album,1,14,1,False,1,1,4.719333333333333,False
+한 페이지가 될 수 있게 || day6,한 페이지가 될 수 있게,DAY6,1,1,original_or_untagged,2,2025-10-05,2025-10-07,205575,1,single,1,6,1,False,1,1,3.42625,False
